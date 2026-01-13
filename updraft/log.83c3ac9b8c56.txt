@@ -1,0 +1,7 @@
+0000.000 (1) Opened log file at time: Tue, 13 Jan 2026 16:30:37 +0000 on http://asigamenet.net
+0000.001 (1) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.9 PHP: 8.1.9 (fpm-fcgi, Darwin Ronys-MacBook-M1-Pro.fritz.box 25.0.0 Darwin Kernel Version 25.0.0: Mon Aug 25 21:17:51 PDT 2025; root:xnu-12377.1.9~3/RELEASE_ARM64_T6000 x86_64) MySQL: 8.0.16 (max packet size=33554432) WPLANG: en_US Server: nginx/1.16.0 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 21.7M | 26M) multisite: N openssl: OpenSSL 1.1.1q  5 Jul 2022 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.001 (1) Free space on disk containing Updraft's temporary directory: 37108.2 MB
+0000.001 (1) Requesting backup semaphore lock (udp_backupjob_83c3ac9b8c56)
+0000.004 (1) [Debug] Lock option (updraft_lock_udp_backupjob_83c3ac9b8c56, wp_options) was created in the database
+0000.004 (1) [Info] Lock (updraft_lock_udp_backupjob_83c3ac9b8c56, wp_options) acquired after initialising the database
+0000.004 (1) This backup task (83c3ac9b8c56) is either complete or began over 2 days ago: ending (1768321837.7942, ) (existing jobdata keys: )

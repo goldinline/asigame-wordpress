@@ -1,0 +1,1258 @@
+0000.002 () Opened log file at time: Tue, 13 Jan 2026 16:30:07 +0000 on http://asigamenet.net
+0000.002 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.9 PHP: 8.1.9 (fpm-fcgi, Darwin Ronys-MacBook-M1-Pro.fritz.box 25.0.0 Darwin Kernel Version 25.0.0: Mon Aug 25 21:17:51 PDT 2025; root:xnu-12377.1.9~3/RELEASE_ARM64_T6000 x86_64) MySQL: 8.0.16 (max packet size=33554432) WPLANG: en_US Server: nginx/1.16.0 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 5.9M | 8M) multisite: N openssl: OpenSSL 1.1.1q  5 Jul 2022 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.002 () Free space on disk containing Updraft's temporary directory: 37838.4 MB
+0000.020 () Restore setup, now closing connection and starting restore over AJAX.
+0000.012 () Opened log file at time: Tue, 13 Jan 2026 16:30:07 +0000 on http://asigamenet.net
+0000.012 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.9 PHP: 8.1.9 (fpm-fcgi, Darwin Ronys-MacBook-M1-Pro.fritz.box 25.0.0 Darwin Kernel Version 25.0.0: Mon Aug 25 21:17:51 PDT 2025; root:xnu-12377.1.9~3/RELEASE_ARM64_T6000 x86_64) MySQL: 8.0.16 (max packet size=33554432) WPLANG: en_US Server: nginx/1.16.0 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 3.3M | 4M) multisite: N openssl: OpenSSL 1.1.1q  5 Jul 2022 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.012 () Free space on disk containing Updraft's temporary directory: 37835.2 MB
+0000.013 () Ensuring WP_Filesystem is setup for a restore
+0000.014 () WP_Filesystem is setup and ready for a restore
+0000.025 () Restore job started. Entities to restore: plugins, themes, uploads, others, db. Restore options: {"updraft_restorer_charset":"utf8","updraft_restorer_collate":"utf8_unicode_ci","collate_change_on_charset_selection_data":"{\"db_supported_collations\":{\"armscii8_bin\":{\"Collation\":\"armscii8_bin\",\"Charset\":\"armscii8\",\"Id\":\"64\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"armscii8_general_ci\":{\"Collation\":\"armscii8_general_ci\",\"Charset\":\"armscii8\",\"Id\":\"32\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"ascii_bin\":{\"Collation\":\"ascii_bin\",\"Charset\":\"ascii\",\"Id\":\"65\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"ascii_general_ci\":{\"Collation\":\"ascii_general_ci\",\"Charset\":\"ascii\",\"Id\":\"11\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"big5_bin\":{\"Collation\":\"big5_bin\",\"Charset\":\"big5\",\"Id\":\"84\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"big5_chinese_ci\":{\"Collation\":\"big5_chinese_ci\",\"Charset\":\"big5\",\"Id\":\"1\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"binary\":{\"Collation\":\"binary\",\"Charset\":\"binary\",\"Id\":\"63\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"NO PAD\"},\"cp1250_bin\":{\"Collation\":\"cp1250_bin\",\"Charset\":\"cp1250\",\"Id\":\"66\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1250_croatian_ci\":{\"Collation\":\"cp1250_croatian_ci\",\"Charset\":\"cp1250\",\"Id\":\"44\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1250_czech_cs\":{\"Collation\":\"cp1250_czech_cs\",\"Charset\":\"cp1250\",\"Id\":\"34\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"2\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1250_general_ci\":{\"Collation\":\"cp1250_general_ci\",\"Charset\":\"cp1250\",\"Id\":\"26\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1250_polish_ci\":{\"Collation\":\"cp1250_polish_ci\",\"Charset\":\"cp1250\",\"Id\":\"99\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1251_bin\":{\"Collation\":\"cp1251_bin\",\"Charset\":\"cp1251\",\"Id\":\"50\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1251_bulgarian_ci\":{\"Collation\":\"cp1251_bulgarian_ci\",\"Charset\":\"cp1251\",\"Id\":\"14\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1251_general_ci\":{\"Collation\":\"cp1251_general_ci\",\"Charset\":\"cp1251\",\"Id\":\"51\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1251_general_cs\":{\"Collation\":\"cp1251_general_cs\",\"Charset\":\"cp1251\",\"Id\":\"52\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1251_ukrainian_ci\":{\"Collation\":\"cp1251_ukrainian_ci\",\"Charset\":\"cp1251\",\"Id\":\"23\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1256_bin\":{\"Collation\":\"cp1256_bin\",\"Charset\":\"cp1256\",\"Id\":\"67\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1256_general_ci\":{\"Collation\":\"cp1256_general_ci\",\"Charset\":\"cp1256\",\"Id\":\"57\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1257_bin\":{\"Collation\":\"cp1257_bin\",\"Charset\":\"cp1257\",\"Id\":\"58\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1257_general_ci\":{\"Collation\":\"cp1257_general_ci\",\"Charset\":\"cp1257\",\"Id\":\"59\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp1257_lithuanian_ci\":{\"Collation\":\"cp1257_lithuanian_ci\",\"Charset\":\"cp1257\",\"Id\":\"29\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp850_bin\":{\"Collation\":\"cp850_bin\",\"Charset\":\"cp850\",\"Id\":\"80\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp850_general_ci\":{\"Collation\":\"cp850_general_ci\",\"Charset\":\"cp850\",\"Id\":\"4\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp852_bin\":{\"Collation\":\"cp852_bin\",\"Charset\":\"cp852\",\"Id\":\"81\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp852_general_ci\":{\"Collation\":\"cp852_general_ci\",\"Charset\":\"cp852\",\"Id\":\"40\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp866_bin\":{\"Collation\":\"cp866_bin\",\"Charset\":\"cp866\",\"Id\":\"68\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp866_general_ci\":{\"Collation\":\"cp866_general_ci\",\"Charset\":\"cp866\",\"Id\":\"36\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp932_bin\":{\"Collation\":\"cp932_bin\",\"Charset\":\"cp932\",\"Id\":\"96\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"cp932_japanese_ci\":{\"Collation\":\"cp932_japanese_ci\",\"Charset\":\"cp932\",\"Id\":\"95\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"dec8_bin\":{\"Collation\":\"dec8_bin\",\"Charset\":\"dec8\",\"Id\":\"69\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"dec8_swedish_ci\":{\"Collation\":\"dec8_swedish_ci\",\"Charset\":\"dec8\",\"Id\":\"3\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"eucjpms_bin\":{\"Collation\":\"eucjpms_bin\",\"Charset\":\"eucjpms\",\"Id\":\"98\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"eucjpms_japanese_ci\":{\"Collation\":\"eucjpms_japanese_ci\",\"Charset\":\"eucjpms\",\"Id\":\"97\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"euckr_bin\":{\"Collation\":\"euckr_bin\",\"Charset\":\"euckr\",\"Id\":\"85\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"euckr_korean_ci\":{\"Collation\":\"euckr_korean_ci\",\"Charset\":\"euckr\",\"Id\":\"19\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"gb18030_bin\":{\"Collation\":\"gb18030_bin\",\"Charset\":\"gb18030\",\"Id\":\"249\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"gb18030_chinese_ci\":{\"Collation\":\"gb18030_chinese_ci\",\"Charset\":\"gb18030\",\"Id\":\"248\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"2\",\"Pad_attribute\":\"PAD SPACE\"},\"gb18030_unicode_520_ci\":{\"Collation\":\"gb18030_unicode_520_ci\",\"Charset\":\"gb18030\",\"Id\":\"250\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"gb2312_bin\":{\"Collation\":\"gb2312_bin\",\"Charset\":\"gb2312\",\"Id\":\"86\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"gb2312_chinese_ci\":{\"Collation\":\"gb2312_chinese_ci\",\"Charset\":\"gb2312\",\"Id\":\"24\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"gbk_bin\":{\"Collation\":\"gbk_bin\",\"Charset\":\"gbk\",\"Id\":\"87\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"gbk_chinese_ci\":{\"Collation\":\"gbk_chinese_ci\",\"Charset\":\"gbk\",\"Id\":\"28\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"geostd8_bin\":{\"Collation\":\"geostd8_bin\",\"Charset\":\"geostd8\",\"Id\":\"93\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"geostd8_general_ci\":{\"Collation\":\"geostd8_general_ci\",\"Charset\":\"geostd8\",\"Id\":\"92\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"greek_bin\":{\"Collation\":\"greek_bin\",\"Charset\":\"greek\",\"Id\":\"70\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"greek_general_ci\":{\"Collation\":\"greek_general_ci\",\"Charset\":\"greek\",\"Id\":\"25\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"hebrew_bin\":{\"Collation\":\"hebrew_bin\",\"Charset\":\"hebrew\",\"Id\":\"71\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"hebrew_general_ci\":{\"Collation\":\"hebrew_general_ci\",\"Charset\":\"hebrew\",\"Id\":\"16\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"hp8_bin\":{\"Collation\":\"hp8_bin\",\"Charset\":\"hp8\",\"Id\":\"72\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"hp8_english_ci\":{\"Collation\":\"hp8_english_ci\",\"Charset\":\"hp8\",\"Id\":\"6\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"keybcs2_bin\":{\"Collation\":\"keybcs2_bin\",\"Charset\":\"keybcs2\",\"Id\":\"73\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"keybcs2_general_ci\":{\"Collation\":\"keybcs2_general_ci\",\"Charset\":\"keybcs2\",\"Id\":\"37\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"koi8r_bin\":{\"Collation\":\"koi8r_bin\",\"Charset\":\"koi8r\",\"Id\":\"74\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"koi8r_general_ci\":{\"Collation\":\"koi8r_general_ci\",\"Charset\":\"koi8r\",\"Id\":\"7\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"koi8u_bin\":{\"Collation\":\"koi8u_bin\",\"Charset\":\"koi8u\",\"Id\":\"75\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"koi8u_general_ci\":{\"Collation\":\"koi8u_general_ci\",\"Charset\":\"koi8u\",\"Id\":\"22\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin1_bin\":{\"Collation\":\"latin1_bin\",\"Charset\":\"latin1\",\"Id\":\"47\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin1_danish_ci\":{\"Collation\":\"latin1_danish_ci\",\"Charset\":\"latin1\",\"Id\":\"15\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin1_general_ci\":{\"Collation\":\"latin1_general_ci\",\"Charset\":\"latin1\",\"Id\":\"48\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin1_general_cs\":{\"Collation\":\"latin1_general_cs\",\"Charset\":\"latin1\",\"Id\":\"49\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin1_german1_ci\":{\"Collation\":\"latin1_german1_ci\",\"Charset\":\"latin1\",\"Id\":\"5\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin1_german2_ci\":{\"Collation\":\"latin1_german2_ci\",\"Charset\":\"latin1\",\"Id\":\"31\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"2\",\"Pad_attribute\":\"PAD SPACE\"},\"latin1_spanish_ci\":{\"Collation\":\"latin1_spanish_ci\",\"Charset\":\"latin1\",\"Id\":\"94\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin1_swedish_ci\":{\"Collation\":\"latin1_swedish_ci\",\"Charset\":\"latin1\",\"Id\":\"8\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin2_bin\":{\"Collation\":\"latin2_bin\",\"Charset\":\"latin2\",\"Id\":\"77\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin2_croatian_ci\":{\"Collation\":\"latin2_croatian_ci\",\"Charset\":\"latin2\",\"Id\":\"27\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin2_czech_cs\":{\"Collation\":\"latin2_czech_cs\",\"Charset\":\"latin2\",\"Id\":\"2\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"4\",\"Pad_attribute\":\"PAD SPACE\"},\"latin2_general_ci\":{\"Collation\":\"latin2_general_ci\",\"Charset\":\"latin2\",\"Id\":\"9\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin2_hungarian_ci\":{\"Collation\":\"latin2_hungarian_ci\",\"Charset\":\"latin2\",\"Id\":\"21\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin5_bin\":{\"Collation\":\"latin5_bin\",\"Charset\":\"latin5\",\"Id\":\"78\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin5_turkish_ci\":{\"Collation\":\"latin5_turkish_ci\",\"Charset\":\"latin5\",\"Id\":\"30\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin7_bin\":{\"Collation\":\"latin7_bin\",\"Charset\":\"latin7\",\"Id\":\"79\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin7_estonian_cs\":{\"Collation\":\"latin7_estonian_cs\",\"Charset\":\"latin7\",\"Id\":\"20\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin7_general_ci\":{\"Collation\":\"latin7_general_ci\",\"Charset\":\"latin7\",\"Id\":\"41\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"latin7_general_cs\":{\"Collation\":\"latin7_general_cs\",\"Charset\":\"latin7\",\"Id\":\"42\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"macce_bin\":{\"Collation\":\"macce_bin\",\"Charset\":\"macce\",\"Id\":\"43\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"macce_general_ci\":{\"Collation\":\"macce_general_ci\",\"Charset\":\"macce\",\"Id\":\"38\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"macroman_bin\":{\"Collation\":\"macroman_bin\",\"Charset\":\"macroman\",\"Id\":\"53\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"macroman_general_ci\":{\"Collation\":\"macroman_general_ci\",\"Charset\":\"macroman\",\"Id\":\"39\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"sjis_bin\":{\"Collation\":\"sjis_bin\",\"Charset\":\"sjis\",\"Id\":\"88\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"sjis_japanese_ci\":{\"Collation\":\"sjis_japanese_ci\",\"Charset\":\"sjis\",\"Id\":\"13\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"swe7_bin\":{\"Collation\":\"swe7_bin\",\"Charset\":\"swe7\",\"Id\":\"82\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"swe7_swedish_ci\":{\"Collation\":\"swe7_swedish_ci\",\"Charset\":\"swe7\",\"Id\":\"10\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"tis620_bin\":{\"Collation\":\"tis620_bin\",\"Charset\":\"tis620\",\"Id\":\"89\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"tis620_thai_ci\":{\"Collation\":\"tis620_thai_ci\",\"Charset\":\"tis620\",\"Id\":\"18\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"4\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_bin\":{\"Collation\":\"ucs2_bin\",\"Charset\":\"ucs2\",\"Id\":\"90\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_croatian_ci\":{\"Collation\":\"ucs2_croatian_ci\",\"Charset\":\"ucs2\",\"Id\":\"149\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_czech_ci\":{\"Collation\":\"ucs2_czech_ci\",\"Charset\":\"ucs2\",\"Id\":\"138\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_danish_ci\":{\"Collation\":\"ucs2_danish_ci\",\"Charset\":\"ucs2\",\"Id\":\"139\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_esperanto_ci\":{\"Collation\":\"ucs2_esperanto_ci\",\"Charset\":\"ucs2\",\"Id\":\"145\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_estonian_ci\":{\"Collation\":\"ucs2_estonian_ci\",\"Charset\":\"ucs2\",\"Id\":\"134\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_general_ci\":{\"Collation\":\"ucs2_general_ci\",\"Charset\":\"ucs2\",\"Id\":\"35\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_general_mysql500_ci\":{\"Collation\":\"ucs2_general_mysql500_ci\",\"Charset\":\"ucs2\",\"Id\":\"159\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_german2_ci\":{\"Collation\":\"ucs2_german2_ci\",\"Charset\":\"ucs2\",\"Id\":\"148\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_hungarian_ci\":{\"Collation\":\"ucs2_hungarian_ci\",\"Charset\":\"ucs2\",\"Id\":\"146\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_icelandic_ci\":{\"Collation\":\"ucs2_icelandic_ci\",\"Charset\":\"ucs2\",\"Id\":\"129\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_latvian_ci\":{\"Collation\":\"ucs2_latvian_ci\",\"Charset\":\"ucs2\",\"Id\":\"130\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_lithuanian_ci\":{\"Collation\":\"ucs2_lithuanian_ci\",\"Charset\":\"ucs2\",\"Id\":\"140\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_persian_ci\":{\"Collation\":\"ucs2_persian_ci\",\"Charset\":\"ucs2\",\"Id\":\"144\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_polish_ci\":{\"Collation\":\"ucs2_polish_ci\",\"Charset\":\"ucs2\",\"Id\":\"133\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_romanian_ci\":{\"Collation\":\"ucs2_romanian_ci\",\"Charset\":\"ucs2\",\"Id\":\"131\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_roman_ci\":{\"Collation\":\"ucs2_roman_ci\",\"Charset\":\"ucs2\",\"Id\":\"143\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_sinhala_ci\":{\"Collation\":\"ucs2_sinhala_ci\",\"Charset\":\"ucs2\",\"Id\":\"147\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_slovak_ci\":{\"Collation\":\"ucs2_slovak_ci\",\"Charset\":\"ucs2\",\"Id\":\"141\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_slovenian_ci\":{\"Collation\":\"ucs2_slovenian_ci\",\"Charset\":\"ucs2\",\"Id\":\"132\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_spanish2_ci\":{\"Collation\":\"ucs2_spanish2_ci\",\"Charset\":\"ucs2\",\"Id\":\"142\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_spanish_ci\":{\"Collation\":\"ucs2_spanish_ci\",\"Charset\":\"ucs2\",\"Id\":\"135\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_swedish_ci\":{\"Collation\":\"ucs2_swedish_ci\",\"Charset\":\"ucs2\",\"Id\":\"136\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_turkish_ci\":{\"Collation\":\"ucs2_turkish_ci\",\"Charset\":\"ucs2\",\"Id\":\"137\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_unicode_520_ci\":{\"Collation\":\"ucs2_unicode_520_ci\",\"Charset\":\"ucs2\",\"Id\":\"150\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_unicode_ci\":{\"Collation\":\"ucs2_unicode_ci\",\"Charset\":\"ucs2\",\"Id\":\"128\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ucs2_vietnamese_ci\":{\"Collation\":\"ucs2_vietnamese_ci\",\"Charset\":\"ucs2\",\"Id\":\"151\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"ujis_bin\":{\"Collation\":\"ujis_bin\",\"Charset\":\"ujis\",\"Id\":\"91\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"ujis_japanese_ci\":{\"Collation\":\"ujis_japanese_ci\",\"Charset\":\"ujis\",\"Id\":\"12\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16le_bin\":{\"Collation\":\"utf16le_bin\",\"Charset\":\"utf16le\",\"Id\":\"62\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16le_general_ci\":{\"Collation\":\"utf16le_general_ci\",\"Charset\":\"utf16le\",\"Id\":\"56\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_bin\":{\"Collation\":\"utf16_bin\",\"Charset\":\"utf16\",\"Id\":\"55\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_croatian_ci\":{\"Collation\":\"utf16_croatian_ci\",\"Charset\":\"utf16\",\"Id\":\"122\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_czech_ci\":{\"Collation\":\"utf16_czech_ci\",\"Charset\":\"utf16\",\"Id\":\"111\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_danish_ci\":{\"Collation\":\"utf16_danish_ci\",\"Charset\":\"utf16\",\"Id\":\"112\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_esperanto_ci\":{\"Collation\":\"utf16_esperanto_ci\",\"Charset\":\"utf16\",\"Id\":\"118\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_estonian_ci\":{\"Collation\":\"utf16_estonian_ci\",\"Charset\":\"utf16\",\"Id\":\"107\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_general_ci\":{\"Collation\":\"utf16_general_ci\",\"Charset\":\"utf16\",\"Id\":\"54\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_german2_ci\":{\"Collation\":\"utf16_german2_ci\",\"Charset\":\"utf16\",\"Id\":\"121\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_hungarian_ci\":{\"Collation\":\"utf16_hungarian_ci\",\"Charset\":\"utf16\",\"Id\":\"119\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_icelandic_ci\":{\"Collation\":\"utf16_icelandic_ci\",\"Charset\":\"utf16\",\"Id\":\"102\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_latvian_ci\":{\"Collation\":\"utf16_latvian_ci\",\"Charset\":\"utf16\",\"Id\":\"103\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_lithuanian_ci\":{\"Collation\":\"utf16_lithuanian_ci\",\"Charset\":\"utf16\",\"Id\":\"113\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_persian_ci\":{\"Collation\":\"utf16_persian_ci\",\"Charset\":\"utf16\",\"Id\":\"117\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_polish_ci\":{\"Collation\":\"utf16_polish_ci\",\"Charset\":\"utf16\",\"Id\":\"106\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_romanian_ci\":{\"Collation\":\"utf16_romanian_ci\",\"Charset\":\"utf16\",\"Id\":\"104\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_roman_ci\":{\"Collation\":\"utf16_roman_ci\",\"Charset\":\"utf16\",\"Id\":\"116\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_sinhala_ci\":{\"Collation\":\"utf16_sinhala_ci\",\"Charset\":\"utf16\",\"Id\":\"120\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_slovak_ci\":{\"Collation\":\"utf16_slovak_ci\",\"Charset\":\"utf16\",\"Id\":\"114\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_slovenian_ci\":{\"Collation\":\"utf16_slovenian_ci\",\"Charset\":\"utf16\",\"Id\":\"105\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_spanish2_ci\":{\"Collation\":\"utf16_spanish2_ci\",\"Charset\":\"utf16\",\"Id\":\"115\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_spanish_ci\":{\"Collation\":\"utf16_spanish_ci\",\"Charset\":\"utf16\",\"Id\":\"108\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_swedish_ci\":{\"Collation\":\"utf16_swedish_ci\",\"Charset\":\"utf16\",\"Id\":\"109\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_turkish_ci\":{\"Collation\":\"utf16_turkish_ci\",\"Charset\":\"utf16\",\"Id\":\"110\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_unicode_520_ci\":{\"Collation\":\"utf16_unicode_520_ci\",\"Charset\":\"utf16\",\"Id\":\"123\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_unicode_ci\":{\"Collation\":\"utf16_unicode_ci\",\"Charset\":\"utf16\",\"Id\":\"101\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf16_vietnamese_ci\":{\"Collation\":\"utf16_vietnamese_ci\",\"Charset\":\"utf16\",\"Id\":\"124\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_bin\":{\"Collation\":\"utf32_bin\",\"Charset\":\"utf32\",\"Id\":\"61\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_croatian_ci\":{\"Collation\":\"utf32_croatian_ci\",\"Charset\":\"utf32\",\"Id\":\"181\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_czech_ci\":{\"Collation\":\"utf32_czech_ci\",\"Charset\":\"utf32\",\"Id\":\"170\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_danish_ci\":{\"Collation\":\"utf32_danish_ci\",\"Charset\":\"utf32\",\"Id\":\"171\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_esperanto_ci\":{\"Collation\":\"utf32_esperanto_ci\",\"Charset\":\"utf32\",\"Id\":\"177\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_estonian_ci\":{\"Collation\":\"utf32_estonian_ci\",\"Charset\":\"utf32\",\"Id\":\"166\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_general_ci\":{\"Collation\":\"utf32_general_ci\",\"Charset\":\"utf32\",\"Id\":\"60\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_german2_ci\":{\"Collation\":\"utf32_german2_ci\",\"Charset\":\"utf32\",\"Id\":\"180\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_hungarian_ci\":{\"Collation\":\"utf32_hungarian_ci\",\"Charset\":\"utf32\",\"Id\":\"178\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_icelandic_ci\":{\"Collation\":\"utf32_icelandic_ci\",\"Charset\":\"utf32\",\"Id\":\"161\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_latvian_ci\":{\"Collation\":\"utf32_latvian_ci\",\"Charset\":\"utf32\",\"Id\":\"162\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_lithuanian_ci\":{\"Collation\":\"utf32_lithuanian_ci\",\"Charset\":\"utf32\",\"Id\":\"172\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_persian_ci\":{\"Collation\":\"utf32_persian_ci\",\"Charset\":\"utf32\",\"Id\":\"176\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_polish_ci\":{\"Collation\":\"utf32_polish_ci\",\"Charset\":\"utf32\",\"Id\":\"165\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_romanian_ci\":{\"Collation\":\"utf32_romanian_ci\",\"Charset\":\"utf32\",\"Id\":\"163\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_roman_ci\":{\"Collation\":\"utf32_roman_ci\",\"Charset\":\"utf32\",\"Id\":\"175\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_sinhala_ci\":{\"Collation\":\"utf32_sinhala_ci\",\"Charset\":\"utf32\",\"Id\":\"179\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_slovak_ci\":{\"Collation\":\"utf32_slovak_ci\",\"Charset\":\"utf32\",\"Id\":\"173\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_slovenian_ci\":{\"Collation\":\"utf32_slovenian_ci\",\"Charset\":\"utf32\",\"Id\":\"164\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_spanish2_ci\":{\"Collation\":\"utf32_spanish2_ci\",\"Charset\":\"utf32\",\"Id\":\"174\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_spanish_ci\":{\"Collation\":\"utf32_spanish_ci\",\"Charset\":\"utf32\",\"Id\":\"167\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_swedish_ci\":{\"Collation\":\"utf32_swedish_ci\",\"Charset\":\"utf32\",\"Id\":\"168\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_turkish_ci\":{\"Collation\":\"utf32_turkish_ci\",\"Charset\":\"utf32\",\"Id\":\"169\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_unicode_520_ci\":{\"Collation\":\"utf32_unicode_520_ci\",\"Charset\":\"utf32\",\"Id\":\"182\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_unicode_ci\":{\"Collation\":\"utf32_unicode_ci\",\"Charset\":\"utf32\",\"Id\":\"160\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf32_vietnamese_ci\":{\"Collation\":\"utf32_vietnamese_ci\",\"Charset\":\"utf32\",\"Id\":\"183\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_0900_ai_ci\":{\"Collation\":\"utf8mb4_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"255\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_0900_as_ci\":{\"Collation\":\"utf8mb4_0900_as_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"305\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_0900_as_cs\":{\"Collation\":\"utf8mb4_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"278\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_bin\":{\"Collation\":\"utf8mb4_bin\",\"Charset\":\"utf8mb4\",\"Id\":\"46\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_croatian_ci\":{\"Collation\":\"utf8mb4_croatian_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"245\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_cs_0900_ai_ci\":{\"Collation\":\"utf8mb4_cs_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"266\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_cs_0900_as_cs\":{\"Collation\":\"utf8mb4_cs_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"289\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_czech_ci\":{\"Collation\":\"utf8mb4_czech_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"234\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_danish_ci\":{\"Collation\":\"utf8mb4_danish_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"235\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_da_0900_ai_ci\":{\"Collation\":\"utf8mb4_da_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"267\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_da_0900_as_cs\":{\"Collation\":\"utf8mb4_da_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"290\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_de_pb_0900_ai_ci\":{\"Collation\":\"utf8mb4_de_pb_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"256\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_de_pb_0900_as_cs\":{\"Collation\":\"utf8mb4_de_pb_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"279\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_eo_0900_ai_ci\":{\"Collation\":\"utf8mb4_eo_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"273\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_eo_0900_as_cs\":{\"Collation\":\"utf8mb4_eo_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"296\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_esperanto_ci\":{\"Collation\":\"utf8mb4_esperanto_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"241\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_estonian_ci\":{\"Collation\":\"utf8mb4_estonian_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"230\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_es_0900_ai_ci\":{\"Collation\":\"utf8mb4_es_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"263\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_es_0900_as_cs\":{\"Collation\":\"utf8mb4_es_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"286\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_es_trad_0900_ai_ci\":{\"Collation\":\"utf8mb4_es_trad_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"270\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_es_trad_0900_as_cs\":{\"Collation\":\"utf8mb4_es_trad_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"293\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_et_0900_ai_ci\":{\"Collation\":\"utf8mb4_et_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"262\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_et_0900_as_cs\":{\"Collation\":\"utf8mb4_et_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"285\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_general_ci\":{\"Collation\":\"utf8mb4_general_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"45\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_german2_ci\":{\"Collation\":\"utf8mb4_german2_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"244\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_hr_0900_ai_ci\":{\"Collation\":\"utf8mb4_hr_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"275\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_hr_0900_as_cs\":{\"Collation\":\"utf8mb4_hr_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"298\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_hungarian_ci\":{\"Collation\":\"utf8mb4_hungarian_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"242\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_hu_0900_ai_ci\":{\"Collation\":\"utf8mb4_hu_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"274\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_hu_0900_as_cs\":{\"Collation\":\"utf8mb4_hu_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"297\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_icelandic_ci\":{\"Collation\":\"utf8mb4_icelandic_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"225\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_is_0900_ai_ci\":{\"Collation\":\"utf8mb4_is_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"257\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_is_0900_as_cs\":{\"Collation\":\"utf8mb4_is_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"280\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_ja_0900_as_cs\":{\"Collation\":\"utf8mb4_ja_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"303\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_ja_0900_as_cs_ks\":{\"Collation\":\"utf8mb4_ja_0900_as_cs_ks\",\"Charset\":\"utf8mb4\",\"Id\":\"304\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"24\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_latvian_ci\":{\"Collation\":\"utf8mb4_latvian_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"226\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_la_0900_ai_ci\":{\"Collation\":\"utf8mb4_la_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"271\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_la_0900_as_cs\":{\"Collation\":\"utf8mb4_la_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"294\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_lithuanian_ci\":{\"Collation\":\"utf8mb4_lithuanian_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"236\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_lt_0900_ai_ci\":{\"Collation\":\"utf8mb4_lt_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"268\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_lt_0900_as_cs\":{\"Collation\":\"utf8mb4_lt_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"291\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_lv_0900_ai_ci\":{\"Collation\":\"utf8mb4_lv_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"258\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_lv_0900_as_cs\":{\"Collation\":\"utf8mb4_lv_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"281\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_persian_ci\":{\"Collation\":\"utf8mb4_persian_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"240\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_pl_0900_ai_ci\":{\"Collation\":\"utf8mb4_pl_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"261\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_pl_0900_as_cs\":{\"Collation\":\"utf8mb4_pl_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"284\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_polish_ci\":{\"Collation\":\"utf8mb4_polish_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"229\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_romanian_ci\":{\"Collation\":\"utf8mb4_romanian_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"227\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_roman_ci\":{\"Collation\":\"utf8mb4_roman_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"239\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_ro_0900_ai_ci\":{\"Collation\":\"utf8mb4_ro_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"259\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_ro_0900_as_cs\":{\"Collation\":\"utf8mb4_ro_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"282\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_ru_0900_ai_ci\":{\"Collation\":\"utf8mb4_ru_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"306\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_ru_0900_as_cs\":{\"Collation\":\"utf8mb4_ru_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"307\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_sinhala_ci\":{\"Collation\":\"utf8mb4_sinhala_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"243\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_sk_0900_ai_ci\":{\"Collation\":\"utf8mb4_sk_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"269\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_sk_0900_as_cs\":{\"Collation\":\"utf8mb4_sk_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"292\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_slovak_ci\":{\"Collation\":\"utf8mb4_slovak_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"237\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_slovenian_ci\":{\"Collation\":\"utf8mb4_slovenian_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"228\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_sl_0900_ai_ci\":{\"Collation\":\"utf8mb4_sl_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"260\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_sl_0900_as_cs\":{\"Collation\":\"utf8mb4_sl_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"283\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_spanish2_ci\":{\"Collation\":\"utf8mb4_spanish2_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"238\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_spanish_ci\":{\"Collation\":\"utf8mb4_spanish_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"231\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_sv_0900_ai_ci\":{\"Collation\":\"utf8mb4_sv_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"264\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_sv_0900_as_cs\":{\"Collation\":\"utf8mb4_sv_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"287\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_swedish_ci\":{\"Collation\":\"utf8mb4_swedish_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"232\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_tr_0900_ai_ci\":{\"Collation\":\"utf8mb4_tr_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"265\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_tr_0900_as_cs\":{\"Collation\":\"utf8mb4_tr_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"288\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_turkish_ci\":{\"Collation\":\"utf8mb4_turkish_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"233\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_unicode_520_ci\":{\"Collation\":\"utf8mb4_unicode_520_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"246\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_unicode_ci\":{\"Collation\":\"utf8mb4_unicode_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"224\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_vietnamese_ci\":{\"Collation\":\"utf8mb4_vietnamese_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"247\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8mb4_vi_0900_ai_ci\":{\"Collation\":\"utf8mb4_vi_0900_ai_ci\",\"Charset\":\"utf8mb4\",\"Id\":\"277\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_vi_0900_as_cs\":{\"Collation\":\"utf8mb4_vi_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"300\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8mb4_zh_0900_as_cs\":{\"Collation\":\"utf8mb4_zh_0900_as_cs\",\"Charset\":\"utf8mb4\",\"Id\":\"308\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"0\",\"Pad_attribute\":\"NO PAD\"},\"utf8_bin\":{\"Collation\":\"utf8_bin\",\"Charset\":\"utf8\",\"Id\":\"83\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_croatian_ci\":{\"Collation\":\"utf8_croatian_ci\",\"Charset\":\"utf8\",\"Id\":\"213\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_czech_ci\":{\"Collation\":\"utf8_czech_ci\",\"Charset\":\"utf8\",\"Id\":\"202\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_danish_ci\":{\"Collation\":\"utf8_danish_ci\",\"Charset\":\"utf8\",\"Id\":\"203\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_esperanto_ci\":{\"Collation\":\"utf8_esperanto_ci\",\"Charset\":\"utf8\",\"Id\":\"209\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_estonian_ci\":{\"Collation\":\"utf8_estonian_ci\",\"Charset\":\"utf8\",\"Id\":\"198\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_general_ci\":{\"Collation\":\"utf8_general_ci\",\"Charset\":\"utf8\",\"Id\":\"33\",\"Default\":\"Yes\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_general_mysql500_ci\":{\"Collation\":\"utf8_general_mysql500_ci\",\"Charset\":\"utf8\",\"Id\":\"223\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_german2_ci\":{\"Collation\":\"utf8_german2_ci\",\"Charset\":\"utf8\",\"Id\":\"212\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_hungarian_ci\":{\"Collation\":\"utf8_hungarian_ci\",\"Charset\":\"utf8\",\"Id\":\"210\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_icelandic_ci\":{\"Collation\":\"utf8_icelandic_ci\",\"Charset\":\"utf8\",\"Id\":\"193\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_latvian_ci\":{\"Collation\":\"utf8_latvian_ci\",\"Charset\":\"utf8\",\"Id\":\"194\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_lithuanian_ci\":{\"Collation\":\"utf8_lithuanian_ci\",\"Charset\":\"utf8\",\"Id\":\"204\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_persian_ci\":{\"Collation\":\"utf8_persian_ci\",\"Charset\":\"utf8\",\"Id\":\"208\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_polish_ci\":{\"Collation\":\"utf8_polish_ci\",\"Charset\":\"utf8\",\"Id\":\"197\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_romanian_ci\":{\"Collation\":\"utf8_romanian_ci\",\"Charset\":\"utf8\",\"Id\":\"195\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_roman_ci\":{\"Collation\":\"utf8_roman_ci\",\"Charset\":\"utf8\",\"Id\":\"207\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_sinhala_ci\":{\"Collation\":\"utf8_sinhala_ci\",\"Charset\":\"utf8\",\"Id\":\"211\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_slovak_ci\":{\"Collation\":\"utf8_slovak_ci\",\"Charset\":\"utf8\",\"Id\":\"205\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_slovenian_ci\":{\"Collation\":\"utf8_slovenian_ci\",\"Charset\":\"utf8\",\"Id\":\"196\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_spanish2_ci\":{\"Collation\":\"utf8_spanish2_ci\",\"Charset\":\"utf8\",\"Id\":\"206\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_spanish_ci\":{\"Collation\":\"utf8_spanish_ci\",\"Charset\":\"utf8\",\"Id\":\"199\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_swedish_ci\":{\"Collation\":\"utf8_swedish_ci\",\"Charset\":\"utf8\",\"Id\":\"200\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_tolower_ci\":{\"Collation\":\"utf8_tolower_ci\",\"Charset\":\"utf8\",\"Id\":\"76\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"1\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_turkish_ci\":{\"Collation\":\"utf8_turkish_ci\",\"Charset\":\"utf8\",\"Id\":\"201\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_unicode_520_ci\":{\"Collation\":\"utf8_unicode_520_ci\",\"Charset\":\"utf8\",\"Id\":\"214\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_unicode_ci\":{\"Collation\":\"utf8_unicode_ci\",\"Charset\":\"utf8\",\"Id\":\"192\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"},\"utf8_vietnamese_ci\":{\"Collation\":\"utf8_vietnamese_ci\",\"Charset\":\"utf8\",\"Id\":\"215\",\"Default\":\"\",\"Compiled\":\"Yes\",\"Sortlen\":\"8\",\"Pad_attribute\":\"PAD SPACE\"}},\"db_unsupported_collate_unique\":[\"utf8mb3_unicode_ci\"],\"db_collates_found\":[\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb3_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb3_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb3_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_general_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_520_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\",\"utf8mb4_unicode_ci\"]}","updraft_restorer_replacesiteurl":"1","include_unspecified_tables":false,"tables_to_restore":["vgk_options","vgk_users","vgk_usermeta","vgk_actionscheduler_actions","vgk_actionscheduler_claims","vgk_actionscheduler_groups","vgk_actionscheduler_logs","vgk_commentmeta","vgk_comments","vgk_links","vgk_postmeta","vgk_posts","vgk_term_relationships","vgk_term_taxonomy","vgk_termmeta","vgk_terms","vgk_wc_category_lookup","vgk_wc_product_meta_lookup","vgk_wc_reserved_stock","vgk_wc_tax_rate_classes","vgk_woocommerce_order_itemmeta","vgk_woocommerce_payment_tokenmeta","vgk_abandoned_cart_aelia_currency","vgk_ac_abandoned_cart_history","vgk_ac_email_templates","vgk_ac_guest_abandoned_cart_history","vgk_ac_link_clicked_email","vgk_ac_notifications","vgk_ac_notifications_meta","vgk_ac_opened_emails","vgk_ac_sent_history","vgk_ac_tiny_urls","vgk_ads_abandoned_emails","vgk_ads_abandoned_flow","vgk_ads_abandoned_statistic","vgk_ads_activities","vgk_ads_ali_meta","vgk_ads_attributes","vgk_ads_categories","vgk_ads_email_templates","vgk_ads_facebook_attributes","vgk_ads_facebook_processes","vgk_ads_google_attributes","vgk_ads_google_processes","vgk_ads_googlemerchant_category","vgk_ads_googlemerchant_category_relation","vgk_ads_orders_item","vgk_ads_products","vgk_ads_products_meta","vgk_adscountdown_products","vgk_adspop_products","vgk_adspop_recentsales","vgk_adsupsell","vgk_adsupsell_products","vgk_adsurgency_social_proof","vgk_adsw_activities","vgk_adsw_ali_meta","vgk_adsw_comments_hash","vgk_adsw_search_analytics","vgk_adsw_task_upload_images","vgk_adsw_variations","vgk_aioseo_notifications","vgk_aioseo_posts","vgk_bbs_audits","vgk_bbs_events","vgk_bbs_labels","vgk_bbs_orders","vgk_bbs_rules","vgk_bio_dead_letter","vgk_cartflows_ca_cart_abandonment","vgk_cartflows_ca_email_history","vgk_cartflows_ca_email_templates","vgk_cartflows_ca_email_templates_meta","vgk_cartflows_visits","vgk_cartflows_visits_meta","vgk_e_events","vgk_e_submissions","vgk_e_submissions_actions_log","vgk_e_submissions_values","vgk_eta_affiliate_clicks","vgk_eta_affiliate_sales","vgk_fsmpt_email_logs","vgk_mailchimp_carts","vgk_mailchimp_jobs","vgk_mailpoet_custom_fields","vgk_mailpoet_dynamic_segment_filters","vgk_mailpoet_feature_flags","vgk_mailpoet_forms","vgk_mailpoet_log","vgk_mailpoet_mapping_to_external_entities","vgk_mailpoet_newsletter_links","vgk_mailpoet_newsletter_option","vgk_mailpoet_newsletter_option_fields","vgk_mailpoet_newsletter_posts","vgk_mailpoet_newsletter_segment","vgk_mailpoet_newsletter_templates","vgk_mailpoet_newsletters","vgk_mailpoet_scheduled_task_subscribers","vgk_mailpoet_scheduled_tasks","vgk_mailpoet_segments","vgk_mailpoet_sending_queues","vgk_mailpoet_settings","vgk_mailpoet_statistics_clicks","vgk_mailpoet_statistics_forms","vgk_mailpoet_statistics_newsletters","vgk_mailpoet_statistics_opens","vgk_mailpoet_statistics_unsubscribes","vgk_mailpoet_statistics_woocommerce_purchases","vgk_mailpoet_stats_notifications","vgk_mailpoet_subscriber_custom_field","vgk_mailpoet_subscriber_ips","vgk_mailpoet_subscriber_segment","vgk_mailpoet_subscribers","vgk_mailpoet_user_flags","vgk_nextend2_image_storage","vgk_nextend2_section_storage","vgk_nextend2_smartslider3_generators","vgk_nextend2_smartslider3_sliders","vgk_nextend2_smartslider3_sliders_xref","vgk_nextend2_smartslider3_slides","vgk_payment_discount","vgk_payment_transaction","vgk_redirects","vgk_revslider_css","vgk_revslider_layer_animations","vgk_revslider_navigations","vgk_revslider_sliders","vgk_revslider_slides","vgk_revslider_static_slides","vgk_sgs_log_events","vgk_sgs_log_visitors","vgk_shopmagic_log_data","vgk_short_link_clicks","vgk_short_link_replacements","vgk_short_links","vgk_shortpixel_folders","vgk_shortpixel_meta","vgk_smush_dir_images","vgk_social_users","vgk_sr_events","vgk_sr_media","vgk_sr_media_albums","vgk_sr_objects","vgk_sr_spinners","vgk_sr_stat_posts","vgk_sr_stat_profile","vgk_sr_statistics","vgk_tm_taskmeta","vgk_tm_tasks","vgk_wc_admin_note_actions","vgk_wc_admin_notes","vgk_wc_customer_lookup","vgk_wc_download_log","vgk_wc_order_addresses","vgk_wc_order_coupon_lookup","vgk_wc_order_operational_data","vgk_wc_order_product_lookup","vgk_wc_order_stats","vgk_wc_order_tax_lookup","vgk_wc_orders","vgk_wc_orders_meta","vgk_wc_product_attributes_lookup","vgk_wc_product_download_directories","vgk_wc_rate_limits","vgk_wc_webhooks","vgk_wcepp_messages","vgk_wcm_sds_brands","vgk_wcsc_error_logs","vgk_wcsc_logs","vgk_wfblockediplog","vgk_wfblocks7","vgk_wfconfig","vgk_wfcrawlers","vgk_wffilechanges","vgk_wffilemods","vgk_wfhits","vgk_wfhoover","vgk_wfissues","vgk_wfknownfilelist","vgk_wflivetraffichuman","vgk_wflocs","vgk_wflogins","vgk_wfls_2fa_secrets","vgk_wfls_settings","vgk_wfnotifications","vgk_wfpendingissues","vgk_wfreversecache","vgk_wfsnipcache","vgk_wfstatus","vgk_wftrafficrates","vgk_woocommerce_api_keys","vgk_woocommerce_attribute_taxonomies","vgk_woocommerce_downloadable_product_permissions","vgk_woocommerce_log","vgk_woocommerce_order_items","vgk_woocommerce_payment_tokens","vgk_woocommerce_sessions","vgk_woocommerce_shipping_zone_locations","vgk_woocommerce_shipping_zone_methods","vgk_woocommerce_shipping_zones","vgk_woocommerce_tax_rate_locations","vgk_woocommerce_tax_rates","vgk_wpmailsmtp_debug_events","vgk_wpmailsmtp_tasks_meta","vgk_wpo_404_detector","vgk_yith_wapo_addons","vgk_yith_wapo_blocks","vgk_yith_wapo_blocks_assoc","vgk_yith_wcwl","vgk_yith_wcwl_lists","vgk_yoast_indexable","vgk_yoast_indexable_hierarchy","vgk_yoast_migrations","vgk_yoast_primary_term","vgk_yoast_prominent_words","vgk_yoast_seo_links","vgk_yoast_seo_meta"],"tables_to_skip":[],"updraft_encryptionphrase":"","updraft_restorer_wpcore_includewpconfig":false,"updraft_incremental_restore_point":-1}
+0000.026 () PHP event: code E_WARNING: mkdir(): File exists (line 558, wp-admin/includes/class-wp-filesystem-direct.php)
+0000.028 () Will not delete any archives after unpacking them, because there was no cloud storage for this backup
+0000.036 () Entity: db
+0000.036 () restore_backup(backup_file=backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-db.gz, type=db, info=a:0:{}, last_one=)
+0000.037 () Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-db.gz, 6 Mb)
+0000.037 () PHP event: code E_WARNING: mkdir(): File exists (line 558, wp-admin/includes/class-wp-filesystem-direct.php)
+0000.039 () Database successfully unpacked
+0000.039 () Restoring the database (on a large site this can take a long time - if it times out (which can happen if your web hosting company has configured your hosting to limit resources) then you should use a different method, such as phpMyAdmin)...
+0000.039 () Using direct MySQL access; value of use_mysqli is: 1
+0000.040 () SQL compatibility mode is: NO_AUTO_VALUE_ON_ZERO,NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+0000.068 () Max packet size: 32 MB
+0000.068 () Entering maintenance mode
+0000.068 () Enabling Maintenance mode&#8230;
+0000.074 () Backup of: https://www.asigame.net
+0000.079 () Content URL: https://www.asigame.net/wp-content
+0000.079 () Uploads URL: https://www.asigame.net/wp-content/uploads
+0000.079 () Old table prefix: vgk_
+0000.079 () Old ABSPATH: /home/customer/www/asigame.net/public_html/
+0000.079 () UpdraftPlus plugin slug: updraftplus/updraftplus.php
+0000.079 () Site information: multisite=0
+0000.079 () Site information: sql_mode=NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+0000.079 () Site information: WooCommerce=10.4.3
+0000.080 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+0000.080 () New table prefix: tq_
+0000.089 () Processing table (InnoDB): vgk_options - will restore as: tq_options
+0000.358 () Atomic restore: dropping original table (wp_options)
+0000.361 () Atomic restore: renaming new table (tq_options) to final table name (wp_options)
+0000.365 () Restoring prior UD configuration (table: wp_options; keys: 102)
+0000.438 () Table prefix has changed: changing options table field(s) accordingly (options)
+0000.438 () Options table fields changed OK
+0000.443 () Search and replacing table: wp_options: rows: 5379
+0000.592 () Searching and replacing reached row: 5000
+0000.641 () Processing table (InnoDB): vgk_users - will restore as: tq_users
+0000.668 () Atomic restore: dropping original table (wp_users)
+0000.671 () Atomic restore: renaming new table (tq_users) to final table name (wp_users)
+0000.676 () Search and replacing table: wp_users: rows: 3
+0000.676 () Processing table (InnoDB): vgk_usermeta - will restore as: tq_usermeta
+0000.700 () Atomic restore: dropping original table (wp_usermeta)
+0000.702 () Atomic restore: renaming new table (tq_usermeta) to final table name (wp_usermeta)
+0000.705 () Table prefix has changed: changing usermeta table field(s) accordingly
+0000.706 () Usermeta table fields changed OK
+0000.707 () Search and replacing table: wp_usermeta: rows: 399
+0000.717 () Processing table (MyISAM): vgk_actionscheduler_actions - will restore as: tq_actionscheduler_actions
+0003.017 () Atomic restore: dropping original table (wp_actionscheduler_actions)
+0003.017 () Atomic restore: renaming new table (tq_actionscheduler_actions) to final table name (wp_actionscheduler_actions)
+0003.024 () Search and replacing table: wp_actionscheduler_actions: rows: 7784
+0003.143 () Searching and replacing reached row: 5000
+0003.218 () Processing table (MyISAM): vgk_actionscheduler_claims - will restore as: tq_actionscheduler_claims
+0003.231 () Atomic restore: dropping original table (wp_actionscheduler_claims)
+0003.232 () Atomic restore: renaming new table (tq_actionscheduler_claims) to final table name (wp_actionscheduler_claims)
+0003.234 () Search and replacing table: wp_actionscheduler_claims: rows: 1
+0003.234 () Processing table (MyISAM): vgk_actionscheduler_groups - will restore as: tq_actionscheduler_groups
+0003.236 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+0003.243 () Atomic restore: dropping original table (wp_actionscheduler_groups)
+0003.244 () Database queries processed: 50 in 3.20 seconds
+0003.244 () Atomic restore: renaming new table (tq_actionscheduler_groups) to final table name (wp_actionscheduler_groups)
+0003.246 () Search and replacing table: wp_actionscheduler_groups: rows: 20
+0003.246 () Processing table (MyISAM): vgk_actionscheduler_logs - will restore as: tq_actionscheduler_logs
+0003.492 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+0003.501 () Atomic restore: dropping original table (wp_actionscheduler_logs)
+0003.501 () Atomic restore: renaming new table (tq_actionscheduler_logs) to final table name (wp_actionscheduler_logs)
+0003.504 () Search and replacing table: wp_actionscheduler_logs: rows: 31194
+0003.552 () Searching and replacing reached row: 5000
+0003.608 () Searching and replacing reached row: 10000
+0003.673 () Searching and replacing reached row: 15000
+0003.746 () Searching and replacing reached row: 20000
+0003.830 () Searching and replacing reached row: 25000
+0003.922 () Searching and replacing reached row: 30000
+0003.988 () Processing table (InnoDB): vgk_commentmeta - will restore as: tq_commentmeta
+0004.003 () Atomic restore: dropping original table (wp_commentmeta)
+0004.005 () Atomic restore: renaming new table (tq_commentmeta) to final table name (wp_commentmeta)
+0004.009 () Search and replacing table: wp_commentmeta: rows: 12
+0004.009 () Processing table (InnoDB): vgk_comments - will restore as: tq_comments
+0004.025 () Atomic restore: dropping original table (wp_comments)
+0004.029 () Atomic restore: renaming new table (tq_comments) to final table name (wp_comments)
+0004.034 () Search and replacing table: wp_comments: rows: 12
+0004.034 () Processing table (InnoDB): vgk_links - will restore as: tq_links
+0004.040 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+0004.049 () Atomic restore: dropping original table (wp_links)
+0004.051 () Atomic restore: renaming new table (tq_links) to final table name (wp_links)
+0004.056 () Search and replacing table: wp_links: rows: 0
+0004.056 () Processing table (InnoDB): vgk_postmeta - will restore as: tq_postmeta
+0004.758 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+0004.769 () Atomic restore: dropping original table (wp_postmeta)
+0004.775 () Atomic restore: renaming new table (tq_postmeta) to final table name (wp_postmeta)
+0004.796 () Search and replacing table: wp_postmeta: rows: 535
+0005.300 () Processing table (InnoDB): vgk_posts - will restore as: tq_posts
+0005.893 () Atomic restore: dropping original table (wp_posts)
+0005.896 () Atomic restore: renaming new table (tq_posts) to final table name (wp_posts)
+0005.901 () Skipping search/replace on GUID column in posts table
+0005.902 () Search and replacing table: wp_posts: rows: 2713
+0006.553 () Processing table (InnoDB): vgk_term_relationships - will restore as: tq_term_relationships
+0006.570 () Atomic restore: dropping original table (wp_term_relationships)
+0006.572 () Atomic restore: renaming new table (tq_term_relationships) to final table name (wp_term_relationships)
+0006.574 () Skipping this table: data in this table (wp_term_relationships) should not be search/replaced
+0006.574 () Processing table (InnoDB): vgk_term_taxonomy - will restore as: tq_term_taxonomy
+0006.586 () Atomic restore: dropping original table (wp_term_taxonomy)
+0006.589 () Atomic restore: renaming new table (tq_term_taxonomy) to final table name (wp_term_taxonomy)
+0006.593 () Search and replacing table: wp_term_taxonomy: rows: 111
+0006.594 () Processing table (InnoDB): vgk_termmeta - will restore as: tq_termmeta
+0006.608 () Atomic restore: dropping original table (wp_termmeta)
+0006.610 () Atomic restore: renaming new table (tq_termmeta) to final table name (wp_termmeta)
+0006.614 () Search and replacing table: wp_termmeta: rows: 85
+0006.615 () Processing table (InnoDB): vgk_terms - will restore as: tq_terms
+0006.630 () Atomic restore: dropping original table (wp_terms)
+0006.632 () Atomic restore: renaming new table (tq_terms) to final table name (wp_terms)
+0006.635 () Search and replacing table: wp_terms: rows: 111
+0006.636 () Processing table (MyISAM): vgk_wc_category_lookup - will restore as: tq_wc_category_lookup
+0006.645 () Atomic restore: dropping original table (wp_wc_category_lookup)
+0006.645 () Atomic restore: renaming new table (tq_wc_category_lookup) to final table name (wp_wc_category_lookup)
+0006.647 () Search and replacing table: wp_wc_category_lookup: rows: 8
+0006.647 () Processing table (MyISAM): vgk_wc_product_meta_lookup - will restore as: tq_wc_product_meta_lookup
+0006.765 () Atomic restore: dropping original table (wp_wc_product_meta_lookup)
+0006.766 () Atomic restore: renaming new table (tq_wc_product_meta_lookup) to final table name (wp_wc_product_meta_lookup)
+0006.769 () Search and replacing table: wp_wc_product_meta_lookup: rows: 2278
+0006.812 () Processing table (MyISAM): vgk_wc_reserved_stock - will restore as: tq_wc_reserved_stock
+0006.823 () Atomic restore: dropping original table (wp_wc_reserved_stock)
+0006.824 () Atomic restore: renaming new table (tq_wc_reserved_stock) to final table name (wp_wc_reserved_stock)
+0006.826 () Search and replacing table: wp_wc_reserved_stock: rows: 0
+0006.826 () Processing table (MyISAM): vgk_wc_tax_rate_classes - will restore as: tq_wc_tax_rate_classes
+0006.836 () Atomic restore: dropping original table (wp_wc_tax_rate_classes)
+0006.836 () Database queries processed: 150 in 6.79 seconds
+0006.837 () Atomic restore: renaming new table (tq_wc_tax_rate_classes) to final table name (wp_wc_tax_rate_classes)
+0006.839 () Search and replacing table: wp_wc_tax_rate_classes: rows: 2
+0006.839 () Processing table (InnoDB): vgk_woocommerce_order_itemmeta - will restore as: tq_woocommerce_order_itemmeta
+0006.863 () Atomic restore: dropping original table (wp_woocommerce_order_itemmeta)
+0006.863 () Atomic restore: renaming new table (tq_woocommerce_order_itemmeta) to final table name (wp_woocommerce_order_itemmeta)
+0006.868 () Search and replacing table: wp_woocommerce_order_itemmeta: rows: 1097
+0006.876 () Processing table (InnoDB): vgk_woocommerce_payment_tokenmeta - will restore as: tq_woocommerce_payment_tokenmeta
+0006.887 () Atomic restore: dropping original table (wp_woocommerce_payment_tokenmeta)
+0006.887 () Atomic restore: renaming new table (tq_woocommerce_payment_tokenmeta) to final table name (wp_woocommerce_payment_tokenmeta)
+0006.891 () Search and replacing table: wp_woocommerce_payment_tokenmeta: rows: 0
+0006.891 () Processing table (MyISAM): vgk_abandoned_cart_aelia_currency - will restore as: tq_abandoned_cart_aelia_currency
+0006.902 () Atomic restore: dropping original table (wp_abandoned_cart_aelia_currency)
+0006.903 () Atomic restore: renaming new table (tq_abandoned_cart_aelia_currency) to final table name (wp_abandoned_cart_aelia_currency)
+0006.905 () Search and replacing table: wp_abandoned_cart_aelia_currency: rows: 0
+0006.905 () Processing table (MyISAM): vgk_ac_abandoned_cart_history - will restore as: tq_ac_abandoned_cart_history
+0007.054 () Atomic restore: dropping original table (wp_ac_abandoned_cart_history)
+0007.055 () Atomic restore: renaming new table (tq_ac_abandoned_cart_history) to final table name (wp_ac_abandoned_cart_history)
+0007.058 () Search and replacing table: wp_ac_abandoned_cart_history: rows: 3900
+0007.197 () Processing table (MyISAM): vgk_ac_email_templates - will restore as: tq_ac_email_templates
+0007.214 () Atomic restore: dropping original table (wp_ac_email_templates)
+0007.215 () Atomic restore: renaming new table (tq_ac_email_templates) to final table name (wp_ac_email_templates)
+0007.218 () Search and replacing table: wp_ac_email_templates: rows: 3
+0007.218 () Processing table (MyISAM): vgk_ac_guest_abandoned_cart_history - will restore as: tq_ac_guest_abandoned_cart_history
+0007.232 () Atomic restore: dropping original table (wp_ac_guest_abandoned_cart_history)
+0007.232 () Atomic restore: renaming new table (tq_ac_guest_abandoned_cart_history) to final table name (wp_ac_guest_abandoned_cart_history)
+0007.235 () Search and replacing table: wp_ac_guest_abandoned_cart_history: rows: 66
+0007.237 () Processing table (MyISAM): vgk_ac_link_clicked_email - will restore as: tq_ac_link_clicked_email
+0007.247 () Atomic restore: dropping original table (wp_ac_link_clicked_email)
+0007.247 () Atomic restore: renaming new table (tq_ac_link_clicked_email) to final table name (wp_ac_link_clicked_email)
+0007.249 () Search and replacing table: wp_ac_link_clicked_email: rows: 1
+0007.250 () Processing table (MyISAM): vgk_ac_notifications - will restore as: tq_ac_notifications
+0007.258 () Atomic restore: dropping original table (wp_ac_notifications)
+0007.259 () Atomic restore: renaming new table (tq_ac_notifications) to final table name (wp_ac_notifications)
+0007.261 () Search and replacing table: wp_ac_notifications: rows: 4
+0007.262 () Processing table (MyISAM): vgk_ac_notifications_meta - will restore as: tq_ac_notifications_meta
+0007.270 () Atomic restore: dropping original table (wp_ac_notifications_meta)
+0007.270 () Atomic restore: renaming new table (tq_ac_notifications_meta) to final table name (wp_ac_notifications_meta)
+0007.272 () Search and replacing table: wp_ac_notifications_meta: rows: 0
+0007.272 () Processing table (MyISAM): vgk_ac_opened_emails - will restore as: tq_ac_opened_emails
+0007.281 () Atomic restore: dropping original table (wp_ac_opened_emails)
+0007.281 () Atomic restore: renaming new table (tq_ac_opened_emails) to final table name (wp_ac_opened_emails)
+0007.283 () Search and replacing table: wp_ac_opened_emails: rows: 16
+0007.283 () Processing table (MyISAM): vgk_ac_sent_history - will restore as: tq_ac_sent_history
+0007.294 () Atomic restore: dropping original table (wp_ac_sent_history)
+0007.294 () Atomic restore: renaming new table (tq_ac_sent_history) to final table name (wp_ac_sent_history)
+0007.297 () Search and replacing table: wp_ac_sent_history: rows: 195
+0007.299 () Processing table (MyISAM): vgk_ac_tiny_urls - will restore as: tq_ac_tiny_urls
+0007.309 () Atomic restore: dropping original table (wp_ac_tiny_urls)
+0007.309 () Atomic restore: renaming new table (tq_ac_tiny_urls) to final table name (wp_ac_tiny_urls)
+0007.312 () Search and replacing table: wp_ac_tiny_urls: rows: 0
+0007.312 () Processing table (InnoDB): vgk_ads_abandoned_emails - will restore as: tq_ads_abandoned_emails
+0007.324 () Atomic restore: dropping original table (wp_ads_abandoned_emails)
+0007.324 () Atomic restore: renaming new table (tq_ads_abandoned_emails) to final table name (wp_ads_abandoned_emails)
+0007.328 () Search and replacing table: wp_ads_abandoned_emails: rows: 0
+0007.328 () Processing table (InnoDB): vgk_ads_abandoned_flow - will restore as: tq_ads_abandoned_flow
+0007.347 () Atomic restore: dropping original table (wp_ads_abandoned_flow)
+0007.348 () Atomic restore: renaming new table (tq_ads_abandoned_flow) to final table name (wp_ads_abandoned_flow)
+0007.354 () Search and replacing table: wp_ads_abandoned_flow: rows: 0
+0007.354 () Processing table (InnoDB): vgk_ads_abandoned_statistic - will restore as: tq_ads_abandoned_statistic
+0007.369 () Atomic restore: dropping original table (wp_ads_abandoned_statistic)
+0007.370 () Atomic restore: renaming new table (tq_ads_abandoned_statistic) to final table name (wp_ads_abandoned_statistic)
+0007.373 () Search and replacing table: wp_ads_abandoned_statistic: rows: 0
+0007.373 () Processing table (MyISAM): vgk_ads_activities - will restore as: tq_ads_activities
+0007.382 () Atomic restore: dropping original table (wp_ads_activities)
+0007.382 () Atomic restore: renaming new table (tq_ads_activities) to final table name (wp_ads_activities)
+0007.384 () Search and replacing table: wp_ads_activities: rows: 0
+0007.385 () Processing table (MyISAM): vgk_ads_ali_meta - will restore as: tq_ads_ali_meta
+0007.393 () Atomic restore: dropping original table (wp_ads_ali_meta)
+0007.394 () Atomic restore: renaming new table (tq_ads_ali_meta) to final table name (wp_ads_ali_meta)
+0007.397 () Search and replacing table: wp_ads_ali_meta: rows: 0
+0007.397 () Processing table (MyISAM): vgk_ads_attributes - will restore as: tq_ads_attributes
+0007.408 () Atomic restore: dropping original table (wp_ads_attributes)
+0007.408 () Database queries processed: 200 in 7.36 seconds
+0007.408 () Atomic restore: renaming new table (tq_ads_attributes) to final table name (wp_ads_attributes)
+0007.410 () Search and replacing table: wp_ads_attributes: rows: 0
+0007.410 () Processing table (MyISAM): vgk_ads_categories - will restore as: tq_ads_categories
+0007.419 () Atomic restore: dropping original table (wp_ads_categories)
+0007.419 () Atomic restore: renaming new table (tq_ads_categories) to final table name (wp_ads_categories)
+0007.421 () Search and replacing table: wp_ads_categories: rows: 0
+0007.421 () Processing table (InnoDB): vgk_ads_email_templates - will restore as: tq_ads_email_templates
+0007.433 () Atomic restore: dropping original table (wp_ads_email_templates)
+0007.434 () Atomic restore: renaming new table (tq_ads_email_templates) to final table name (wp_ads_email_templates)
+0007.437 () Search and replacing table: wp_ads_email_templates: rows: 0
+0007.437 () Processing table (InnoDB): vgk_ads_facebook_attributes - will restore as: tq_ads_facebook_attributes
+0007.450 () Atomic restore: dropping original table (wp_ads_facebook_attributes)
+0007.450 () Atomic restore: renaming new table (tq_ads_facebook_attributes) to final table name (wp_ads_facebook_attributes)
+0007.453 () Search and replacing table: wp_ads_facebook_attributes: rows: 12
+0007.453 () Processing table (InnoDB): vgk_ads_facebook_processes - will restore as: tq_ads_facebook_processes
+0007.466 () Atomic restore: dropping original table (wp_ads_facebook_processes)
+0007.467 () Atomic restore: renaming new table (tq_ads_facebook_processes) to final table name (wp_ads_facebook_processes)
+0007.470 () Search and replacing table: wp_ads_facebook_processes: rows: 1
+0007.470 () Processing table (InnoDB): vgk_ads_google_attributes - will restore as: tq_ads_google_attributes
+0007.482 () Atomic restore: dropping original table (wp_ads_google_attributes)
+0007.482 () Atomic restore: renaming new table (tq_ads_google_attributes) to final table name (wp_ads_google_attributes)
+0007.485 () Search and replacing table: wp_ads_google_attributes: rows: 12
+0007.485 () Processing table (InnoDB): vgk_ads_google_processes - will restore as: tq_ads_google_processes
+0007.499 () Atomic restore: dropping original table (wp_ads_google_processes)
+0007.500 () Atomic restore: renaming new table (tq_ads_google_processes) to final table name (wp_ads_google_processes)
+0007.503 () Search and replacing table: wp_ads_google_processes: rows: 1
+0007.503 () Processing table (InnoDB): vgk_ads_googlemerchant_category - will restore as: tq_ads_googlemerchant_category
+0007.571 () Atomic restore: dropping original table (wp_ads_googlemerchant_category)
+0007.571 () Atomic restore: renaming new table (tq_ads_googlemerchant_category) to final table name (wp_ads_googlemerchant_category)
+0007.574 () Search and replacing table: wp_ads_googlemerchant_category: rows: 5427
+0007.601 () Searching and replacing reached row: 5000
+0007.604 () Processing table (InnoDB): vgk_ads_googlemerchant_category_relation - will restore as: tq_ads_googlemerchant_category_relation
+0007.617 () Atomic restore: dropping original table (wp_ads_googlemerchant_category_relation)
+0007.617 () Atomic restore: renaming new table (tq_ads_googlemerchant_category_relation) to final table name (wp_ads_googlemerchant_category_relation)
+0007.621 () Search and replacing table: wp_ads_googlemerchant_category_relation: rows: 89
+0007.622 () Processing table (MyISAM): vgk_ads_orders_item - will restore as: tq_ads_orders_item
+0007.636 () Atomic restore: dropping original table (wp_ads_orders_item)
+0007.636 () Atomic restore: renaming new table (tq_ads_orders_item) to final table name (wp_ads_orders_item)
+0007.639 () Search and replacing table: wp_ads_orders_item: rows: 0
+0007.639 () Processing table (MyISAM): vgk_ads_products - will restore as: tq_ads_products
+0007.648 () Atomic restore: dropping original table (wp_ads_products)
+0007.649 () Atomic restore: renaming new table (tq_ads_products) to final table name (wp_ads_products)
+0007.652 () Search and replacing table: wp_ads_products: rows: 0
+0007.652 () Processing table (MyISAM): vgk_ads_products_meta - will restore as: tq_ads_products_meta
+0007.660 () Atomic restore: dropping original table (wp_ads_products_meta)
+0007.661 () Atomic restore: renaming new table (tq_ads_products_meta) to final table name (wp_ads_products_meta)
+0007.663 () Search and replacing table: wp_ads_products_meta: rows: 0
+0007.663 () Processing table (MyISAM): vgk_adscountdown_products - will restore as: tq_adscountdown_products
+0007.672 () Atomic restore: dropping original table (wp_adscountdown_products)
+0007.672 () Atomic restore: renaming new table (tq_adscountdown_products) to final table name (wp_adscountdown_products)
+0007.675 () Search and replacing table: wp_adscountdown_products: rows: 47
+0007.675 () Processing table (InnoDB): vgk_adspop_products - will restore as: tq_adspop_products
+0007.688 () Atomic restore: dropping original table (wp_adspop_products)
+0007.688 () Atomic restore: renaming new table (tq_adspop_products) to final table name (wp_adspop_products)
+0007.691 () Search and replacing table: wp_adspop_products: rows: 13
+0007.692 () Processing table (InnoDB): vgk_adspop_recentsales - will restore as: tq_adspop_recentsales
+0007.706 () Atomic restore: dropping original table (wp_adspop_recentsales)
+0007.706 () Atomic restore: renaming new table (tq_adspop_recentsales) to final table name (wp_adspop_recentsales)
+0007.709 () Search and replacing table: wp_adspop_recentsales: rows: 19
+0007.711 () Processing table (InnoDB): vgk_adsupsell - will restore as: tq_adsupsell
+0007.723 () Atomic restore: dropping original table (wp_adsupsell)
+0007.724 () Atomic restore: renaming new table (tq_adsupsell) to final table name (wp_adsupsell)
+0007.728 () Search and replacing table: wp_adsupsell: rows: 13
+0007.728 () Processing table (InnoDB): vgk_adsupsell_products - will restore as: tq_adsupsell_products
+0007.742 () Atomic restore: dropping original table (wp_adsupsell_products)
+0007.742 () Atomic restore: renaming new table (tq_adsupsell_products) to final table name (wp_adsupsell_products)
+0007.746 () Search and replacing table: wp_adsupsell_products: rows: 45
+0007.746 () Processing table (InnoDB): vgk_adsurgency_social_proof - will restore as: tq_adsurgency_social_proof
+0007.762 () Database queries processed: 250 in 7.72 seconds
+0007.762 () Atomic restore: dropping original table (wp_adsurgency_social_proof)
+0007.762 () Atomic restore: renaming new table (tq_adsurgency_social_proof) to final table name (wp_adsurgency_social_proof)
+0007.766 () Search and replacing table: wp_adsurgency_social_proof: rows: 298
+0007.768 () Processing table (InnoDB): vgk_adsw_activities - will restore as: tq_adsw_activities
+0007.836 () Atomic restore: dropping original table (wp_adsw_activities)
+0007.837 () Atomic restore: renaming new table (tq_adsw_activities) to final table name (wp_adsw_activities)
+0007.840 () Search and replacing table: wp_adsw_activities: rows: 1661
+0007.863 () Processing table (InnoDB): vgk_adsw_ali_meta - will restore as: tq_adsw_ali_meta
+0007.944 () Atomic restore: dropping original table (wp_adsw_ali_meta)
+0007.944 () Atomic restore: renaming new table (tq_adsw_ali_meta) to final table name (wp_adsw_ali_meta)
+0007.948 () Search and replacing table: wp_adsw_ali_meta: rows: 254
+0007.990 () Processing table (MyISAM): vgk_adsw_comments_hash - will restore as: tq_adsw_comments_hash
+0008.002 () Atomic restore: dropping original table (wp_adsw_comments_hash)
+0008.002 () Atomic restore: renaming new table (tq_adsw_comments_hash) to final table name (wp_adsw_comments_hash)
+0008.005 () Search and replacing table: wp_adsw_comments_hash: rows: 0
+0008.005 () Processing table (MyISAM): vgk_adsw_search_analytics - will restore as: tq_adsw_search_analytics
+0008.021 () Atomic restore: dropping original table (wp_adsw_search_analytics)
+0008.021 () Atomic restore: renaming new table (tq_adsw_search_analytics) to final table name (wp_adsw_search_analytics)
+0008.024 () Search and replacing table: wp_adsw_search_analytics: rows: 494
+0008.028 () Processing table (MyISAM): vgk_adsw_task_upload_images - will restore as: tq_adsw_task_upload_images
+0008.040 () Atomic restore: dropping original table (wp_adsw_task_upload_images)
+0008.040 () Atomic restore: renaming new table (tq_adsw_task_upload_images) to final table name (wp_adsw_task_upload_images)
+0008.043 () Search and replacing table: wp_adsw_task_upload_images: rows: 0
+0008.043 () Processing table (MyISAM): vgk_adsw_variations - will restore as: tq_adsw_variations
+0008.052 () Atomic restore: dropping original table (wp_adsw_variations)
+0008.053 () Atomic restore: renaming new table (tq_adsw_variations) to final table name (wp_adsw_variations)
+0008.056 () Search and replacing table: wp_adsw_variations: rows: 0
+0008.056 () Processing table (MyISAM): vgk_aioseo_notifications - will restore as: tq_aioseo_notifications
+0008.069 () Atomic restore: dropping original table (wp_aioseo_notifications)
+0008.069 () Atomic restore: renaming new table (tq_aioseo_notifications) to final table name (wp_aioseo_notifications)
+0008.072 () Search and replacing table: wp_aioseo_notifications: rows: 2
+0008.072 () Processing table (MyISAM): vgk_aioseo_posts - will restore as: tq_aioseo_posts
+0008.230 () Atomic restore: dropping original table (wp_aioseo_posts)
+0008.230 () Atomic restore: renaming new table (tq_aioseo_posts) to final table name (wp_aioseo_posts)
+0008.235 () Search and replacing table: wp_aioseo_posts: rows: 4401
+0008.493 () Processing table (InnoDB): vgk_bbs_audits - will restore as: tq_bbs_audits
+0008.510 () Atomic restore: dropping original table (wp_bbs_audits)
+0008.510 () Atomic restore: renaming new table (tq_bbs_audits) to final table name (wp_bbs_audits)
+0008.514 () Search and replacing table: wp_bbs_audits: rows: 0
+0008.515 () Processing table (InnoDB): vgk_bbs_events - will restore as: tq_bbs_events
+0008.527 () Atomic restore: dropping original table (wp_bbs_events)
+0008.527 () Atomic restore: renaming new table (tq_bbs_events) to final table name (wp_bbs_events)
+0008.531 () Search and replacing table: wp_bbs_events: rows: 0
+0008.531 () Processing table (InnoDB): vgk_bbs_labels - will restore as: tq_bbs_labels
+0008.543 () Atomic restore: dropping original table (wp_bbs_labels)
+0008.543 () Atomic restore: renaming new table (tq_bbs_labels) to final table name (wp_bbs_labels)
+0008.547 () Search and replacing table: wp_bbs_labels: rows: 15
+0008.551 () Processing table (InnoDB): vgk_bbs_orders - will restore as: tq_bbs_orders
+0008.569 () Atomic restore: dropping original table (wp_bbs_orders)
+0008.570 () Atomic restore: renaming new table (tq_bbs_orders) to final table name (wp_bbs_orders)
+0008.574 () Search and replacing table: wp_bbs_orders: rows: 15
+0008.574 () Processing table (InnoDB): vgk_bbs_rules - will restore as: tq_bbs_rules
+0008.590 () Atomic restore: dropping original table (wp_bbs_rules)
+0008.590 () Atomic restore: renaming new table (tq_bbs_rules) to final table name (wp_bbs_rules)
+0008.594 () Search and replacing table: wp_bbs_rules: rows: 0
+0008.594 () Processing table (InnoDB): vgk_bio_dead_letter - will restore as: tq_bio_dead_letter
+0008.606 () Atomic restore: dropping original table (wp_bio_dead_letter)
+0008.606 () Atomic restore: renaming new table (tq_bio_dead_letter) to final table name (wp_bio_dead_letter)
+0008.610 () Search and replacing table: wp_bio_dead_letter: rows: 0
+0008.610 () Processing table (MyISAM): vgk_cartflows_ca_cart_abandonment - will restore as: tq_cartflows_ca_cart_abandonment
+0008.633 () Atomic restore: dropping original table (wp_cartflows_ca_cart_abandonment)
+0008.633 () Atomic restore: renaming new table (tq_cartflows_ca_cart_abandonment) to final table name (wp_cartflows_ca_cart_abandonment)
+0008.636 () Search and replacing table: wp_cartflows_ca_cart_abandonment: rows: 234
+0008.651 () Processing table (MyISAM): vgk_cartflows_ca_email_history - will restore as: tq_cartflows_ca_email_history
+0008.661 () Atomic restore: dropping original table (wp_cartflows_ca_email_history)
+0008.662 () Atomic restore: renaming new table (tq_cartflows_ca_email_history) to final table name (wp_cartflows_ca_email_history)
+0008.664 () Search and replacing table: wp_cartflows_ca_email_history: rows: 0
+0008.664 () Processing table (MyISAM): vgk_cartflows_ca_email_templates - will restore as: tq_cartflows_ca_email_templates
+0008.677 () Atomic restore: dropping original table (wp_cartflows_ca_email_templates)
+0008.677 () Atomic restore: renaming new table (tq_cartflows_ca_email_templates) to final table name (wp_cartflows_ca_email_templates)
+0008.679 () Search and replacing table: wp_cartflows_ca_email_templates: rows: 3
+0008.680 () Processing table (MyISAM): vgk_cartflows_ca_email_templates_meta - will restore as: tq_cartflows_ca_email_templates_meta
+0008.688 () Atomic restore: dropping original table (wp_cartflows_ca_email_templates_meta)
+0008.688 () Atomic restore: renaming new table (tq_cartflows_ca_email_templates_meta) to final table name (wp_cartflows_ca_email_templates_meta)
+0008.691 () Search and replacing table: wp_cartflows_ca_email_templates_meta: rows: 15
+0008.691 () Processing table (MyISAM): vgk_cartflows_visits - will restore as: tq_cartflows_visits
+0008.706 () Atomic restore: dropping original table (wp_cartflows_visits)
+0008.706 () Atomic restore: renaming new table (tq_cartflows_visits) to final table name (wp_cartflows_visits)
+0008.708 () Search and replacing table: wp_cartflows_visits: rows: 579
+0008.713 () Processing table (MyISAM): vgk_cartflows_visits_meta - will restore as: tq_cartflows_visits_meta
+0008.727 () Atomic restore: dropping original table (wp_cartflows_visits_meta)
+0008.728 () Atomic restore: renaming new table (tq_cartflows_visits_meta) to final table name (wp_cartflows_visits_meta)
+0008.730 () Search and replacing table: wp_cartflows_visits_meta: rows: 590
+0008.740 () Processing table (InnoDB): vgk_e_events - will restore as: tq_e_events
+0008.770 () Atomic restore: dropping original table (wp_e_events)
+0008.770 () Atomic restore: renaming new table (tq_e_events) to final table name (wp_e_events)
+0008.774 () Search and replacing table: wp_e_events: rows: 0
+0008.774 () Processing table (MyISAM): vgk_e_submissions - will restore as: tq_e_submissions
+0008.802 () Atomic restore: dropping original table (wp_e_submissions)
+0008.803 () Atomic restore: renaming new table (tq_e_submissions) to final table name (wp_e_submissions)
+0008.807 () Search and replacing table: wp_e_submissions: rows: 0
+0008.807 () Processing table (MyISAM): vgk_e_submissions_actions_log - will restore as: tq_e_submissions_actions_log
+0008.819 () Atomic restore: dropping original table (wp_e_submissions_actions_log)
+0008.819 () Atomic restore: renaming new table (tq_e_submissions_actions_log) to final table name (wp_e_submissions_actions_log)
+0008.822 () Search and replacing table: wp_e_submissions_actions_log: rows: 0
+0008.822 () Processing table (MyISAM): vgk_e_submissions_values - will restore as: tq_e_submissions_values
+0008.832 () Atomic restore: dropping original table (wp_e_submissions_values)
+0008.832 () Atomic restore: renaming new table (tq_e_submissions_values) to final table name (wp_e_submissions_values)
+0008.835 () Search and replacing table: wp_e_submissions_values: rows: 0
+0008.835 () Processing table (InnoDB): vgk_eta_affiliate_clicks - will restore as: tq_eta_affiliate_clicks
+0008.848 () Atomic restore: dropping original table (wp_eta_affiliate_clicks)
+0008.848 () Atomic restore: renaming new table (tq_eta_affiliate_clicks) to final table name (wp_eta_affiliate_clicks)
+0008.852 () Search and replacing table: wp_eta_affiliate_clicks: rows: 10
+0008.852 () Processing table (InnoDB): vgk_eta_affiliate_sales - will restore as: tq_eta_affiliate_sales
+0008.869 () Atomic restore: dropping original table (wp_eta_affiliate_sales)
+0008.869 () Atomic restore: renaming new table (tq_eta_affiliate_sales) to final table name (wp_eta_affiliate_sales)
+0008.873 () Search and replacing table: wp_eta_affiliate_sales: rows: 0
+0008.873 () Processing table (MyISAM): vgk_fsmpt_email_logs - will restore as: tq_fsmpt_email_logs
+0008.885 () Atomic restore: dropping original table (wp_fsmpt_email_logs)
+0008.885 () Atomic restore: renaming new table (tq_fsmpt_email_logs) to final table name (wp_fsmpt_email_logs)
+0008.888 () Search and replacing table: wp_fsmpt_email_logs: rows: 3
+0008.889 () Processing table (MyISAM): vgk_mailchimp_carts - will restore as: tq_mailchimp_carts
+0008.898 () Atomic restore: dropping original table (wp_mailchimp_carts)
+0008.899 () Atomic restore: renaming new table (tq_mailchimp_carts) to final table name (wp_mailchimp_carts)
+0008.901 () Search and replacing table: wp_mailchimp_carts: rows: 0
+0008.901 () Processing table (MyISAM): vgk_mailchimp_jobs - will restore as: tq_mailchimp_jobs
+0008.910 () Atomic restore: dropping original table (wp_mailchimp_jobs)
+0008.910 () Atomic restore: renaming new table (tq_mailchimp_jobs) to final table name (wp_mailchimp_jobs)
+0008.912 () Search and replacing table: wp_mailchimp_jobs: rows: 0
+0008.912 () Processing table (MyISAM): vgk_mailpoet_custom_fields - will restore as: tq_mailpoet_custom_fields
+0008.921 () Atomic restore: dropping original table (wp_mailpoet_custom_fields)
+0008.921 () Atomic restore: renaming new table (tq_mailpoet_custom_fields) to final table name (wp_mailpoet_custom_fields)
+0008.923 () Search and replacing table: wp_mailpoet_custom_fields: rows: 0
+0008.923 () Processing table (MyISAM): vgk_mailpoet_dynamic_segment_filters - will restore as: tq_mailpoet_dynamic_segment_filters
+0008.937 () Atomic restore: dropping original table (wp_mailpoet_dynamic_segment_filters)
+0008.937 () Atomic restore: renaming new table (tq_mailpoet_dynamic_segment_filters) to final table name (wp_mailpoet_dynamic_segment_filters)
+0008.940 () Search and replacing table: wp_mailpoet_dynamic_segment_filters: rows: 0
+0008.940 () Processing table (MyISAM): vgk_mailpoet_feature_flags - will restore as: tq_mailpoet_feature_flags
+0008.951 () Atomic restore: dropping original table (wp_mailpoet_feature_flags)
+0008.952 () Atomic restore: renaming new table (tq_mailpoet_feature_flags) to final table name (wp_mailpoet_feature_flags)
+0008.954 () Search and replacing table: wp_mailpoet_feature_flags: rows: 0
+0008.954 () Processing table (MyISAM): vgk_mailpoet_forms - will restore as: tq_mailpoet_forms
+0008.966 () Atomic restore: dropping original table (wp_mailpoet_forms)
+0008.966 () Atomic restore: renaming new table (tq_mailpoet_forms) to final table name (wp_mailpoet_forms)
+0008.968 () Search and replacing table: wp_mailpoet_forms: rows: 1
+0008.969 () Processing table (MyISAM): vgk_mailpoet_log - will restore as: tq_mailpoet_log
+0008.979 () Atomic restore: dropping original table (wp_mailpoet_log)
+0008.979 () Atomic restore: renaming new table (tq_mailpoet_log) to final table name (wp_mailpoet_log)
+0008.982 () Search and replacing table: wp_mailpoet_log: rows: 0
+0008.982 () Processing table (MyISAM): vgk_mailpoet_mapping_to_external_entities - will restore as: tq_mailpoet_mapping_to_external_entities
+0008.991 () Atomic restore: dropping original table (wp_mailpoet_mapping_to_external_entities)
+0008.992 () Atomic restore: renaming new table (tq_mailpoet_mapping_to_external_entities) to final table name (wp_mailpoet_mapping_to_external_entities)
+0008.994 () Search and replacing table: wp_mailpoet_mapping_to_external_entities: rows: 0
+0008.994 () Processing table (MyISAM): vgk_mailpoet_newsletter_links - will restore as: tq_mailpoet_newsletter_links
+0009.005 () Atomic restore: dropping original table (wp_mailpoet_newsletter_links)
+0009.006 () Atomic restore: renaming new table (tq_mailpoet_newsletter_links) to final table name (wp_mailpoet_newsletter_links)
+0009.008 () Search and replacing table: wp_mailpoet_newsletter_links: rows: 0
+0009.008 () Processing table (MyISAM): vgk_mailpoet_newsletter_option - will restore as: tq_mailpoet_newsletter_option
+0009.019 () Atomic restore: dropping original table (wp_mailpoet_newsletter_option)
+0009.019 () Atomic restore: renaming new table (tq_mailpoet_newsletter_option) to final table name (wp_mailpoet_newsletter_option)
+0009.022 () Search and replacing table: wp_mailpoet_newsletter_option: rows: 0
+0009.022 () Processing table (MyISAM): vgk_mailpoet_newsletter_option_fields - will restore as: tq_mailpoet_newsletter_option_fields
+0009.034 () Atomic restore: dropping original table (wp_mailpoet_newsletter_option_fields)
+0009.034 () Atomic restore: renaming new table (tq_mailpoet_newsletter_option_fields) to final table name (wp_mailpoet_newsletter_option_fields)
+0009.036 () Search and replacing table: wp_mailpoet_newsletter_option_fields: rows: 20
+0009.037 () Processing table (MyISAM): vgk_mailpoet_newsletter_posts - will restore as: tq_mailpoet_newsletter_posts
+0009.045 () Atomic restore: dropping original table (wp_mailpoet_newsletter_posts)
+0009.045 () Atomic restore: renaming new table (tq_mailpoet_newsletter_posts) to final table name (wp_mailpoet_newsletter_posts)
+0009.048 () Search and replacing table: wp_mailpoet_newsletter_posts: rows: 0
+0009.048 () Processing table (MyISAM): vgk_mailpoet_newsletter_segment - will restore as: tq_mailpoet_newsletter_segment
+0009.062 () Atomic restore: dropping original table (wp_mailpoet_newsletter_segment)
+0009.062 () Atomic restore: renaming new table (tq_mailpoet_newsletter_segment) to final table name (wp_mailpoet_newsletter_segment)
+0009.065 () Search and replacing table: wp_mailpoet_newsletter_segment: rows: 0
+0009.065 () Processing table (MyISAM): vgk_mailpoet_newsletter_templates - will restore as: tq_mailpoet_newsletter_templates
+0009.096 () Atomic restore: dropping original table (wp_mailpoet_newsletter_templates)
+0009.097 () Atomic restore: renaming new table (tq_mailpoet_newsletter_templates) to final table name (wp_mailpoet_newsletter_templates)
+0009.100 () Search and replacing table: wp_mailpoet_newsletter_templates: rows: 74
+0009.201 () Processing table (MyISAM): vgk_mailpoet_newsletters - will restore as: tq_mailpoet_newsletters
+0009.214 () Atomic restore: dropping original table (wp_mailpoet_newsletters)
+0009.214 () Atomic restore: renaming new table (tq_mailpoet_newsletters) to final table name (wp_mailpoet_newsletters)
+0009.218 () Search and replacing table: wp_mailpoet_newsletters: rows: 0
+0009.218 () Processing table (MyISAM): vgk_mailpoet_scheduled_task_subscribers - will restore as: tq_mailpoet_scheduled_task_subscribers
+0009.229 () Atomic restore: dropping original table (wp_mailpoet_scheduled_task_subscribers)
+0009.230 () Atomic restore: renaming new table (tq_mailpoet_scheduled_task_subscribers) to final table name (wp_mailpoet_scheduled_task_subscribers)
+0009.233 () Search and replacing table: wp_mailpoet_scheduled_task_subscribers: rows: 0
+0009.233 () Processing table (MyISAM): vgk_mailpoet_scheduled_tasks - will restore as: tq_mailpoet_scheduled_tasks
+0009.244 () Atomic restore: dropping original table (wp_mailpoet_scheduled_tasks)
+0009.244 () Atomic restore: renaming new table (tq_mailpoet_scheduled_tasks) to final table name (wp_mailpoet_scheduled_tasks)
+0009.247 () Search and replacing table: wp_mailpoet_scheduled_tasks: rows: 11
+0009.248 () Processing table (MyISAM): vgk_mailpoet_segments - will restore as: tq_mailpoet_segments
+0009.260 () Atomic restore: dropping original table (wp_mailpoet_segments)
+0009.261 () Atomic restore: renaming new table (tq_mailpoet_segments) to final table name (wp_mailpoet_segments)
+0009.263 () Search and replacing table: wp_mailpoet_segments: rows: 3
+0009.264 () Processing table (MyISAM): vgk_mailpoet_sending_queues - will restore as: tq_mailpoet_sending_queues
+0009.272 () Atomic restore: dropping original table (wp_mailpoet_sending_queues)
+0009.273 () Atomic restore: renaming new table (tq_mailpoet_sending_queues) to final table name (wp_mailpoet_sending_queues)
+0009.276 () Search and replacing table: wp_mailpoet_sending_queues: rows: 0
+0009.276 () Processing table (MyISAM): vgk_mailpoet_settings - will restore as: tq_mailpoet_settings
+0009.286 () Atomic restore: dropping original table (wp_mailpoet_settings)
+0009.287 () Atomic restore: renaming new table (tq_mailpoet_settings) to final table name (wp_mailpoet_settings)
+0009.289 () Search and replacing table: wp_mailpoet_settings: rows: 23
+0009.290 () Processing table (MyISAM): vgk_mailpoet_statistics_clicks - will restore as: tq_mailpoet_statistics_clicks
+0009.302 () Atomic restore: dropping original table (wp_mailpoet_statistics_clicks)
+0009.303 () Atomic restore: renaming new table (tq_mailpoet_statistics_clicks) to final table name (wp_mailpoet_statistics_clicks)
+0009.306 () Search and replacing table: wp_mailpoet_statistics_clicks: rows: 0
+0009.306 () Processing table (MyISAM): vgk_mailpoet_statistics_forms - will restore as: tq_mailpoet_statistics_forms
+0009.314 () Atomic restore: dropping original table (wp_mailpoet_statistics_forms)
+0009.314 () Atomic restore: renaming new table (tq_mailpoet_statistics_forms) to final table name (wp_mailpoet_statistics_forms)
+0009.317 () Search and replacing table: wp_mailpoet_statistics_forms: rows: 0
+0009.317 () Processing table (MyISAM): vgk_mailpoet_statistics_newsletters - will restore as: tq_mailpoet_statistics_newsletters
+0009.326 () Atomic restore: dropping original table (wp_mailpoet_statistics_newsletters)
+0009.326 () Atomic restore: renaming new table (tq_mailpoet_statistics_newsletters) to final table name (wp_mailpoet_statistics_newsletters)
+0009.329 () Search and replacing table: wp_mailpoet_statistics_newsletters: rows: 0
+0009.329 () Processing table (MyISAM): vgk_mailpoet_statistics_opens - will restore as: tq_mailpoet_statistics_opens
+0009.341 () Atomic restore: dropping original table (wp_mailpoet_statistics_opens)
+0009.341 () Atomic restore: renaming new table (tq_mailpoet_statistics_opens) to final table name (wp_mailpoet_statistics_opens)
+0009.346 () Search and replacing table: wp_mailpoet_statistics_opens: rows: 0
+0009.346 () Processing table (MyISAM): vgk_mailpoet_statistics_unsubscribes - will restore as: tq_mailpoet_statistics_unsubscribes
+0009.360 () Atomic restore: dropping original table (wp_mailpoet_statistics_unsubscribes)
+0009.360 () Atomic restore: renaming new table (tq_mailpoet_statistics_unsubscribes) to final table name (wp_mailpoet_statistics_unsubscribes)
+0009.363 () Search and replacing table: wp_mailpoet_statistics_unsubscribes: rows: 0
+0009.363 () Processing table (MyISAM): vgk_mailpoet_statistics_woocommerce_purchases - will restore as: tq_mailpoet_statistics_woocommerce_purchases
+0009.375 () Atomic restore: dropping original table (wp_mailpoet_statistics_woocommerce_purchases)
+0009.375 () Atomic restore: renaming new table (tq_mailpoet_statistics_woocommerce_purchases) to final table name (wp_mailpoet_statistics_woocommerce_purchases)
+0009.378 () Search and replacing table: wp_mailpoet_statistics_woocommerce_purchases: rows: 0
+0009.378 () Processing table (MyISAM): vgk_mailpoet_stats_notifications - will restore as: tq_mailpoet_stats_notifications
+0009.390 () Atomic restore: dropping original table (wp_mailpoet_stats_notifications)
+0009.390 () Atomic restore: renaming new table (tq_mailpoet_stats_notifications) to final table name (wp_mailpoet_stats_notifications)
+0009.393 () Search and replacing table: wp_mailpoet_stats_notifications: rows: 0
+0009.393 () Processing table (MyISAM): vgk_mailpoet_subscriber_custom_field - will restore as: tq_mailpoet_subscriber_custom_field
+0009.402 () Atomic restore: dropping original table (wp_mailpoet_subscriber_custom_field)
+0009.402 () Atomic restore: renaming new table (tq_mailpoet_subscriber_custom_field) to final table name (wp_mailpoet_subscriber_custom_field)
+0009.405 () Search and replacing table: wp_mailpoet_subscriber_custom_field: rows: 0
+0009.405 () Processing table (MyISAM): vgk_mailpoet_subscriber_ips - will restore as: tq_mailpoet_subscriber_ips
+0009.416 () Atomic restore: dropping original table (wp_mailpoet_subscriber_ips)
+0009.416 () Atomic restore: renaming new table (tq_mailpoet_subscriber_ips) to final table name (wp_mailpoet_subscriber_ips)
+0009.419 () Search and replacing table: wp_mailpoet_subscriber_ips: rows: 0
+0009.419 () Processing table (MyISAM): vgk_mailpoet_subscriber_segment - will restore as: tq_mailpoet_subscriber_segment
+0009.434 () Atomic restore: dropping original table (wp_mailpoet_subscriber_segment)
+0009.434 () Atomic restore: renaming new table (tq_mailpoet_subscriber_segment) to final table name (wp_mailpoet_subscriber_segment)
+0009.437 () Search and replacing table: wp_mailpoet_subscriber_segment: rows: 332
+0009.441 () Processing table (MyISAM): vgk_mailpoet_subscribers - will restore as: tq_mailpoet_subscribers
+0009.459 () Atomic restore: dropping original table (wp_mailpoet_subscribers)
+0009.459 () Atomic restore: renaming new table (tq_mailpoet_subscribers) to final table name (wp_mailpoet_subscribers)
+0009.463 () Search and replacing table: wp_mailpoet_subscribers: rows: 195
+0009.468 () Processing table (MyISAM): vgk_mailpoet_user_flags - will restore as: tq_mailpoet_user_flags
+0009.479 () Atomic restore: dropping original table (wp_mailpoet_user_flags)
+0009.480 () Atomic restore: renaming new table (tq_mailpoet_user_flags) to final table name (wp_mailpoet_user_flags)
+0009.482 () Search and replacing table: wp_mailpoet_user_flags: rows: 0
+0009.482 () Processing table (InnoDB): vgk_nextend2_image_storage - will restore as: tq_nextend2_image_storage
+0009.494 () Atomic restore: dropping original table (wp_nextend2_image_storage)
+0009.494 () Atomic restore: renaming new table (tq_nextend2_image_storage) to final table name (wp_nextend2_image_storage)
+0009.497 () Search and replacing table: wp_nextend2_image_storage: rows: 2
+0009.497 () Processing table (InnoDB): vgk_nextend2_section_storage - will restore as: tq_nextend2_section_storage
+0009.511 () Atomic restore: dropping original table (wp_nextend2_section_storage)
+0009.512 () Atomic restore: renaming new table (tq_nextend2_section_storage) to final table name (wp_nextend2_section_storage)
+0009.516 () Search and replacing table: wp_nextend2_section_storage: rows: 2
+0009.516 () Processing table (InnoDB): vgk_nextend2_smartslider3_generators - will restore as: tq_nextend2_smartslider3_generators
+0009.529 () Atomic restore: dropping original table (wp_nextend2_smartslider3_generators)
+0009.529 () Atomic restore: renaming new table (tq_nextend2_smartslider3_generators) to final table name (wp_nextend2_smartslider3_generators)
+0009.533 () Search and replacing table: wp_nextend2_smartslider3_generators: rows: 0
+0009.533 () Processing table (InnoDB): vgk_nextend2_smartslider3_sliders - will restore as: tq_nextend2_smartslider3_sliders
+0009.549 () Atomic restore: dropping original table (wp_nextend2_smartslider3_sliders)
+0009.550 () Atomic restore: renaming new table (tq_nextend2_smartslider3_sliders) to final table name (wp_nextend2_smartslider3_sliders)
+0009.554 () Search and replacing table: wp_nextend2_smartslider3_sliders: rows: 3
+0009.557 () Processing table (InnoDB): vgk_nextend2_smartslider3_sliders_xref - will restore as: tq_nextend2_smartslider3_sliders_xref
+0009.570 () Atomic restore: dropping original table (wp_nextend2_smartslider3_sliders_xref)
+0009.571 () Atomic restore: renaming new table (tq_nextend2_smartslider3_sliders_xref) to final table name (wp_nextend2_smartslider3_sliders_xref)
+0009.574 () Search and replacing table: wp_nextend2_smartslider3_sliders_xref: rows: 2
+0009.574 () Processing table (InnoDB): vgk_nextend2_smartslider3_slides - will restore as: tq_nextend2_smartslider3_slides
+0009.592 () Atomic restore: dropping original table (wp_nextend2_smartslider3_slides)
+0009.593 () Atomic restore: renaming new table (tq_nextend2_smartslider3_slides) to final table name (wp_nextend2_smartslider3_slides)
+0009.597 () Search and replacing table: wp_nextend2_smartslider3_slides: rows: 4
+0009.601 () Processing table (MyISAM): vgk_payment_discount - will restore as: tq_payment_discount
+0009.613 () Atomic restore: dropping original table (wp_payment_discount)
+0009.613 () Atomic restore: renaming new table (tq_payment_discount) to final table name (wp_payment_discount)
+0009.616 () Search and replacing table: wp_payment_discount: rows: 0
+0009.616 () Processing table (MyISAM): vgk_payment_transaction - will restore as: tq_payment_transaction
+0009.628 () Atomic restore: dropping original table (wp_payment_transaction)
+0009.629 () Atomic restore: renaming new table (tq_payment_transaction) to final table name (wp_payment_transaction)
+0009.633 () Search and replacing table: wp_payment_transaction: rows: 0
+0009.633 () Processing table (InnoDB): vgk_redirects - will restore as: tq_redirects
+0009.646 () Atomic restore: dropping original table (wp_redirects)
+0009.647 () Atomic restore: renaming new table (tq_redirects) to final table name (wp_redirects)
+0009.650 () Search and replacing table: wp_redirects: rows: 0
+0009.650 () Processing table (InnoDB): vgk_revslider_css - will restore as: tq_revslider_css
+0009.667 () Atomic restore: dropping original table (wp_revslider_css)
+0009.667 () Atomic restore: renaming new table (tq_revslider_css) to final table name (wp_revslider_css)
+0009.671 () Search and replacing table: wp_revslider_css: rows: 109
+0009.677 () Processing table (InnoDB): vgk_revslider_layer_animations - will restore as: tq_revslider_layer_animations
+0009.687 () Atomic restore: dropping original table (wp_revslider_layer_animations)
+0009.688 () Atomic restore: renaming new table (tq_revslider_layer_animations) to final table name (wp_revslider_layer_animations)
+0009.691 () Search and replacing table: wp_revslider_layer_animations: rows: 0
+0009.691 () Processing table (InnoDB): vgk_revslider_navigations - will restore as: tq_revslider_navigations
+0009.705 () Atomic restore: dropping original table (wp_revslider_navigations)
+0009.705 () Atomic restore: renaming new table (tq_revslider_navigations) to final table name (wp_revslider_navigations)
+0009.709 () Search and replacing table: wp_revslider_navigations: rows: 0
+0009.709 () Processing table (InnoDB): vgk_revslider_sliders - will restore as: tq_revslider_sliders
+0009.733 () Atomic restore: dropping original table (wp_revslider_sliders)
+0009.733 () Atomic restore: renaming new table (tq_revslider_sliders) to final table name (wp_revslider_sliders)
+0009.736 () Search and replacing table: wp_revslider_sliders: rows: 0
+0009.736 () Processing table (InnoDB): vgk_revslider_slides - will restore as: tq_revslider_slides
+0009.746 () Atomic restore: dropping original table (wp_revslider_slides)
+0009.746 () Atomic restore: renaming new table (tq_revslider_slides) to final table name (wp_revslider_slides)
+0009.750 () Search and replacing table: wp_revslider_slides: rows: 0
+0009.750 () Processing table (InnoDB): vgk_revslider_static_slides - will restore as: tq_revslider_static_slides
+0009.763 () Atomic restore: dropping original table (wp_revslider_static_slides)
+0009.763 () Atomic restore: renaming new table (tq_revslider_static_slides) to final table name (wp_revslider_static_slides)
+0009.766 () Search and replacing table: wp_revslider_static_slides: rows: 0
+0009.766 () Processing table (InnoDB): vgk_sgs_log_events - will restore as: tq_sgs_log_events
+0009.786 () Atomic restore: dropping original table (wp_sgs_log_events)
+0009.786 () Atomic restore: renaming new table (tq_sgs_log_events) to final table name (wp_sgs_log_events)
+0009.790 () Search and replacing table: wp_sgs_log_events: rows: 359
+0009.796 () Processing table (InnoDB): vgk_sgs_log_visitors - will restore as: tq_sgs_log_visitors
+0009.809 () Atomic restore: dropping original table (wp_sgs_log_visitors)
+0009.809 () Atomic restore: renaming new table (tq_sgs_log_visitors) to final table name (wp_sgs_log_visitors)
+0009.812 () Search and replacing table: wp_sgs_log_visitors: rows: 84
+0009.813 () Processing table (InnoDB): vgk_shopmagic_log_data - will restore as: tq_shopmagic_log_data
+0009.828 () Atomic restore: dropping original table (wp_shopmagic_log_data)
+0009.828 () Atomic restore: renaming new table (tq_shopmagic_log_data) to final table name (wp_shopmagic_log_data)
+0009.831 () Search and replacing table: wp_shopmagic_log_data: rows: 5
+0009.832 () Processing table (MyISAM): vgk_short_link_clicks - will restore as: tq_short_link_clicks
+0009.846 () Atomic restore: dropping original table (wp_short_link_clicks)
+0009.847 () Atomic restore: renaming new table (tq_short_link_clicks) to final table name (wp_short_link_clicks)
+0009.849 () Search and replacing table: wp_short_link_clicks: rows: 1
+0009.850 () Processing table (MyISAM): vgk_short_link_replacements - will restore as: tq_short_link_replacements
+0009.861 () Atomic restore: dropping original table (wp_short_link_replacements)
+0009.861 () Atomic restore: renaming new table (tq_short_link_replacements) to final table name (wp_short_link_replacements)
+0009.863 () Search and replacing table: wp_short_link_replacements: rows: 1
+0009.864 () Processing table (MyISAM): vgk_short_links - will restore as: tq_short_links
+0009.873 () Atomic restore: dropping original table (wp_short_links)
+0009.874 () Atomic restore: renaming new table (tq_short_links) to final table name (wp_short_links)
+0009.877 () Search and replacing table: wp_short_links: rows: 1
+0009.877 () Processing table (MyISAM): vgk_shortpixel_folders - will restore as: tq_shortpixel_folders
+0009.887 () Atomic restore: dropping original table (wp_shortpixel_folders)
+0009.887 () Atomic restore: renaming new table (tq_shortpixel_folders) to final table name (wp_shortpixel_folders)
+0009.890 () Search and replacing table: wp_shortpixel_folders: rows: 0
+0009.890 () Processing table (MyISAM): vgk_shortpixel_meta - will restore as: tq_shortpixel_meta
+0009.900 () Atomic restore: dropping original table (wp_shortpixel_meta)
+0009.901 () Atomic restore: renaming new table (tq_shortpixel_meta) to final table name (wp_shortpixel_meta)
+0009.904 () Search and replacing table: wp_shortpixel_meta: rows: 0
+0009.904 () Processing table (MyISAM): vgk_smush_dir_images - will restore as: tq_smush_dir_images
+0009.914 () Atomic restore: dropping original table (wp_smush_dir_images)
+0009.914 () Atomic restore: renaming new table (tq_smush_dir_images) to final table name (wp_smush_dir_images)
+0009.917 () Search and replacing table: wp_smush_dir_images: rows: 0
+0009.917 () Processing table (MyISAM): vgk_social_users - will restore as: tq_social_users
+0009.919 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+0009.926 () Atomic restore: dropping original table (wp_social_users)
+0009.926 () Atomic restore: renaming new table (tq_social_users) to final table name (wp_social_users)
+0009.928 () Search and replacing table: wp_social_users: rows: 0
+0009.928 () Processing table (MyISAM): vgk_sr_events - will restore as: tq_sr_events
+0010.071 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+0010.081 () Atomic restore: dropping original table (wp_sr_events)
+0010.082 () Atomic restore: renaming new table (tq_sr_events) to final table name (wp_sr_events)
+0010.085 () Search and replacing table: wp_sr_events: rows: 16280
+0010.152 () Searching and replacing reached row: 5000
+0010.229 () Searching and replacing reached row: 10000
+0010.314 () Searching and replacing reached row: 15000
+0010.359 () Processing table (MyISAM): vgk_sr_media - will restore as: tq_sr_media
+0010.371 () Atomic restore: dropping original table (wp_sr_media)
+0010.371 () Atomic restore: renaming new table (tq_sr_media) to final table name (wp_sr_media)
+0010.374 () Search and replacing table: wp_sr_media: rows: 0
+0010.374 () Processing table (MyISAM): vgk_sr_media_albums - will restore as: tq_sr_media_albums
+0010.386 () Atomic restore: dropping original table (wp_sr_media_albums)
+0010.386 () Atomic restore: renaming new table (tq_sr_media_albums) to final table name (wp_sr_media_albums)
+0010.388 () Search and replacing table: wp_sr_media_albums: rows: 1
+0010.389 () Processing table (MyISAM): vgk_sr_objects - will restore as: tq_sr_objects
+0010.401 () Atomic restore: dropping original table (wp_sr_objects)
+0010.402 () Atomic restore: renaming new table (tq_sr_objects) to final table name (wp_sr_objects)
+0010.404 () Search and replacing table: wp_sr_objects: rows: 33
+0010.405 () Processing table (MyISAM): vgk_sr_spinners - will restore as: tq_sr_spinners
+0010.414 () Atomic restore: dropping original table (wp_sr_spinners)
+0010.414 () Atomic restore: renaming new table (tq_sr_spinners) to final table name (wp_sr_spinners)
+0010.416 () Search and replacing table: wp_sr_spinners: rows: 90
+0010.417 () Processing table (MyISAM): vgk_sr_stat_posts - will restore as: tq_sr_stat_posts
+0010.431 () Database queries processed: 500 in 10.39 seconds
+0010.431 () Atomic restore: dropping original table (wp_sr_stat_posts)
+0010.432 () Atomic restore: renaming new table (tq_sr_stat_posts) to final table name (wp_sr_stat_posts)
+0010.434 () Search and replacing table: wp_sr_stat_posts: rows: 356
+0010.440 () Processing table (MyISAM): vgk_sr_stat_profile - will restore as: tq_sr_stat_profile
+0010.450 () Atomic restore: dropping original table (wp_sr_stat_profile)
+0010.451 () Atomic restore: renaming new table (tq_sr_stat_profile) to final table name (wp_sr_stat_profile)
+0010.453 () Search and replacing table: wp_sr_stat_profile: rows: 109
+0010.455 () Processing table (MyISAM): vgk_sr_statistics - will restore as: tq_sr_statistics
+0010.463 () Atomic restore: dropping original table (wp_sr_statistics)
+0010.463 () Atomic restore: renaming new table (tq_sr_statistics) to final table name (wp_sr_statistics)
+0010.466 () Search and replacing table: wp_sr_statistics: rows: 0
+0010.466 () Processing table (MyISAM): vgk_tm_taskmeta - will restore as: tq_tm_taskmeta
+0010.480 () Atomic restore: dropping original table (wp_tm_taskmeta)
+0010.481 () Atomic restore: renaming new table (tq_tm_taskmeta) to final table name (wp_tm_taskmeta)
+0010.483 () Search and replacing table: wp_tm_taskmeta: rows: 41
+0010.487 () Processing table (MyISAM): vgk_tm_tasks - will restore as: tq_tm_tasks
+0010.501 () Atomic restore: dropping original table (wp_tm_tasks)
+0010.501 () Atomic restore: renaming new table (tq_tm_tasks) to final table name (wp_tm_tasks)
+0010.504 () Search and replacing table: wp_tm_tasks: rows: 41
+0010.508 () Processing table (MyISAM): vgk_wc_admin_note_actions - will restore as: tq_wc_admin_note_actions
+0010.519 () Atomic restore: dropping original table (wp_wc_admin_note_actions)
+0010.519 () Atomic restore: renaming new table (tq_wc_admin_note_actions) to final table name (wp_wc_admin_note_actions)
+0010.522 () Search and replacing table: wp_wc_admin_note_actions: rows: 31
+0010.523 () Processing table (MyISAM): vgk_wc_admin_notes - will restore as: tq_wc_admin_notes
+0010.534 () Atomic restore: dropping original table (wp_wc_admin_notes)
+0010.535 () Atomic restore: renaming new table (tq_wc_admin_notes) to final table name (wp_wc_admin_notes)
+0010.538 () Search and replacing table: wp_wc_admin_notes: rows: 23
+0010.539 () Processing table (MyISAM): vgk_wc_customer_lookup - will restore as: tq_wc_customer_lookup
+0010.621 () Atomic restore: dropping original table (wp_wc_customer_lookup)
+0010.621 () Atomic restore: renaming new table (tq_wc_customer_lookup) to final table name (wp_wc_customer_lookup)
+0010.627 () Search and replacing table: wp_wc_customer_lookup: rows: 3472
+0010.685 () Processing table (InnoDB): vgk_wc_download_log - will restore as: tq_wc_download_log
+0010.702 () Atomic restore: dropping original table (wp_wc_download_log)
+0010.702 () Atomic restore: renaming new table (tq_wc_download_log) to final table name (wp_wc_download_log)
+0010.707 () Search and replacing table: wp_wc_download_log: rows: 0
+0010.707 () Processing table (InnoDB): vgk_wc_order_addresses - will restore as: tq_wc_order_addresses
+0010.719 () Atomic restore: dropping original table (wp_wc_order_addresses)
+0010.720 () Atomic restore: renaming new table (tq_wc_order_addresses) to final table name (wp_wc_order_addresses)
+0010.724 () Search and replacing table: wp_wc_order_addresses: rows: 0
+0010.724 () Processing table (MyISAM): vgk_wc_order_coupon_lookup - will restore as: tq_wc_order_coupon_lookup
+0010.736 () Atomic restore: dropping original table (wp_wc_order_coupon_lookup)
+0010.736 () Atomic restore: renaming new table (tq_wc_order_coupon_lookup) to final table name (wp_wc_order_coupon_lookup)
+0010.740 () Search and replacing table: wp_wc_order_coupon_lookup: rows: 0
+0010.740 () Processing table (InnoDB): vgk_wc_order_operational_data - will restore as: tq_wc_order_operational_data
+0010.755 () Atomic restore: dropping original table (wp_wc_order_operational_data)
+0010.755 () Atomic restore: renaming new table (tq_wc_order_operational_data) to final table name (wp_wc_order_operational_data)
+0010.760 () Search and replacing table: wp_wc_order_operational_data: rows: 0
+0010.760 () Processing table (MyISAM): vgk_wc_order_product_lookup - will restore as: tq_wc_order_product_lookup
+0010.774 () Atomic restore: dropping original table (wp_wc_order_product_lookup)
+0010.775 () Atomic restore: renaming new table (tq_wc_order_product_lookup) to final table name (wp_wc_order_product_lookup)
+0010.778 () Search and replacing table: wp_wc_order_product_lookup: rows: 65
+0010.780 () Processing table (MyISAM): vgk_wc_order_stats - will restore as: tq_wc_order_stats
+0010.793 () Atomic restore: dropping original table (wp_wc_order_stats)
+0010.793 () Atomic restore: renaming new table (tq_wc_order_stats) to final table name (wp_wc_order_stats)
+0010.797 () Search and replacing table: wp_wc_order_stats: rows: 69
+0010.799 () Processing table (MyISAM): vgk_wc_order_tax_lookup - will restore as: tq_wc_order_tax_lookup
+0010.811 () Atomic restore: dropping original table (wp_wc_order_tax_lookup)
+0010.811 () Atomic restore: renaming new table (tq_wc_order_tax_lookup) to final table name (wp_wc_order_tax_lookup)
+0010.814 () Search and replacing table: wp_wc_order_tax_lookup: rows: 0
+0010.815 () Processing table (InnoDB): vgk_wc_orders - will restore as: tq_wc_orders
+0010.832 () Atomic restore: dropping original table (wp_wc_orders)
+0010.832 () Atomic restore: renaming new table (tq_wc_orders) to final table name (wp_wc_orders)
+0010.840 () Search and replacing table: wp_wc_orders: rows: 0
+0010.840 () Processing table (InnoDB): vgk_wc_orders_meta - will restore as: tq_wc_orders_meta
+0010.853 () Atomic restore: dropping original table (wp_wc_orders_meta)
+0010.854 () Atomic restore: renaming new table (tq_wc_orders_meta) to final table name (wp_wc_orders_meta)
+0010.859 () Search and replacing table: wp_wc_orders_meta: rows: 0
+0010.859 () Processing table (InnoDB): vgk_wc_product_attributes_lookup - will restore as: tq_wc_product_attributes_lookup
+0010.874 () Atomic restore: dropping original table (wp_wc_product_attributes_lookup)
+0010.875 () Atomic restore: renaming new table (tq_wc_product_attributes_lookup) to final table name (wp_wc_product_attributes_lookup)
+0010.879 () Search and replacing table: wp_wc_product_attributes_lookup: rows: 0
+0010.879 () Processing table (InnoDB): vgk_wc_product_download_directories - will restore as: tq_wc_product_download_directories
+0010.894 () Atomic restore: dropping original table (wp_wc_product_download_directories)
+0010.895 () Atomic restore: renaming new table (tq_wc_product_download_directories) to final table name (wp_wc_product_download_directories)
+0010.899 () Search and replacing table: wp_wc_product_download_directories: rows: 2
+0010.900 () Processing table (MyISAM): vgk_wc_rate_limits - will restore as: tq_wc_rate_limits
+0010.911 () Atomic restore: dropping original table (wp_wc_rate_limits)
+0010.911 () Atomic restore: renaming new table (tq_wc_rate_limits) to final table name (wp_wc_rate_limits)
+0010.914 () Search and replacing table: wp_wc_rate_limits: rows: 0
+0010.914 () Processing table (InnoDB): vgk_wc_webhooks - will restore as: tq_wc_webhooks
+0010.928 () Atomic restore: dropping original table (wp_wc_webhooks)
+0010.928 () Atomic restore: renaming new table (tq_wc_webhooks) to final table name (wp_wc_webhooks)
+0010.932 () Search and replacing table: wp_wc_webhooks: rows: 21
+0010.933 () Processing table (MyISAM): vgk_wcepp_messages - will restore as: tq_wcepp_messages
+0010.944 () Atomic restore: dropping original table (wp_wcepp_messages)
+0010.945 () Atomic restore: renaming new table (tq_wcepp_messages) to final table name (wp_wcepp_messages)
+0010.947 () Search and replacing table: wp_wcepp_messages: rows: 0
+0010.947 () Processing table (MyISAM): vgk_wcm_sds_brands - will restore as: tq_wcm_sds_brands
+0010.957 () Atomic restore: dropping original table (wp_wcm_sds_brands)
+0010.957 () Atomic restore: renaming new table (tq_wcm_sds_brands) to final table name (wp_wcm_sds_brands)
+0010.959 () Search and replacing table: wp_wcm_sds_brands: rows: 28
+0010.960 () Processing table (InnoDB): vgk_wcsc_error_logs - will restore as: tq_wcsc_error_logs
+0010.971 () Atomic restore: dropping original table (wp_wcsc_error_logs)
+0010.971 () Atomic restore: renaming new table (tq_wcsc_error_logs) to final table name (wp_wcsc_error_logs)
+0010.974 () Search and replacing table: wp_wcsc_error_logs: rows: 2
+0010.975 () Processing table (InnoDB): vgk_wcsc_logs - will restore as: tq_wcsc_logs
+0010.990 () Atomic restore: dropping original table (wp_wcsc_logs)
+0010.991 () Atomic restore: renaming new table (tq_wcsc_logs) to final table name (wp_wcsc_logs)
+0010.994 () Search and replacing table: wp_wcsc_logs: rows: 44
+0010.995 () Processing table (MyISAM): vgk_wfblockediplog - will restore as: tq_wfblockediplog
+0011.006 () Atomic restore: dropping original table (wp_wfblockediplog)
+0011.006 () Atomic restore: renaming new table (tq_wfblockediplog) to final table name (wp_wfblockediplog)
+0011.007 () Skipping this table: data in this table (wp_wfblockediplog) should not be search/replaced
+0011.007 () Processing table (MyISAM): vgk_wfblocks7 - will restore as: tq_wfblocks7
+0011.019 () Atomic restore: dropping original table (wp_wfblocks7)
+0011.019 () Atomic restore: renaming new table (tq_wfblocks7) to final table name (wp_wfblocks7)
+0011.022 () Search and replacing table: wp_wfblocks7: rows: 0
+0011.022 () Processing table (MyISAM): vgk_wfconfig - will restore as: tq_wfconfig
+0011.045 () Atomic restore: dropping original table (wp_wfconfig)
+0011.045 () Atomic restore: renaming new table (tq_wfconfig) to final table name (wp_wfconfig)
+0011.047 () Search and replacing table: wp_wfconfig: rows: 262
+0011.052 () Processing table (MyISAM): vgk_wfcrawlers - will restore as: tq_wfcrawlers
+0011.063 () Atomic restore: dropping original table (wp_wfcrawlers)
+0011.063 () Atomic restore: renaming new table (tq_wfcrawlers) to final table name (wp_wfcrawlers)
+0011.067 () Search and replacing table: wp_wfcrawlers: rows: 4
+0011.067 () Processing table (MyISAM): vgk_wffilechanges - will restore as: tq_wffilechanges
+0011.069 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+0011.096 () Atomic restore: dropping original table (wp_wffilechanges)
+0011.097 () Atomic restore: renaming new table (tq_wffilechanges) to final table name (wp_wffilechanges)
+0011.099 () Search and replacing table: wp_wffilechanges: rows: 0
+0011.099 () Processing table (MyISAM): vgk_wffilemods - will restore as: tq_wffilemods
+0011.295 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+0011.303 () Atomic restore: dropping original table (wp_wffilemods)
+0011.303 () Atomic restore: renaming new table (tq_wffilemods) to final table name (wp_wffilemods)
+0011.305 () Skipping this table: data in this table (wp_wffilemods) should not be search/replaced
+0011.305 () Processing table (MyISAM): vgk_wfhits - will restore as: tq_wfhits
+0011.328 () Atomic restore: dropping original table (wp_wfhits)
+0011.328 () Atomic restore: renaming new table (tq_wfhits) to final table name (wp_wfhits)
+0011.330 () Skipping this table: data in this table (wp_wfhits) should not be search/replaced
+0011.330 () Processing table (MyISAM): vgk_wfhoover - will restore as: tq_wfhoover
+0011.341 () Atomic restore: dropping original table (wp_wfhoover)
+0011.341 () Atomic restore: renaming new table (tq_wfhoover) to final table name (wp_wfhoover)
+0011.343 () Search and replacing table: wp_wfhoover: rows: 0
+0011.343 () Processing table (MyISAM): vgk_wfissues - will restore as: tq_wfissues
+0011.346 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+0011.355 () Atomic restore: dropping original table (wp_wfissues)
+0011.355 () Atomic restore: renaming new table (tq_wfissues) to final table name (wp_wfissues)
+0011.359 () Search and replacing table: wp_wfissues: rows: 3
+0011.359 () Processing table (MyISAM): vgk_wfknownfilelist - will restore as: tq_wfknownfilelist
+0011.630 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+0011.641 () Atomic restore: dropping original table (wp_wfknownfilelist)
+0011.642 () Atomic restore: renaming new table (tq_wfknownfilelist) to final table name (wp_wfknownfilelist)
+0011.644 () Search and replacing table: wp_wfknownfilelist: rows: 46939
+0011.675 () Searching and replacing reached row: 5000
+0011.714 () Searching and replacing reached row: 10000
+0011.763 () Searching and replacing reached row: 15000
+0011.820 () Searching and replacing reached row: 20000
+0011.884 () Searching and replacing reached row: 25000
+0011.959 () Searching and replacing reached row: 30000
+0012.043 () Searching and replacing reached row: 35000
+0012.134 () Searching and replacing reached row: 40000
+0012.234 () Searching and replacing reached row: 45000
+0012.325 () Processing table (MyISAM): vgk_wflivetraffichuman - will restore as: tq_wflivetraffichuman
+0012.337 () Atomic restore: dropping original table (wp_wflivetraffichuman)
+0012.337 () Atomic restore: renaming new table (tq_wflivetraffichuman) to final table name (wp_wflivetraffichuman)
+0012.339 () Search and replacing table: wp_wflivetraffichuman: rows: 0
+0012.339 () Processing table (MyISAM): vgk_wflocs - will restore as: tq_wflocs
+0012.351 () Atomic restore: dropping original table (wp_wflocs)
+0012.351 () Atomic restore: renaming new table (tq_wflocs) to final table name (wp_wflocs)
+0012.354 () Search and replacing table: wp_wflocs: rows: 0
+0012.354 () Processing table (MyISAM): vgk_wflogins - will restore as: tq_wflogins
+0012.375 () Atomic restore: dropping original table (wp_wflogins)
+0012.376 () Atomic restore: renaming new table (tq_wflogins) to final table name (wp_wflogins)
+0012.378 () Search and replacing table: wp_wflogins: rows: 567
+0012.387 () Processing table (InnoDB): vgk_wfls_2fa_secrets - will restore as: tq_wfls_2fa_secrets
+0012.399 () Atomic restore: dropping original table (wp_wfls_2fa_secrets)
+0012.399 () Atomic restore: renaming new table (tq_wfls_2fa_secrets) to final table name (wp_wfls_2fa_secrets)
+0012.403 () Search and replacing table: wp_wfls_2fa_secrets: rows: 1
+0012.403 () Processing table (InnoDB): vgk_wfls_settings - will restore as: tq_wfls_settings
+0012.414 () Atomic restore: dropping original table (wp_wfls_settings)
+0012.414 () Atomic restore: renaming new table (tq_wfls_settings) to final table name (wp_wfls_settings)
+0012.417 () Search and replacing table: wp_wfls_settings: rows: 19
+0012.418 () Processing table (MyISAM): vgk_wfnotifications - will restore as: tq_wfnotifications
+0012.427 () Atomic restore: dropping original table (wp_wfnotifications)
+0012.427 () Atomic restore: renaming new table (tq_wfnotifications) to final table name (wp_wfnotifications)
+0012.430 () Search and replacing table: wp_wfnotifications: rows: 20
+0012.432 () Processing table (MyISAM): vgk_wfpendingissues - will restore as: tq_wfpendingissues
+0012.444 () Atomic restore: dropping original table (wp_wfpendingissues)
+0012.444 () Atomic restore: renaming new table (tq_wfpendingissues) to final table name (wp_wfpendingissues)
+0012.447 () Search and replacing table: wp_wfpendingissues: rows: 2
+0012.447 () Processing table (MyISAM): vgk_wfreversecache - will restore as: tq_wfreversecache
+0012.456 () Atomic restore: dropping original table (wp_wfreversecache)
+0012.456 () Atomic restore: renaming new table (tq_wfreversecache) to final table name (wp_wfreversecache)
+0012.458 () Search and replacing table: wp_wfreversecache: rows: 4
+0012.458 () Processing table (MyISAM): vgk_wfsnipcache - will restore as: tq_wfsnipcache
+0012.471 () Atomic restore: dropping original table (wp_wfsnipcache)
+0012.472 () Atomic restore: renaming new table (tq_wfsnipcache) to final table name (wp_wfsnipcache)
+0012.474 () Search and replacing table: wp_wfsnipcache: rows: 0
+0012.474 () Processing table (MyISAM): vgk_wfstatus - will restore as: tq_wfstatus
+0012.494 () Atomic restore: dropping original table (wp_wfstatus)
+0012.495 () Atomic restore: renaming new table (tq_wfstatus) to final table name (wp_wfstatus)
+0012.497 () Search and replacing table: wp_wfstatus: rows: 977
+0012.507 () Processing table (MyISAM): vgk_wftrafficrates - will restore as: tq_wftrafficrates
+0012.516 () Atomic restore: dropping original table (wp_wftrafficrates)
+0012.516 () Atomic restore: renaming new table (tq_wftrafficrates) to final table name (wp_wftrafficrates)
+0012.518 () Search and replacing table: wp_wftrafficrates: rows: 0
+0012.518 () Processing table (InnoDB): vgk_woocommerce_api_keys - will restore as: tq_woocommerce_api_keys
+0012.536 () Atomic restore: dropping original table (wp_woocommerce_api_keys)
+0012.536 () Atomic restore: renaming new table (tq_woocommerce_api_keys) to final table name (wp_woocommerce_api_keys)
+0012.540 () Search and replacing table: wp_woocommerce_api_keys: rows: 7
+0012.541 () Processing table (InnoDB): vgk_woocommerce_attribute_taxonomies - will restore as: tq_woocommerce_attribute_taxonomies
+0012.556 () Atomic restore: dropping original table (wp_woocommerce_attribute_taxonomies)
+0012.556 () Atomic restore: renaming new table (tq_woocommerce_attribute_taxonomies) to final table name (wp_woocommerce_attribute_taxonomies)
+0012.559 () Search and replacing table: wp_woocommerce_attribute_taxonomies: rows: 5
+0012.559 () Processing table (InnoDB): vgk_woocommerce_downloadable_product_permissions - will restore as: tq_woocommerce_downloadable_product_permissions
+0012.574 () Atomic restore: dropping original table (wp_woocommerce_downloadable_product_permissions)
+0012.574 () Atomic restore: renaming new table (tq_woocommerce_downloadable_product_permissions) to final table name (wp_woocommerce_downloadable_product_permissions)
+0012.579 () Search and replacing table: wp_woocommerce_downloadable_product_permissions: rows: 0
+0012.579 () Processing table (InnoDB): vgk_woocommerce_log - will restore as: tq_woocommerce_log
+0012.590 () Atomic restore: dropping original table (wp_woocommerce_log)
+0012.590 () Atomic restore: renaming new table (tq_woocommerce_log) to final table name (wp_woocommerce_log)
+0012.593 () Search and replacing table: wp_woocommerce_log: rows: 0
+0012.593 () Processing table (InnoDB): vgk_woocommerce_order_items - will restore as: tq_woocommerce_order_items
+0012.607 () Atomic restore: dropping original table (wp_woocommerce_order_items)
+0012.608 () Atomic restore: renaming new table (tq_woocommerce_order_items) to final table name (wp_woocommerce_order_items)
+0012.610 () Skipping this table: data in this table (wp_woocommerce_order_items) should not be search/replaced
+0012.610 () Processing table (InnoDB): vgk_woocommerce_payment_tokens - will restore as: tq_woocommerce_payment_tokens
+0012.622 () Atomic restore: dropping original table (wp_woocommerce_payment_tokens)
+0012.622 () Atomic restore: renaming new table (tq_woocommerce_payment_tokens) to final table name (wp_woocommerce_payment_tokens)
+0012.626 () Search and replacing table: wp_woocommerce_payment_tokens: rows: 0
+0012.626 () Processing table (InnoDB): vgk_woocommerce_sessions - will restore as: tq_woocommerce_sessions
+0012.639 () Atomic restore: dropping original table (wp_woocommerce_sessions)
+0012.640 () Atomic restore: renaming new table (tq_woocommerce_sessions) to final table name (wp_woocommerce_sessions)
+0012.641 () Skipping this table: data in this table (wp_woocommerce_sessions) should not be search/replaced
+0012.642 () Processing table (InnoDB): vgk_woocommerce_shipping_zone_locations - will restore as: tq_woocommerce_shipping_zone_locations
+0012.656 () Atomic restore: dropping original table (wp_woocommerce_shipping_zone_locations)
+0012.656 () Atomic restore: renaming new table (tq_woocommerce_shipping_zone_locations) to final table name (wp_woocommerce_shipping_zone_locations)
+0012.660 () Search and replacing table: wp_woocommerce_shipping_zone_locations: rows: 8
+0012.660 () Processing table (InnoDB): vgk_woocommerce_shipping_zone_methods - will restore as: tq_woocommerce_shipping_zone_methods
+0012.672 () Atomic restore: dropping original table (wp_woocommerce_shipping_zone_methods)
+0012.672 () Atomic restore: renaming new table (tq_woocommerce_shipping_zone_methods) to final table name (wp_woocommerce_shipping_zone_methods)
+0012.675 () Search and replacing table: wp_woocommerce_shipping_zone_methods: rows: 10
+0012.675 () Processing table (InnoDB): vgk_woocommerce_shipping_zones - will restore as: tq_woocommerce_shipping_zones
+0012.689 () Atomic restore: dropping original table (wp_woocommerce_shipping_zones)
+0012.690 () Atomic restore: renaming new table (tq_woocommerce_shipping_zones) to final table name (wp_woocommerce_shipping_zones)
+0012.693 () Search and replacing table: wp_woocommerce_shipping_zones: rows: 8
+0012.693 () Processing table (InnoDB): vgk_woocommerce_tax_rate_locations - will restore as: tq_woocommerce_tax_rate_locations
+0012.706 () Atomic restore: dropping original table (wp_woocommerce_tax_rate_locations)
+0012.706 () Atomic restore: renaming new table (tq_woocommerce_tax_rate_locations) to final table name (wp_woocommerce_tax_rate_locations)
+0012.710 () Search and replacing table: wp_woocommerce_tax_rate_locations: rows: 0
+0012.710 () Processing table (InnoDB): vgk_woocommerce_tax_rates - will restore as: tq_woocommerce_tax_rates
+0012.725 () Atomic restore: dropping original table (wp_woocommerce_tax_rates)
+0012.725 () Atomic restore: renaming new table (tq_woocommerce_tax_rates) to final table name (wp_woocommerce_tax_rates)
+0012.729 () Search and replacing table: wp_woocommerce_tax_rates: rows: 0
+0012.729 () Processing table (InnoDB): vgk_wpmailsmtp_debug_events - will restore as: tq_wpmailsmtp_debug_events
+0012.741 () Atomic restore: dropping original table (wp_wpmailsmtp_debug_events)
+0012.741 () Atomic restore: renaming new table (tq_wpmailsmtp_debug_events) to final table name (wp_wpmailsmtp_debug_events)
+0012.744 () Search and replacing table: wp_wpmailsmtp_debug_events: rows: 11
+0012.747 () Processing table (MyISAM): vgk_wpmailsmtp_tasks_meta - will restore as: tq_wpmailsmtp_tasks_meta
+0012.757 () Atomic restore: dropping original table (wp_wpmailsmtp_tasks_meta)
+0012.757 () Atomic restore: renaming new table (tq_wpmailsmtp_tasks_meta) to final table name (wp_wpmailsmtp_tasks_meta)
+0012.760 () Search and replacing table: wp_wpmailsmtp_tasks_meta: rows: 16
+0012.760 () Processing table (InnoDB): vgk_wpo_404_detector - will restore as: tq_wpo_404_detector
+0012.772 () Atomic restore: dropping original table (wp_wpo_404_detector)
+0012.772 () Atomic restore: renaming new table (tq_wpo_404_detector) to final table name (wp_wpo_404_detector)
+0012.776 () Search and replacing table: wp_wpo_404_detector: rows: 0
+0012.776 () Processing table (InnoDB): vgk_yith_wapo_addons - will restore as: tq_yith_wapo_addons
+0012.788 () Atomic restore: dropping original table (wp_yith_wapo_addons)
+0012.788 () Atomic restore: renaming new table (tq_yith_wapo_addons) to final table name (wp_yith_wapo_addons)
+0012.792 () Search and replacing table: wp_yith_wapo_addons: rows: 0
+0012.792 () Processing table (InnoDB): vgk_yith_wapo_blocks - will restore as: tq_yith_wapo_blocks
+0012.804 () Atomic restore: dropping original table (wp_yith_wapo_blocks)
+0012.804 () Atomic restore: renaming new table (tq_yith_wapo_blocks) to final table name (wp_yith_wapo_blocks)
+0012.808 () Search and replacing table: wp_yith_wapo_blocks: rows: 0
+0012.808 () Processing table (InnoDB): vgk_yith_wapo_blocks_assoc - will restore as: tq_yith_wapo_blocks_assoc
+0012.821 () Atomic restore: dropping original table (wp_yith_wapo_blocks_assoc)
+0012.821 () Atomic restore: renaming new table (tq_yith_wapo_blocks_assoc) to final table name (wp_yith_wapo_blocks_assoc)
+0012.824 () Search and replacing table: wp_yith_wapo_blocks_assoc: rows: 0
+0012.824 () Processing table (InnoDB): vgk_yith_wcwl - will restore as: tq_yith_wcwl
+0012.841 () Atomic restore: dropping original table (wp_yith_wcwl)
+0012.842 () Atomic restore: renaming new table (tq_yith_wcwl) to final table name (wp_yith_wcwl)
+0012.845 () Search and replacing table: wp_yith_wcwl: rows: 34
+0012.846 () Processing table (InnoDB): vgk_yith_wcwl_lists - will restore as: tq_yith_wcwl_lists
+0012.859 () Atomic restore: dropping original table (wp_yith_wcwl_lists)
+0012.859 () Atomic restore: renaming new table (tq_yith_wcwl_lists) to final table name (wp_yith_wcwl_lists)
+0012.862 () Search and replacing table: wp_yith_wcwl_lists: rows: 12
+0012.863 () Processing table (MyISAM): vgk_yoast_indexable - will restore as: tq_yoast_indexable
+0012.885 () Atomic restore: dropping original table (wp_yoast_indexable)
+0012.885 () Atomic restore: renaming new table (tq_yoast_indexable) to final table name (wp_yoast_indexable)
+0012.890 () Search and replacing table: wp_yoast_indexable: rows: 194
+0012.922 () Processing table (MyISAM): vgk_yoast_indexable_hierarchy - will restore as: tq_yoast_indexable_hierarchy
+0012.933 () Atomic restore: dropping original table (wp_yoast_indexable_hierarchy)
+0012.933 () Atomic restore: renaming new table (tq_yoast_indexable_hierarchy) to final table name (wp_yoast_indexable_hierarchy)
+0012.935 () Search and replacing table: wp_yoast_indexable_hierarchy: rows: 192
+0012.937 () Processing table (MyISAM): vgk_yoast_migrations - will restore as: tq_yoast_migrations
+0012.947 () Atomic restore: dropping original table (wp_yoast_migrations)
+0012.948 () Atomic restore: renaming new table (tq_yoast_migrations) to final table name (wp_yoast_migrations)
+0012.950 () Search and replacing table: wp_yoast_migrations: rows: 26
+0012.950 () Processing table (MyISAM): vgk_yoast_primary_term - will restore as: tq_yoast_primary_term
+0012.962 () Atomic restore: dropping original table (wp_yoast_primary_term)
+0012.962 () Atomic restore: renaming new table (tq_yoast_primary_term) to final table name (wp_yoast_primary_term)
+0012.964 () Search and replacing table: wp_yoast_primary_term: rows: 5
+0012.965 () Processing table (MyISAM): vgk_yoast_prominent_words - will restore as: tq_yoast_prominent_words
+0012.974 () Atomic restore: dropping original table (wp_yoast_prominent_words)
+0012.975 () Atomic restore: renaming new table (tq_yoast_prominent_words) to final table name (wp_yoast_prominent_words)
+0012.977 () Search and replacing table: wp_yoast_prominent_words: rows: 0
+0012.977 () Processing table (InnoDB): vgk_yoast_seo_links - will restore as: tq_yoast_seo_links
+0013.003 () Atomic restore: dropping original table (wp_yoast_seo_links)
+0013.003 () Atomic restore: renaming new table (tq_yoast_seo_links) to final table name (wp_yoast_seo_links)
+0013.007 () Search and replacing table: wp_yoast_seo_links: rows: 490
+0013.051 () Processing table (InnoDB): vgk_yoast_seo_meta - will restore as: tq_yoast_seo_meta
+0013.085 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+0013.085 () Unlocking database and leaving maintenance mode
+0013.085 () Disabling Maintenance mode&#8230;
+0013.086 () Atomic restore: dropping original table (wp_yoast_seo_meta)
+0013.086 () Atomic restore: renaming new table (tq_yoast_seo_meta) to final table name (wp_yoast_seo_meta)
+0013.089 () Search and replacing table: wp_yoast_seo_meta: rows: 4839
+0013.114 () Finished: lines processed: 741 in 13.07 seconds
+0013.114 () Cleaning up rubbish...
+0013.115 () Begin search and replace (updraftplus_restored_db)
+0013.115 () [Database-replace-site-url] Database: search and replace site URL
+0013.115 () Database search and replace: replace https://www.asigame.net in backup dump with http://asigamenet.net
+0013.115 () Database search and replace: replace http://www.asigame.net in backup dump with http://asigamenet.net
+0013.115 () Database search and replace: replace http://asigame.net in backup dump with http://asigamenet.net
+0013.115 () Database search and replace: replace https://asigame.net in backup dump with http://asigamenet.net
+0013.115 () Database search and replace: replace /home/customer/www/asigame.net/public_html in backup dump with /Users/ronymaree/workspace/asigame-wordpress/app/public
+0013.116 () Search and replacing table: wp_abandoned_cart_aelia_currency: already done
+0013.116 () Search and replacing table: wp_ac_abandoned_cart_history: already done
+0013.116 () Search and replacing table: wp_ac_email_templates: already done
+0013.116 () Search and replacing table: wp_ac_guest_abandoned_cart_history: already done
+0013.116 () Search and replacing table: wp_ac_link_clicked_email: already done
+0013.117 () Search and replacing table: wp_ac_notifications: already done
+0013.117 () Search and replacing table: wp_ac_notifications_meta: already done
+0013.117 () Search and replacing table: wp_ac_opened_emails: already done
+0013.117 () Search and replacing table: wp_ac_sent_history: already done
+0013.117 () Search and replacing table: wp_ac_tiny_urls: already done
+0013.117 () Search and replacing table: wp_actionscheduler_actions: already done
+0013.117 () Search and replacing table: wp_actionscheduler_claims: already done
+0013.117 () Search and replacing table: wp_actionscheduler_groups: already done
+0013.117 () Search and replacing table: wp_actionscheduler_logs: already done
+0013.117 () Search and replacing table: wp_ads_abandoned_emails: already done
+0013.117 () Search and replacing table: wp_ads_abandoned_flow: already done
+0013.117 () Search and replacing table: wp_ads_abandoned_statistic: already done
+0013.117 () Search and replacing table: wp_ads_activities: already done
+0013.117 () Search and replacing table: wp_ads_ali_meta: already done
+0013.117 () Search and replacing table: wp_ads_attributes: already done
+0013.117 () Search and replacing table: wp_ads_categories: already done
+0013.117 () Search and replacing table: wp_ads_email_templates: already done
+0013.117 () Search and replacing table: wp_ads_facebook_attributes: already done
+0013.117 () Search and replacing table: wp_ads_facebook_processes: already done
+0013.118 () Search and replacing table: wp_ads_google_attributes: already done
+0013.118 () Search and replacing table: wp_ads_google_processes: already done
+0013.118 () Search and replacing table: wp_ads_googlemerchant_category: already done
+0013.118 () Search and replacing table: wp_ads_googlemerchant_category_relation: already done
+0013.118 () Search and replacing table: wp_ads_orders_item: already done
+0013.118 () Search and replacing table: wp_ads_products: already done
+0013.118 () Search and replacing table: wp_ads_products_meta: already done
+0013.118 () Search and replacing table: wp_adscountdown_products: already done
+0013.118 () Search and replacing table: wp_adspop_products: already done
+0013.118 () Search and replacing table: wp_adspop_recentsales: already done
+0013.118 () Search and replacing table: wp_adsupsell: already done
+0013.118 () Search and replacing table: wp_adsupsell_products: already done
+0013.118 () Search and replacing table: wp_adsurgency_social_proof: already done
+0013.118 () Search and replacing table: wp_adsw_activities: already done
+0013.118 () Search and replacing table: wp_adsw_ali_meta: already done
+0013.118 () Search and replacing table: wp_adsw_comments_hash: already done
+0013.118 () Search and replacing table: wp_adsw_search_analytics: already done
+0013.118 () Search and replacing table: wp_adsw_task_upload_images: already done
+0013.118 () Search and replacing table: wp_adsw_variations: already done
+0013.118 () Search and replacing table: wp_aioseo_notifications: already done
+0013.118 () Search and replacing table: wp_aioseo_posts: already done
+0013.119 () Search and replacing table: wp_bbs_audits: already done
+0013.119 () Search and replacing table: wp_bbs_events: already done
+0013.119 () Search and replacing table: wp_bbs_labels: already done
+0013.119 () Search and replacing table: wp_bbs_orders: already done
+0013.119 () Search and replacing table: wp_bbs_rules: already done
+0013.119 () Search and replacing table: wp_bio_dead_letter: already done
+0013.119 () Search and replacing table: wp_cartflows_ca_cart_abandonment: already done
+0013.119 () Search and replacing table: wp_cartflows_ca_email_history: already done
+0013.119 () Search and replacing table: wp_cartflows_ca_email_templates: already done
+0013.119 () Search and replacing table: wp_cartflows_ca_email_templates_meta: already done
+0013.119 () Search and replacing table: wp_cartflows_visits: already done
+0013.119 () Search and replacing table: wp_cartflows_visits_meta: already done
+0013.119 () Search and replacing table: wp_commentmeta: already done
+0013.119 () Search and replacing table: wp_comments: already done
+0013.119 () Search and replacing table: wp_e_events: already done
+0013.119 () Search and replacing table: wp_e_submissions: already done
+0013.119 () Search and replacing table: wp_e_submissions_actions_log: already done
+0013.119 () Search and replacing table: wp_e_submissions_values: already done
+0013.119 () Search and replacing table: wp_eta_affiliate_clicks: already done
+0013.119 () Search and replacing table: wp_eta_affiliate_sales: already done
+0013.120 () Search and replacing table: wp_fsmpt_email_logs: already done
+0013.120 () Search and replacing table: wp_links: already done
+0013.120 () Search and replacing table: wp_mailchimp_carts: already done
+0013.120 () Search and replacing table: wp_mailchimp_jobs: already done
+0013.120 () Search and replacing table: wp_mailpoet_custom_fields: already done
+0013.120 () Search and replacing table: wp_mailpoet_dynamic_segment_filters: already done
+0013.120 () Search and replacing table: wp_mailpoet_feature_flags: already done
+0013.120 () Search and replacing table: wp_mailpoet_forms: already done
+0013.120 () Search and replacing table: wp_mailpoet_log: already done
+0013.120 () Search and replacing table: wp_mailpoet_mapping_to_external_entities: already done
+0013.120 () Search and replacing table: wp_mailpoet_newsletter_links: already done
+0013.120 () Search and replacing table: wp_mailpoet_newsletter_option: already done
+0013.120 () Search and replacing table: wp_mailpoet_newsletter_option_fields: already done
+0013.120 () Search and replacing table: wp_mailpoet_newsletter_posts: already done
+0013.120 () Search and replacing table: wp_mailpoet_newsletter_segment: already done
+0013.120 () Search and replacing table: wp_mailpoet_newsletter_templates: already done
+0013.120 () Search and replacing table: wp_mailpoet_newsletters: already done
+0013.120 () Search and replacing table: wp_mailpoet_scheduled_task_subscribers: already done
+0013.120 () Search and replacing table: wp_mailpoet_scheduled_tasks: already done
+0013.120 () Search and replacing table: wp_mailpoet_segments: already done
+0013.120 () Search and replacing table: wp_mailpoet_sending_queues: already done
+0013.121 () Search and replacing table: wp_mailpoet_settings: already done
+0013.121 () Search and replacing table: wp_mailpoet_statistics_clicks: already done
+0013.121 () Search and replacing table: wp_mailpoet_statistics_forms: already done
+0013.121 () Search and replacing table: wp_mailpoet_statistics_newsletters: already done
+0013.121 () Search and replacing table: wp_mailpoet_statistics_opens: already done
+0013.121 () Search and replacing table: wp_mailpoet_statistics_unsubscribes: already done
+0013.121 () Search and replacing table: wp_mailpoet_statistics_woocommerce_purchases: already done
+0013.121 () Search and replacing table: wp_mailpoet_stats_notifications: already done
+0013.121 () Search and replacing table: wp_mailpoet_subscriber_custom_field: already done
+0013.121 () Search and replacing table: wp_mailpoet_subscriber_ips: already done
+0013.121 () Search and replacing table: wp_mailpoet_subscriber_segment: already done
+0013.121 () Search and replacing table: wp_mailpoet_subscribers: already done
+0013.121 () Search and replacing table: wp_mailpoet_user_flags: already done
+0013.121 () Search and replacing table: wp_nextend2_image_storage: already done
+0013.121 () Search and replacing table: wp_nextend2_section_storage: already done
+0013.121 () Search and replacing table: wp_nextend2_smartslider3_generators: already done
+0013.121 () Search and replacing table: wp_nextend2_smartslider3_sliders: already done
+0013.121 () Search and replacing table: wp_nextend2_smartslider3_sliders_xref: already done
+0013.121 () Search and replacing table: wp_nextend2_smartslider3_slides: already done
+0013.121 () Search and replacing table: wp_options: already done
+0013.121 () Search and replacing table: wp_payment_discount: already done
+0013.122 () Search and replacing table: wp_payment_transaction: already done
+0013.122 () Search and replacing table: wp_postmeta: already done
+0013.122 () Search and replacing table: wp_posts: already done
+0013.122 () Search and replacing table: wp_redirects: already done
+0013.122 () Search and replacing table: wp_revslider_css: already done
+0013.122 () Search and replacing table: wp_revslider_layer_animations: already done
+0013.122 () Search and replacing table: wp_revslider_navigations: already done
+0013.122 () Search and replacing table: wp_revslider_sliders: already done
+0013.122 () Search and replacing table: wp_revslider_slides: already done
+0013.122 () Search and replacing table: wp_revslider_static_slides: already done
+0013.122 () Search and replacing table: wp_sgs_log_events: already done
+0013.122 () Search and replacing table: wp_sgs_log_visitors: already done
+0013.122 () Search and replacing table: wp_shopmagic_log_data: already done
+0013.122 () Search and replacing table: wp_short_link_clicks: already done
+0013.122 () Search and replacing table: wp_short_link_replacements: already done
+0013.122 () Search and replacing table: wp_short_links: already done
+0013.122 () Search and replacing table: wp_shortpixel_folders: already done
+0013.122 () Search and replacing table: wp_shortpixel_meta: already done
+0013.122 () Search and replacing table: wp_smush_dir_images: already done
+0013.122 () Search and replacing table: wp_social_users: already done
+0013.123 () Search and replacing table: wp_sr_events: already done
+0013.123 () Search and replacing table: wp_sr_media: already done
+0013.123 () Search and replacing table: wp_sr_media_albums: already done
+0013.123 () Search and replacing table: wp_sr_objects: already done
+0013.123 () Search and replacing table: wp_sr_spinners: already done
+0013.123 () Search and replacing table: wp_sr_stat_posts: already done
+0013.123 () Search and replacing table: wp_sr_stat_profile: already done
+0013.123 () Search and replacing table: wp_sr_statistics: already done
+0013.123 () Search and replacing table: wp_term_relationships: already done
+0013.123 () Search and replacing table: wp_term_taxonomy: already done
+0013.123 () Search and replacing table: wp_termmeta: already done
+0013.123 () Search and replacing table: wp_terms: already done
+0013.123 () Search and replacing table: wp_tm_taskmeta: already done
+0013.123 () Search and replacing table: wp_tm_tasks: already done
+0013.123 () Search and replacing table: wp_usermeta: already done
+0013.123 () Search and replacing table: wp_users: already done
+0013.123 () Search and replacing table: wp_wc_admin_note_actions: already done
+0013.123 () Search and replacing table: wp_wc_admin_notes: already done
+0013.123 () Search and replacing table: wp_wc_category_lookup: already done
+0013.123 () Search and replacing table: wp_wc_customer_lookup: already done
+0013.123 () Search and replacing table: wp_wc_download_log: already done
+0013.124 () Search and replacing table: wp_wc_order_addresses: already done
+0013.124 () Search and replacing table: wp_wc_order_coupon_lookup: already done
+0013.124 () Search and replacing table: wp_wc_order_operational_data: already done
+0013.124 () Search and replacing table: wp_wc_order_product_lookup: already done
+0013.124 () Search and replacing table: wp_wc_order_stats: already done
+0013.124 () Search and replacing table: wp_wc_order_tax_lookup: already done
+0013.124 () Search and replacing table: wp_wc_orders: already done
+0013.124 () Search and replacing table: wp_wc_orders_meta: already done
+0013.124 () Search and replacing table: wp_wc_product_attributes_lookup: already done
+0013.124 () Search and replacing table: wp_wc_product_download_directories: already done
+0013.124 () Search and replacing table: wp_wc_product_meta_lookup: already done
+0013.124 () Search and replacing table: wp_wc_rate_limits: already done
+0013.124 () Search and replacing table: wp_wc_reserved_stock: already done
+0013.124 () Search and replacing table: wp_wc_tax_rate_classes: already done
+0013.124 () Search and replacing table: wp_wc_webhooks: already done
+0013.124 () Search and replacing table: wp_wcepp_messages: already done
+0013.124 () Search and replacing table: wp_wcm_sds_brands: already done
+0013.124 () Search and replacing table: wp_wcsc_error_logs: already done
+0013.124 () Search and replacing table: wp_wcsc_logs: already done
+0013.124 () Search and replacing table: wp_wfblockediplog: already done
+0013.125 () Search and replacing table: wp_wfblocks7: already done
+0013.125 () Search and replacing table: wp_wfconfig: already done
+0013.125 () Search and replacing table: wp_wfcrawlers: already done
+0013.125 () Search and replacing table: wp_wffilechanges: already done
+0013.125 () Search and replacing table: wp_wffilemods: already done
+0013.125 () Search and replacing table: wp_wfhits: already done
+0013.125 () Search and replacing table: wp_wfhoover: already done
+0013.125 () Search and replacing table: wp_wfissues: already done
+0013.125 () Search and replacing table: wp_wfknownfilelist: already done
+0013.125 () Search and replacing table: wp_wflivetraffichuman: already done
+0013.125 () Search and replacing table: wp_wflocs: already done
+0013.125 () Search and replacing table: wp_wflogins: already done
+0013.125 () Search and replacing table: wp_wfls_2fa_secrets: already done
+0013.125 () Search and replacing table: wp_wfls_settings: already done
+0013.125 () Search and replacing table: wp_wfnotifications: already done
+0013.125 () Search and replacing table: wp_wfpendingissues: already done
+0013.125 () Search and replacing table: wp_wfreversecache: already done
+0013.125 () Search and replacing table: wp_wfsnipcache: already done
+0013.125 () Search and replacing table: wp_wfstatus: already done
+0013.125 () Search and replacing table: wp_wftrafficrates: already done
+0013.125 () Search and replacing table: wp_woocommerce_api_keys: already done
+0013.126 () Search and replacing table: wp_woocommerce_attribute_taxonomies: already done
+0013.126 () Search and replacing table: wp_woocommerce_downloadable_product_permissions: already done
+0013.126 () Search and replacing table: wp_woocommerce_log: already done
+0013.126 () Search and replacing table: wp_woocommerce_order_itemmeta: already done
+0013.126 () Search and replacing table: wp_woocommerce_order_items: already done
+0013.126 () Search and replacing table: wp_woocommerce_payment_tokenmeta: already done
+0013.126 () Search and replacing table: wp_woocommerce_payment_tokens: already done
+0013.126 () Search and replacing table: wp_woocommerce_sessions: already done
+0013.126 () Search and replacing table: wp_woocommerce_shipping_zone_locations: already done
+0013.126 () Search and replacing table: wp_woocommerce_shipping_zone_methods: already done
+0013.126 () Search and replacing table: wp_woocommerce_shipping_zones: already done
+0013.126 () Search and replacing table: wp_woocommerce_tax_rate_locations: already done
+0013.126 () Search and replacing table: wp_woocommerce_tax_rates: already done
+0013.126 () Search and replacing table: wp_wpmailsmtp_debug_events: already done
+0013.126 () Search and replacing table: wp_wpmailsmtp_tasks_meta: already done
+0013.126 () Search and replacing table: wp_wpo_404_detector: already done
+0013.126 () Search and replacing table: wp_yith_wapo_addons: already done
+0013.126 () Search and replacing table: wp_yith_wapo_blocks: already done
+0013.126 () Search and replacing table: wp_yith_wapo_blocks_assoc: already done
+0013.126 () Search and replacing table: wp_yith_wcwl: already done
+0013.127 () Search and replacing table: wp_yith_wcwl_lists: already done
+0013.127 () Search and replacing table: wp_yoast_indexable: already done
+0013.127 () Search and replacing table: wp_yoast_indexable_hierarchy: already done
+0013.127 () Search and replacing table: wp_yoast_migrations: already done
+0013.127 () Search and replacing table: wp_yoast_primary_term: already done
+0013.127 () Search and replacing table: wp_yoast_prominent_words: already done
+0013.127 () Search and replacing table: wp_yoast_seo_links: already done
+0013.127 () Search and replacing table: wp_yoast_seo_meta: already done
+0013.145 () Entity: plugins
+0013.145 () restore_backup(backup_file=backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins.zip, type=plugins, info=a:3:{s:4:"path";s:74:"/Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/plugins";s:11:"description";s:7:"Plugins";s:20:"singular_description";s:6:"Plugin";}, last_one=)
+0013.146 () Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins.zip, 23.8 MB)
+0013.148 () Unzipping backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins.zip to /Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/upgrade/dbe35426/ using UpdraftPlus_ZipArchive, starting index 0
+0015.748 () Unzip progress: 3714 out of 10302 files (2.3 KB, plugins/wordpress-seo/src/services/health-check/default-tagline-reports.php)
+0015.889 () Unzip progress: 4715 out of 10302 files (3.6 MB, plugins/buyback-toolkit1/buyback-toolkit-reel.php)
+0016.065 () Unzip progress: 5716 out of 10302 files (17.3 MB, plugins/woocommerce/assets/client/blocks/accordion-panel-style.asset.php)
+0016.211 () Unzip progress: 6717 out of 10302 files (22.4 MB, plugins/woocommerce/assets/client/admin/73ae3f4886531d9c3fee.svg)
+0016.392 () Unzip progress: 7718 out of 10302 files (34.6 MB, plugins/woocommerce/src/Internal/ProductFilters/Interfaces/QueryClausesGenerator.php)
+0016.580 () Unzip progress: 8719 out of 10302 files (49.6 MB, plugins/woocommerce/src/Blocks/Shipping/ShippingController.php)
+0016.748 () Unzip progress: 9720 out of 10302 files (56 MB, plugins/woocommerce/includes/class-wc-deprecated-filter-hooks.php)
+0016.865 () Unzip progress: 10302 out of 10302 files (64.5 MB, plugins/woocommerce/src/Blocks/Assets/Api.php)
+0016.874 () Moving old data: filesystem method / updraft_dir is potentially possible
+0016.874 () Moving old data: can potentially use wp_filesystem method / -old
+0016.874 () Moving old data out of the way...
+0017.134 () Top-level entities being moved: index.php, updraftplus
+0017.135 () Moving unpacked backup into place...
+0018.828 () Top-level entities being moved: wordpress-importer, smart-slider-3, woocommerce-email-customizer, buyback-image-optimizer-1, woocommerce, yith-woocommerce-request-a-quote, woocommerce-legacy-rest-api, event-ticket-affiliate, fluent-smtp, cookie-notice, classic-editor, buyback toolkit, sg-cachepress, contact-form-7, duplicate-page, elementor, buyback-feed-exporter, buyback-toolkit1, eps-301-redirects, updraftplus, wp-optimize, buyback-station, wp-smushit, woo-custom-emails-per-product, health-check, sg-security, rename-wp-login1, add-search-to-menu-premium, add-search-to-menu, woo-cart-abandonment-recovery, wordpress-seo, header-and-footer-scripts, image-optimization, yith-woocommerce-product-add-ons
+0018.833 () Cleaning up rubbish...
+0018.841 () restore_backup(backup_file=backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins2.zip, type=plugins, info=a:3:{s:4:"path";s:74:"/Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/plugins";s:11:"description";s:7:"Plugins";s:20:"singular_description";s:6:"Plugin";}, last_one=)
+0018.842 () Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins2.zip, 23.2 MB)
+0018.842 () Unzipping backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins2.zip to /Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/upgrade/ba80fa87/ using UpdraftPlus_ZipArchive, starting index 0
+0020.144 () Unzip progress: 1002 out of 4737 files (7.4 MB, plugins/yith-woocommerce-product-add-ons/plugin-fw/assets/js/yith-system-info.min.js)
+0020.302 () Unzip progress: 2003 out of 4737 files (19.4 MB, plugins/yith-woocommerce-request-a-quote/plugin-fw/assets/js/yith-ui.min.js)
+0020.471 () Unzip progress: 3004 out of 4737 files (31.7 MB, plugins/updraftplus/vendor/rackspace/php-opencloud/lib/OpenCloud/Common/Exceptions/IOError.php)
+0020.657 () Unzip progress: 4005 out of 4737 files (45.6 MB, plugins/updraftplus/languages/updraftplus-tl.po)
+0020.825 () Unzip progress: 4737 out of 4737 files (63.3 MB, plugins/updraftplus/vendor/rackspace/php-opencloud/lib/OpenCloud/Common/Exceptions/AsyncHttpError.php)
+0020.829 () Moving unpacked backup into place...
+0021.713 () Top-level entities being moved: wordpress-importer, buyback-image-optimizer-1, woocommerce, yith-woocommerce-request-a-quote, index.php, sg-cachepress, updraftplus, buyback-station, woo-custom-emails-per-product, rename-wp-login1, add-search-to-menu, woo-cart-abandonment-recovery, header-and-footer-scripts, image-optimization, yith-woocommerce-product-add-ons
+0022.179 () Cleaning up rubbish...
+0022.186 () restore_backup(backup_file=backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins3.zip, type=plugins, info=a:3:{s:4:"path";s:74:"/Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/plugins";s:11:"description";s:7:"Plugins";s:20:"singular_description";s:6:"Plugin";}, last_one=)
+0022.187 () Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins3.zip, 24.7 MB)
+0022.187 () Unzipping backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins3.zip to /Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/upgrade/92ad8a50/ using UpdraftPlus_ZipArchive, starting index 0
+0023.495 () Unzip progress: 1002 out of 4749 files (9.2 MB, plugins/elementor/assets/js/app.js)
+0023.723 () Unzip progress: 2003 out of 4749 files (36 MB, plugins/elementor/assets/js/editor-environment-v2.js)
+0023.924 () Unzip progress: 3004 out of 4749 files (61.4 MB, plugins/elementor/vendor_prefixed/twig/symfony/polyfill-mbstring/bootstrap.php)
+0024.121 () Unzip progress: 4005 out of 4749 files (80.4 MB, plugins/elementor/includes/controls/font.php)
+0024.236 () Unzip progress: 4749 out of 4749 files (85.8 MB, plugins/smart-slider-3/Nextend/Framework/Font/ControllerAjaxFont.php)
+0024.240 () Moving unpacked backup into place...
+0025.158 () Top-level entities being moved: smart-slider-3, woocommerce-email-customizer, woocommerce-legacy-rest-api, fluent-smtp, cookie-notice, buyback toolkit, contact-form-7, duplicate-page, elementor, buyback-feed-exporter, updraftplus, add-search-to-menu-premium, buyback toolkit.zip
+0025.639 () Cleaning up rubbish...
+0025.647 () restore_backup(backup_file=backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins4.zip, type=plugins, info=a:3:{s:4:"path";s:74:"/Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/plugins";s:11:"description";s:7:"Plugins";s:20:"singular_description";s:6:"Plugin";}, last_one=)
+0025.647 () Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins4.zip, 8.6 MB)
+0025.648 () Unzipping backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins4.zip to /Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/upgrade/eeac4e85/ using UpdraftPlus_ZipArchive, starting index 0
+0026.306 () Unzip progress: 1002 out of 1860 files (17.6 MB, plugins/health-check/health-check.php)
+0026.453 () Unzip progress: 1860 out of 1860 files (24.8 MB, plugins/wp-optimize/includes/blockui/jquery.blockUI.min-4-4-0.min.js)
+0026.458 () Moving unpacked backup into place...
+0026.871 () Top-level entities being moved: smart-slider-3, classic-editor, wp-optimize, wp-smushit, health-check
+0027.048 () Cleaning up rubbish...
+0027.062 () Entity: themes
+0027.062 () restore_backup(backup_file=backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-themes.zip, type=themes, info=a:3:{s:4:"path";s:73:"/Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/themes";s:11:"description";s:6:"Themes";s:20:"singular_description";s:5:"Theme";}, last_one=)
+0027.063 () Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-themes.zip, 9.9 MB)
+0027.063 () Unzipping backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-themes.zip to /Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/upgrade/0ac19bb0/ using UpdraftPlus_ZipArchive, starting index 0
+0027.562 () Unzip progress: 1002 out of 1219 files (22 MB, themes/twentytwentyfour/styles/rust.json)
+0027.606 () Unzip progress: 1219 out of 1219 files (26.1 MB, themes/astra/inc/customizer/configurations/builder/header/configs/header-builder.php)
+0027.609 () Moving old data: filesystem method / updraft_dir is potentially possible
+0027.609 () Moving old data: can potentially use wp_filesystem method / -old
+0027.609 () Moving old data out of the way...
+0027.694 () Top-level entities being moved: index.php, twentytwentyfive, twentytwentyfour, twentytwentythree
+0027.694 () Moving unpacked backup into place...
+0027.900 () Top-level entities being moved: index.php, buyback-atelier, twentytwentyfour, astra-child, astra, buyback-atelier-pro-1.0.2
+0027.901 () Cleaning up rubbish...
+0027.917 () Entity: uploads
+0027.917 () restore_backup(backup_file=backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-uploads.zip, type=uploads, info=a:2:{s:4:"path";s:74:"/Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0027.918 () Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-uploads.zip, 29.4 MB)
+0027.918 () Unzipping backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-uploads.zip to /Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/upgrade/c38c59ea/ using UpdraftPlus_ZipArchive, starting index 0
+0028.200 () Unzip progress: 516 out of 516 files (52 MB, uploads/2025/09/backgroundssearchbuyback-scaled-bio-1280.avif)
+0028.202 () Moving old data: filesystem method / updraft_dir is potentially possible
+0028.202 () Moving old data: can potentially use wp_filesystem method / -old
+0028.202 () Moving old data out of the way...
+0028.203 () Moving unpacked backup into place...
+0028.307 () Cleaning up rubbish...
+0028.326 () Entity: others
+0028.326 () restore_backup(backup_file=backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-others.zip, type=others, info=a:2:{s:4:"path";s:66:"/Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content";s:11:"description";s:6:"Others";}, last_one=1)
+0028.327 () Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-others.zip, 17.3 MB)
+0028.327 () Unzipping backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-others.zip to /Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/upgrade/2c44c287/ using UpdraftPlus_ZipArchive, starting index 0
+0029.051 () Unzip progress: 1002 out of 1964 files (81.5 MB, better-wp-security/core/modules/strong-passwords/labels.php)
+0029.223 () Unzip progress: 1964 out of 1964 files (100.9 MB, better-wp-security/core/img/mail/index.php)
+0029.235 () Cleaning up rubbish...
+0029.235 () PHP event: code E_WARNING: rmdir(/Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/upgrade/2c44c287): Directory not empty (line 386, wp-admin/includes/class-wp-filesystem-direct.php)
+0029.235 () Error: Failed to delete working directory after restoring. (/Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/upgrade/2c44c287)
+0029.274 () Elementor's CSS directory exists, and will be emptied (so that it will be automatically regenerated)
+0029.275 () Purging cache directory: /Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/cache
+0029.314 () Restore successful!
+0029.314 () Restore successful

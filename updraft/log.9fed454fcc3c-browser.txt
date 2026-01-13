@@ -1,0 +1,1244 @@
+0000.025 (R) [notice] Looking for db archive: file name: backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-db.gz
+0000.026 (R) [notice] Archive is expected to be size: 6124.1 KB: OK
+0000.026 (R) [notice] Looking for plugins archive: file name: backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins4.zip
+0000.026 (R) [notice] Archive is expected to be size: 8823.8 KB: OK
+0000.026 (R) [notice] Looking for plugins archive: file name: backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins3.zip
+0000.026 (R) [notice] Archive is expected to be size: 25254.6 KB: OK
+0000.026 (R) [notice] Looking for plugins archive: file name: backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins2.zip
+0000.026 (R) [notice] Archive is expected to be size: 23734.9 KB: OK
+0000.027 (R) [notice] Looking for plugins archive: file name: backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins.zip
+0000.027 (R) [notice] Archive is expected to be size: 24327.6 KB: OK
+0000.027 (R) [notice] Looking for themes archive: file name: backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-themes.zip
+0000.027 (R) [notice] Archive is expected to be size: 10172.5 KB: OK
+0000.027 (R) [notice] Looking for uploads archive: file name: backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-uploads.zip
+0000.027 (R) [notice] Archive is expected to be size: 30140.7 KB: OK
+0000.027 (R) [notice] Looking for others archive: file name: backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-others.zip
+0000.028 (R) [notice] Archive is expected to be size: 17748.8 KB: OK
+0000.028 (R) [notice] Will not delete any archives after unpacking them, because there was no cloud storage for this backup
+0000.037 (R) [notice] Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-db.gz, 6 Mb)
+0000.039 (R) [notice] Restoring the database (on a large site this can take a long time - if it times out (which can happen if your web hosting company has configured your hosting to limit resources) then you should use a different method, such as phpMyAdmin)...
+0000.068 (R) [notice] Enabling Maintenance mode&#8230;
+0000.074 (R) [notice] Backup of: https://www.asigame.net
+0000.079 (R) [notice] Content URL: https://www.asigame.net/wp-content
+0000.079 (R) [notice] Uploads URL: https://www.asigame.net/wp-content/uploads
+0000.079 (R) [notice] Old table prefix: vgk_
+0000.079 (R) [notice] Old ABSPATH: /home/customer/www/asigame.net/public_html/
+0000.079 (R) [notice] UpdraftPlus plugin slug: updraftplus/updraftplus.php
+0000.079 (R) [notice] Site information: multisite = 0
+0000.079 (R) [notice] Site information: sql_mode = NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+0000.079 (R) [notice] Site information: WooCommerce = 10.4.3
+0000.080 (R) [notice] New table prefix: tq_
+0000.089 (R) [notice] Processing table (InnoDB):  vgk_options - will restore as: tq_options
+0000.358 (R) [notice] Atomic restore: dropping original table (wp_options)
+0000.361 (R) [notice] Atomic restore: renaming new table (tq_options) to final table name (wp_options)
+0000.438 (R) [notice] Table prefix has changed: changing option table field(s) accordingly: OK
+0000.443 (R) [notice] Search and replacing table: wp_options: rows: 5379
+0000.592 (R) [notice] Searching and replacing reached row: 5000
+0000.641 (R) [notice] Processing table (InnoDB):  vgk_users - will restore as: tq_users
+0000.668 (R) [notice] Atomic restore: dropping original table (wp_users)
+0000.671 (R) [notice] Atomic restore: renaming new table (tq_users) to final table name (wp_users)
+0000.675 (R) [notice] Search and replacing table: wp_users: rows: 3
+0000.676 (R) [notice] Processing table (InnoDB):  vgk_usermeta - will restore as: tq_usermeta
+0000.701 (R) [notice] Atomic restore: dropping original table (wp_usermeta)
+0000.702 (R) [notice] Atomic restore: renaming new table (tq_usermeta) to final table name (wp_usermeta)
+0000.706 (R) [notice] Table prefix has changed: changing usermeta table field(s) accordingly: OK
+0000.707 (R) [notice] Search and replacing table: wp_usermeta: rows: 399
+0000.717 (R) [notice] Processing table (MyISAM):  vgk_actionscheduler_actions - will restore as: tq_actionscheduler_actions
+0003.017 (R) [notice] Atomic restore: dropping original table (wp_actionscheduler_actions)
+0003.017 (R) [notice] Atomic restore: renaming new table (tq_actionscheduler_actions) to final table name (wp_actionscheduler_actions)
+0003.024 (R) [notice] Search and replacing table: wp_actionscheduler_actions: rows: 7784
+0003.143 (R) [notice] Searching and replacing reached row: 5000
+0003.218 (R) [notice] Processing table (MyISAM):  vgk_actionscheduler_claims - will restore as: tq_actionscheduler_claims
+0003.231 (R) [notice] Atomic restore: dropping original table (wp_actionscheduler_claims)
+0003.232 (R) [notice] Atomic restore: renaming new table (tq_actionscheduler_claims) to final table name (wp_actionscheduler_claims)
+0003.234 (R) [notice] Search and replacing table: wp_actionscheduler_claims: rows: 1
+0003.234 (R) [notice] Processing table (MyISAM):  vgk_actionscheduler_groups - will restore as: tq_actionscheduler_groups
+0003.243 (R) [notice] Atomic restore: dropping original table (wp_actionscheduler_groups)
+0003.244 (R) [notice] Database queries processed: 50 in 3.20 seconds
+0003.244 (R) [notice] Atomic restore: renaming new table (tq_actionscheduler_groups) to final table name (wp_actionscheduler_groups)
+0003.246 (R) [notice] Search and replacing table: wp_actionscheduler_groups: rows: 20
+0003.246 (R) [notice] Processing table (MyISAM):  vgk_actionscheduler_logs - will restore as: tq_actionscheduler_logs
+0003.501 (R) [notice] Atomic restore: dropping original table (wp_actionscheduler_logs)
+0003.501 (R) [notice] Atomic restore: renaming new table (tq_actionscheduler_logs) to final table name (wp_actionscheduler_logs)
+0003.504 (R) [notice] Search and replacing table: wp_actionscheduler_logs: rows: 31194
+0003.552 (R) [notice] Searching and replacing reached row: 5000
+0003.608 (R) [notice] Searching and replacing reached row: 10000
+0003.673 (R) [notice] Searching and replacing reached row: 15000
+0003.746 (R) [notice] Searching and replacing reached row: 20000
+0003.830 (R) [notice] Searching and replacing reached row: 25000
+0003.922 (R) [notice] Searching and replacing reached row: 30000
+0003.988 (R) [notice] Processing table (InnoDB):  vgk_commentmeta - will restore as: tq_commentmeta
+0004.003 (R) [notice] Atomic restore: dropping original table (wp_commentmeta)
+0004.005 (R) [notice] Atomic restore: renaming new table (tq_commentmeta) to final table name (wp_commentmeta)
+0004.009 (R) [notice] Search and replacing table: wp_commentmeta: rows: 12
+0004.009 (R) [notice] Processing table (InnoDB):  vgk_comments - will restore as: tq_comments
+0004.025 (R) [notice] Atomic restore: dropping original table (wp_comments)
+0004.029 (R) [notice] Atomic restore: renaming new table (tq_comments) to final table name (wp_comments)
+0004.034 (R) [notice] Search and replacing table: wp_comments: rows: 12
+0004.034 (R) [notice] Processing table (InnoDB):  vgk_links - will restore as: tq_links
+0004.049 (R) [notice] Atomic restore: dropping original table (wp_links)
+0004.051 (R) [notice] Atomic restore: renaming new table (tq_links) to final table name (wp_links)
+0004.056 (R) [notice] Search and replacing table: wp_links: rows: 0
+0004.056 (R) [notice] Processing table (InnoDB):  vgk_postmeta - will restore as: tq_postmeta
+0004.769 (R) [notice] Atomic restore: dropping original table (wp_postmeta)
+0004.775 (R) [notice] Atomic restore: renaming new table (tq_postmeta) to final table name (wp_postmeta)
+0004.796 (R) [notice] Search and replacing table: wp_postmeta: rows: 535
+0005.300 (R) [notice] Processing table (InnoDB):  vgk_posts - will restore as: tq_posts
+0005.893 (R) [notice] Atomic restore: dropping original table (wp_posts)
+0005.896 (R) [notice] Atomic restore: renaming new table (tq_posts) to final table name (wp_posts)
+0005.902 (R) [notice] Search and replacing table: wp_posts: rows: 2713
+0006.553 (R) [notice] Processing table (InnoDB):  vgk_term_relationships - will restore as: tq_term_relationships
+0006.570 (R) [notice] Atomic restore: dropping original table (wp_term_relationships)
+0006.572 (R) [notice] Atomic restore: renaming new table (tq_term_relationships) to final table name (wp_term_relationships)
+0006.574 (R) [notice] Skipping this table: data in this table (wp_term_relationships) should not be search/replaced
+0006.574 (R) [notice] Processing table (InnoDB):  vgk_term_taxonomy - will restore as: tq_term_taxonomy
+0006.586 (R) [notice] Atomic restore: dropping original table (wp_term_taxonomy)
+0006.589 (R) [notice] Atomic restore: renaming new table (tq_term_taxonomy) to final table name (wp_term_taxonomy)
+0006.593 (R) [notice] Search and replacing table: wp_term_taxonomy: rows: 111
+0006.594 (R) [notice] Processing table (InnoDB):  vgk_termmeta - will restore as: tq_termmeta
+0006.608 (R) [notice] Atomic restore: dropping original table (wp_termmeta)
+0006.610 (R) [notice] Atomic restore: renaming new table (tq_termmeta) to final table name (wp_termmeta)
+0006.614 (R) [notice] Search and replacing table: wp_termmeta: rows: 85
+0006.615 (R) [notice] Processing table (InnoDB):  vgk_terms - will restore as: tq_terms
+0006.630 (R) [notice] Atomic restore: dropping original table (wp_terms)
+0006.632 (R) [notice] Atomic restore: renaming new table (tq_terms) to final table name (wp_terms)
+0006.635 (R) [notice] Search and replacing table: wp_terms: rows: 111
+0006.636 (R) [notice] Processing table (MyISAM):  vgk_wc_category_lookup - will restore as: tq_wc_category_lookup
+0006.645 (R) [notice] Atomic restore: dropping original table (wp_wc_category_lookup)
+0006.645 (R) [notice] Atomic restore: renaming new table (tq_wc_category_lookup) to final table name (wp_wc_category_lookup)
+0006.647 (R) [notice] Search and replacing table: wp_wc_category_lookup: rows: 8
+0006.647 (R) [notice] Processing table (MyISAM):  vgk_wc_product_meta_lookup - will restore as: tq_wc_product_meta_lookup
+0006.765 (R) [notice] Atomic restore: dropping original table (wp_wc_product_meta_lookup)
+0006.766 (R) [notice] Atomic restore: renaming new table (tq_wc_product_meta_lookup) to final table name (wp_wc_product_meta_lookup)
+0006.768 (R) [notice] Search and replacing table: wp_wc_product_meta_lookup: rows: 2278
+0006.812 (R) [notice] Processing table (MyISAM):  vgk_wc_reserved_stock - will restore as: tq_wc_reserved_stock
+0006.823 (R) [notice] Atomic restore: dropping original table (wp_wc_reserved_stock)
+0006.824 (R) [notice] Atomic restore: renaming new table (tq_wc_reserved_stock) to final table name (wp_wc_reserved_stock)
+0006.826 (R) [notice] Search and replacing table: wp_wc_reserved_stock: rows: 0
+0006.826 (R) [notice] Processing table (MyISAM):  vgk_wc_tax_rate_classes - will restore as: tq_wc_tax_rate_classes
+0006.836 (R) [notice] Atomic restore: dropping original table (wp_wc_tax_rate_classes)
+0006.836 (R) [notice] Database queries processed: 150 in 6.79 seconds
+0006.837 (R) [notice] Atomic restore: renaming new table (tq_wc_tax_rate_classes) to final table name (wp_wc_tax_rate_classes)
+0006.839 (R) [notice] Search and replacing table: wp_wc_tax_rate_classes: rows: 2
+0006.839 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_order_itemmeta - will restore as: tq_woocommerce_order_itemmeta
+0006.863 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_order_itemmeta)
+0006.863 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_order_itemmeta) to final table name (wp_woocommerce_order_itemmeta)
+0006.868 (R) [notice] Search and replacing table: wp_woocommerce_order_itemmeta: rows: 1097
+0006.876 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_payment_tokenmeta - will restore as: tq_woocommerce_payment_tokenmeta
+0006.887 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_payment_tokenmeta)
+0006.887 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_payment_tokenmeta) to final table name (wp_woocommerce_payment_tokenmeta)
+0006.891 (R) [notice] Search and replacing table: wp_woocommerce_payment_tokenmeta: rows: 0
+0006.891 (R) [notice] Processing table (MyISAM):  vgk_abandoned_cart_aelia_currency - will restore as: tq_abandoned_cart_aelia_currency
+0006.891 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0006.902 (R) [notice] Atomic restore: dropping original table (wp_abandoned_cart_aelia_currency)
+0006.903 (R) [notice] Atomic restore: renaming new table (tq_abandoned_cart_aelia_currency) to final table name (wp_abandoned_cart_aelia_currency)
+0006.905 (R) [notice] Search and replacing table: wp_abandoned_cart_aelia_currency: rows: 0
+0006.905 (R) [notice] Processing table (MyISAM):  vgk_ac_abandoned_cart_history - will restore as: tq_ac_abandoned_cart_history
+0006.905 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0007.054 (R) [notice] Atomic restore: dropping original table (wp_ac_abandoned_cart_history)
+0007.055 (R) [notice] Atomic restore: renaming new table (tq_ac_abandoned_cart_history) to final table name (wp_ac_abandoned_cart_history)
+0007.058 (R) [notice] Search and replacing table: wp_ac_abandoned_cart_history: rows: 3900
+0007.197 (R) [notice] Processing table (MyISAM):  vgk_ac_email_templates - will restore as: tq_ac_email_templates
+0007.197 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0007.214 (R) [notice] Atomic restore: dropping original table (wp_ac_email_templates)
+0007.215 (R) [notice] Atomic restore: renaming new table (tq_ac_email_templates) to final table name (wp_ac_email_templates)
+0007.218 (R) [notice] Search and replacing table: wp_ac_email_templates: rows: 3
+0007.218 (R) [notice] Processing table (MyISAM):  vgk_ac_guest_abandoned_cart_history - will restore as: tq_ac_guest_abandoned_cart_history
+0007.232 (R) [notice] Atomic restore: dropping original table (wp_ac_guest_abandoned_cart_history)
+0007.232 (R) [notice] Atomic restore: renaming new table (tq_ac_guest_abandoned_cart_history) to final table name (wp_ac_guest_abandoned_cart_history)
+0007.235 (R) [notice] Search and replacing table: wp_ac_guest_abandoned_cart_history: rows: 66
+0007.237 (R) [notice] Processing table (MyISAM):  vgk_ac_link_clicked_email - will restore as: tq_ac_link_clicked_email
+0007.247 (R) [notice] Atomic restore: dropping original table (wp_ac_link_clicked_email)
+0007.247 (R) [notice] Atomic restore: renaming new table (tq_ac_link_clicked_email) to final table name (wp_ac_link_clicked_email)
+0007.249 (R) [notice] Search and replacing table: wp_ac_link_clicked_email: rows: 1
+0007.250 (R) [notice] Processing table (MyISAM):  vgk_ac_notifications - will restore as: tq_ac_notifications
+0007.259 (R) [notice] Atomic restore: dropping original table (wp_ac_notifications)
+0007.259 (R) [notice] Atomic restore: renaming new table (tq_ac_notifications) to final table name (wp_ac_notifications)
+0007.261 (R) [notice] Search and replacing table: wp_ac_notifications: rows: 4
+0007.262 (R) [notice] Processing table (MyISAM):  vgk_ac_notifications_meta - will restore as: tq_ac_notifications_meta
+0007.270 (R) [notice] Atomic restore: dropping original table (wp_ac_notifications_meta)
+0007.270 (R) [notice] Atomic restore: renaming new table (tq_ac_notifications_meta) to final table name (wp_ac_notifications_meta)
+0007.272 (R) [notice] Search and replacing table: wp_ac_notifications_meta: rows: 0
+0007.272 (R) [notice] Processing table (MyISAM):  vgk_ac_opened_emails - will restore as: tq_ac_opened_emails
+0007.281 (R) [notice] Atomic restore: dropping original table (wp_ac_opened_emails)
+0007.281 (R) [notice] Atomic restore: renaming new table (tq_ac_opened_emails) to final table name (wp_ac_opened_emails)
+0007.283 (R) [notice] Search and replacing table: wp_ac_opened_emails: rows: 16
+0007.283 (R) [notice] Processing table (MyISAM):  vgk_ac_sent_history - will restore as: tq_ac_sent_history
+0007.283 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0007.294 (R) [notice] Atomic restore: dropping original table (wp_ac_sent_history)
+0007.294 (R) [notice] Atomic restore: renaming new table (tq_ac_sent_history) to final table name (wp_ac_sent_history)
+0007.296 (R) [notice] Search and replacing table: wp_ac_sent_history: rows: 195
+0007.299 (R) [notice] Processing table (MyISAM):  vgk_ac_tiny_urls - will restore as: tq_ac_tiny_urls
+0007.309 (R) [notice] Atomic restore: dropping original table (wp_ac_tiny_urls)
+0007.309 (R) [notice] Atomic restore: renaming new table (tq_ac_tiny_urls) to final table name (wp_ac_tiny_urls)
+0007.312 (R) [notice] Search and replacing table: wp_ac_tiny_urls: rows: 0
+0007.312 (R) [notice] Processing table (InnoDB):  vgk_ads_abandoned_emails - will restore as: tq_ads_abandoned_emails
+0007.324 (R) [notice] Atomic restore: dropping original table (wp_ads_abandoned_emails)
+0007.324 (R) [notice] Atomic restore: renaming new table (tq_ads_abandoned_emails) to final table name (wp_ads_abandoned_emails)
+0007.328 (R) [notice] Search and replacing table: wp_ads_abandoned_emails: rows: 0
+0007.328 (R) [notice] Processing table (InnoDB):  vgk_ads_abandoned_flow - will restore as: tq_ads_abandoned_flow
+0007.347 (R) [notice] Atomic restore: dropping original table (wp_ads_abandoned_flow)
+0007.348 (R) [notice] Atomic restore: renaming new table (tq_ads_abandoned_flow) to final table name (wp_ads_abandoned_flow)
+0007.354 (R) [notice] Search and replacing table: wp_ads_abandoned_flow: rows: 0
+0007.354 (R) [notice] Processing table (InnoDB):  vgk_ads_abandoned_statistic - will restore as: tq_ads_abandoned_statistic
+0007.369 (R) [notice] Atomic restore: dropping original table (wp_ads_abandoned_statistic)
+0007.370 (R) [notice] Atomic restore: renaming new table (tq_ads_abandoned_statistic) to final table name (wp_ads_abandoned_statistic)
+0007.373 (R) [notice] Search and replacing table: wp_ads_abandoned_statistic: rows: 0
+0007.373 (R) [notice] Processing table (MyISAM):  vgk_ads_activities - will restore as: tq_ads_activities
+0007.382 (R) [notice] Atomic restore: dropping original table (wp_ads_activities)
+0007.382 (R) [notice] Atomic restore: renaming new table (tq_ads_activities) to final table name (wp_ads_activities)
+0007.384 (R) [notice] Search and replacing table: wp_ads_activities: rows: 0
+0007.385 (R) [notice] Processing table (MyISAM):  vgk_ads_ali_meta - will restore as: tq_ads_ali_meta
+0007.393 (R) [notice] Atomic restore: dropping original table (wp_ads_ali_meta)
+0007.394 (R) [notice] Atomic restore: renaming new table (tq_ads_ali_meta) to final table name (wp_ads_ali_meta)
+0007.397 (R) [notice] Search and replacing table: wp_ads_ali_meta: rows: 0
+0007.397 (R) [notice] Processing table (MyISAM):  vgk_ads_attributes - will restore as: tq_ads_attributes
+0007.408 (R) [notice] Atomic restore: dropping original table (wp_ads_attributes)
+0007.408 (R) [notice] Database queries processed: 200 in 7.36 seconds
+0007.408 (R) [notice] Atomic restore: renaming new table (tq_ads_attributes) to final table name (wp_ads_attributes)
+0007.410 (R) [notice] Search and replacing table: wp_ads_attributes: rows: 0
+0007.410 (R) [notice] Processing table (MyISAM):  vgk_ads_categories - will restore as: tq_ads_categories
+0007.419 (R) [notice] Atomic restore: dropping original table (wp_ads_categories)
+0007.419 (R) [notice] Atomic restore: renaming new table (tq_ads_categories) to final table name (wp_ads_categories)
+0007.421 (R) [notice] Search and replacing table: wp_ads_categories: rows: 0
+0007.421 (R) [notice] Processing table (InnoDB):  vgk_ads_email_templates - will restore as: tq_ads_email_templates
+0007.433 (R) [notice] Atomic restore: dropping original table (wp_ads_email_templates)
+0007.434 (R) [notice] Atomic restore: renaming new table (tq_ads_email_templates) to final table name (wp_ads_email_templates)
+0007.437 (R) [notice] Search and replacing table: wp_ads_email_templates: rows: 0
+0007.437 (R) [notice] Processing table (InnoDB):  vgk_ads_facebook_attributes - will restore as: tq_ads_facebook_attributes
+0007.450 (R) [notice] Atomic restore: dropping original table (wp_ads_facebook_attributes)
+0007.450 (R) [notice] Atomic restore: renaming new table (tq_ads_facebook_attributes) to final table name (wp_ads_facebook_attributes)
+0007.453 (R) [notice] Search and replacing table: wp_ads_facebook_attributes: rows: 12
+0007.453 (R) [notice] Processing table (InnoDB):  vgk_ads_facebook_processes - will restore as: tq_ads_facebook_processes
+0007.466 (R) [notice] Atomic restore: dropping original table (wp_ads_facebook_processes)
+0007.467 (R) [notice] Atomic restore: renaming new table (tq_ads_facebook_processes) to final table name (wp_ads_facebook_processes)
+0007.470 (R) [notice] Search and replacing table: wp_ads_facebook_processes: rows: 1
+0007.470 (R) [notice] Processing table (InnoDB):  vgk_ads_google_attributes - will restore as: tq_ads_google_attributes
+0007.482 (R) [notice] Atomic restore: dropping original table (wp_ads_google_attributes)
+0007.482 (R) [notice] Atomic restore: renaming new table (tq_ads_google_attributes) to final table name (wp_ads_google_attributes)
+0007.485 (R) [notice] Search and replacing table: wp_ads_google_attributes: rows: 12
+0007.485 (R) [notice] Processing table (InnoDB):  vgk_ads_google_processes - will restore as: tq_ads_google_processes
+0007.499 (R) [notice] Atomic restore: dropping original table (wp_ads_google_processes)
+0007.500 (R) [notice] Atomic restore: renaming new table (tq_ads_google_processes) to final table name (wp_ads_google_processes)
+0007.503 (R) [notice] Search and replacing table: wp_ads_google_processes: rows: 1
+0007.503 (R) [notice] Processing table (InnoDB):  vgk_ads_googlemerchant_category - will restore as: tq_ads_googlemerchant_category
+0007.571 (R) [notice] Atomic restore: dropping original table (wp_ads_googlemerchant_category)
+0007.571 (R) [notice] Atomic restore: renaming new table (tq_ads_googlemerchant_category) to final table name (wp_ads_googlemerchant_category)
+0007.574 (R) [notice] Search and replacing table: wp_ads_googlemerchant_category: rows: 5427
+0007.601 (R) [notice] Searching and replacing reached row: 5000
+0007.604 (R) [notice] Processing table (InnoDB):  vgk_ads_googlemerchant_category_relation - will restore as: tq_ads_googlemerchant_category_relation
+0007.617 (R) [notice] Atomic restore: dropping original table (wp_ads_googlemerchant_category_relation)
+0007.617 (R) [notice] Atomic restore: renaming new table (tq_ads_googlemerchant_category_relation) to final table name (wp_ads_googlemerchant_category_relation)
+0007.621 (R) [notice] Search and replacing table: wp_ads_googlemerchant_category_relation: rows: 89
+0007.622 (R) [notice] Processing table (MyISAM):  vgk_ads_orders_item - will restore as: tq_ads_orders_item
+0007.636 (R) [notice] Atomic restore: dropping original table (wp_ads_orders_item)
+0007.636 (R) [notice] Atomic restore: renaming new table (tq_ads_orders_item) to final table name (wp_ads_orders_item)
+0007.639 (R) [notice] Search and replacing table: wp_ads_orders_item: rows: 0
+0007.639 (R) [notice] Processing table (MyISAM):  vgk_ads_products - will restore as: tq_ads_products
+0007.648 (R) [notice] Atomic restore: dropping original table (wp_ads_products)
+0007.649 (R) [notice] Atomic restore: renaming new table (tq_ads_products) to final table name (wp_ads_products)
+0007.651 (R) [notice] Search and replacing table: wp_ads_products: rows: 0
+0007.652 (R) [notice] Processing table (MyISAM):  vgk_ads_products_meta - will restore as: tq_ads_products_meta
+0007.660 (R) [notice] Atomic restore: dropping original table (wp_ads_products_meta)
+0007.661 (R) [notice] Atomic restore: renaming new table (tq_ads_products_meta) to final table name (wp_ads_products_meta)
+0007.663 (R) [notice] Search and replacing table: wp_ads_products_meta: rows: 0
+0007.663 (R) [notice] Processing table (MyISAM):  vgk_adscountdown_products - will restore as: tq_adscountdown_products
+0007.672 (R) [notice] Atomic restore: dropping original table (wp_adscountdown_products)
+0007.672 (R) [notice] Atomic restore: renaming new table (tq_adscountdown_products) to final table name (wp_adscountdown_products)
+0007.674 (R) [notice] Search and replacing table: wp_adscountdown_products: rows: 47
+0007.675 (R) [notice] Processing table (InnoDB):  vgk_adspop_products - will restore as: tq_adspop_products
+0007.688 (R) [notice] Atomic restore: dropping original table (wp_adspop_products)
+0007.688 (R) [notice] Atomic restore: renaming new table (tq_adspop_products) to final table name (wp_adspop_products)
+0007.691 (R) [notice] Search and replacing table: wp_adspop_products: rows: 13
+0007.692 (R) [notice] Processing table (InnoDB):  vgk_adspop_recentsales - will restore as: tq_adspop_recentsales
+0007.706 (R) [notice] Atomic restore: dropping original table (wp_adspop_recentsales)
+0007.706 (R) [notice] Atomic restore: renaming new table (tq_adspop_recentsales) to final table name (wp_adspop_recentsales)
+0007.709 (R) [notice] Search and replacing table: wp_adspop_recentsales: rows: 19
+0007.711 (R) [notice] Processing table (InnoDB):  vgk_adsupsell - will restore as: tq_adsupsell
+0007.723 (R) [notice] Atomic restore: dropping original table (wp_adsupsell)
+0007.724 (R) [notice] Atomic restore: renaming new table (tq_adsupsell) to final table name (wp_adsupsell)
+0007.727 (R) [notice] Search and replacing table: wp_adsupsell: rows: 13
+0007.728 (R) [notice] Processing table (InnoDB):  vgk_adsupsell_products - will restore as: tq_adsupsell_products
+0007.742 (R) [notice] Atomic restore: dropping original table (wp_adsupsell_products)
+0007.742 (R) [notice] Atomic restore: renaming new table (tq_adsupsell_products) to final table name (wp_adsupsell_products)
+0007.746 (R) [notice] Search and replacing table: wp_adsupsell_products: rows: 45
+0007.746 (R) [notice] Processing table (InnoDB):  vgk_adsurgency_social_proof - will restore as: tq_adsurgency_social_proof
+0007.762 (R) [notice] Database queries processed: 250 in 7.72 seconds
+0007.762 (R) [notice] Atomic restore: dropping original table (wp_adsurgency_social_proof)
+0007.762 (R) [notice] Atomic restore: renaming new table (tq_adsurgency_social_proof) to final table name (wp_adsurgency_social_proof)
+0007.765 (R) [notice] Search and replacing table: wp_adsurgency_social_proof: rows: 298
+0007.768 (R) [notice] Processing table (InnoDB):  vgk_adsw_activities - will restore as: tq_adsw_activities
+0007.836 (R) [notice] Atomic restore: dropping original table (wp_adsw_activities)
+0007.837 (R) [notice] Atomic restore: renaming new table (tq_adsw_activities) to final table name (wp_adsw_activities)
+0007.840 (R) [notice] Search and replacing table: wp_adsw_activities: rows: 1661
+0007.863 (R) [notice] Processing table (InnoDB):  vgk_adsw_ali_meta - will restore as: tq_adsw_ali_meta
+0007.944 (R) [notice] Atomic restore: dropping original table (wp_adsw_ali_meta)
+0007.945 (R) [notice] Atomic restore: renaming new table (tq_adsw_ali_meta) to final table name (wp_adsw_ali_meta)
+0007.948 (R) [notice] Search and replacing table: wp_adsw_ali_meta: rows: 254
+0007.990 (R) [notice] Processing table (MyISAM):  vgk_adsw_comments_hash - will restore as: tq_adsw_comments_hash
+0008.002 (R) [notice] Atomic restore: dropping original table (wp_adsw_comments_hash)
+0008.002 (R) [notice] Atomic restore: renaming new table (tq_adsw_comments_hash) to final table name (wp_adsw_comments_hash)
+0008.005 (R) [notice] Search and replacing table: wp_adsw_comments_hash: rows: 0
+0008.005 (R) [notice] Processing table (MyISAM):  vgk_adsw_search_analytics - will restore as: tq_adsw_search_analytics
+0008.021 (R) [notice] Atomic restore: dropping original table (wp_adsw_search_analytics)
+0008.021 (R) [notice] Atomic restore: renaming new table (tq_adsw_search_analytics) to final table name (wp_adsw_search_analytics)
+0008.024 (R) [notice] Search and replacing table: wp_adsw_search_analytics: rows: 494
+0008.028 (R) [notice] Processing table (MyISAM):  vgk_adsw_task_upload_images - will restore as: tq_adsw_task_upload_images
+0008.040 (R) [notice] Atomic restore: dropping original table (wp_adsw_task_upload_images)
+0008.040 (R) [notice] Atomic restore: renaming new table (tq_adsw_task_upload_images) to final table name (wp_adsw_task_upload_images)
+0008.043 (R) [notice] Search and replacing table: wp_adsw_task_upload_images: rows: 0
+0008.043 (R) [notice] Processing table (MyISAM):  vgk_adsw_variations - will restore as: tq_adsw_variations
+0008.052 (R) [notice] Atomic restore: dropping original table (wp_adsw_variations)
+0008.053 (R) [notice] Atomic restore: renaming new table (tq_adsw_variations) to final table name (wp_adsw_variations)
+0008.055 (R) [notice] Search and replacing table: wp_adsw_variations: rows: 0
+0008.056 (R) [notice] Processing table (MyISAM):  vgk_aioseo_notifications - will restore as: tq_aioseo_notifications
+0008.069 (R) [notice] Atomic restore: dropping original table (wp_aioseo_notifications)
+0008.069 (R) [notice] Atomic restore: renaming new table (tq_aioseo_notifications) to final table name (wp_aioseo_notifications)
+0008.072 (R) [notice] Search and replacing table: wp_aioseo_notifications: rows: 2
+0008.072 (R) [notice] Processing table (MyISAM):  vgk_aioseo_posts - will restore as: tq_aioseo_posts
+0008.230 (R) [notice] Atomic restore: dropping original table (wp_aioseo_posts)
+0008.230 (R) [notice] Atomic restore: renaming new table (tq_aioseo_posts) to final table name (wp_aioseo_posts)
+0008.235 (R) [notice] Search and replacing table: wp_aioseo_posts: rows: 4401
+0008.493 (R) [notice] Processing table (InnoDB):  vgk_bbs_audits - will restore as: tq_bbs_audits
+0008.510 (R) [notice] Atomic restore: dropping original table (wp_bbs_audits)
+0008.510 (R) [notice] Atomic restore: renaming new table (tq_bbs_audits) to final table name (wp_bbs_audits)
+0008.514 (R) [notice] Search and replacing table: wp_bbs_audits: rows: 0
+0008.515 (R) [notice] Processing table (InnoDB):  vgk_bbs_events - will restore as: tq_bbs_events
+0008.527 (R) [notice] Atomic restore: dropping original table (wp_bbs_events)
+0008.527 (R) [notice] Atomic restore: renaming new table (tq_bbs_events) to final table name (wp_bbs_events)
+0008.531 (R) [notice] Search and replacing table: wp_bbs_events: rows: 0
+0008.531 (R) [notice] Processing table (InnoDB):  vgk_bbs_labels - will restore as: tq_bbs_labels
+0008.543 (R) [notice] Atomic restore: dropping original table (wp_bbs_labels)
+0008.543 (R) [notice] Atomic restore: renaming new table (tq_bbs_labels) to final table name (wp_bbs_labels)
+0008.547 (R) [notice] Search and replacing table: wp_bbs_labels: rows: 15
+0008.551 (R) [notice] Processing table (InnoDB):  vgk_bbs_orders - will restore as: tq_bbs_orders
+0008.569 (R) [notice] Atomic restore: dropping original table (wp_bbs_orders)
+0008.570 (R) [notice] Atomic restore: renaming new table (tq_bbs_orders) to final table name (wp_bbs_orders)
+0008.574 (R) [notice] Search and replacing table: wp_bbs_orders: rows: 15
+0008.574 (R) [notice] Processing table (InnoDB):  vgk_bbs_rules - will restore as: tq_bbs_rules
+0008.590 (R) [notice] Atomic restore: dropping original table (wp_bbs_rules)
+0008.590 (R) [notice] Atomic restore: renaming new table (tq_bbs_rules) to final table name (wp_bbs_rules)
+0008.594 (R) [notice] Search and replacing table: wp_bbs_rules: rows: 0
+0008.594 (R) [notice] Processing table (InnoDB):  vgk_bio_dead_letter - will restore as: tq_bio_dead_letter
+0008.606 (R) [notice] Atomic restore: dropping original table (wp_bio_dead_letter)
+0008.606 (R) [notice] Atomic restore: renaming new table (tq_bio_dead_letter) to final table name (wp_bio_dead_letter)
+0008.610 (R) [notice] Search and replacing table: wp_bio_dead_letter: rows: 0
+0008.610 (R) [notice] Processing table (MyISAM):  vgk_cartflows_ca_cart_abandonment - will restore as: tq_cartflows_ca_cart_abandonment
+0008.633 (R) [notice] Atomic restore: dropping original table (wp_cartflows_ca_cart_abandonment)
+0008.633 (R) [notice] Atomic restore: renaming new table (tq_cartflows_ca_cart_abandonment) to final table name (wp_cartflows_ca_cart_abandonment)
+0008.636 (R) [notice] Search and replacing table: wp_cartflows_ca_cart_abandonment: rows: 234
+0008.651 (R) [notice] Processing table (MyISAM):  vgk_cartflows_ca_email_history - will restore as: tq_cartflows_ca_email_history
+0008.661 (R) [notice] Atomic restore: dropping original table (wp_cartflows_ca_email_history)
+0008.662 (R) [notice] Atomic restore: renaming new table (tq_cartflows_ca_email_history) to final table name (wp_cartflows_ca_email_history)
+0008.664 (R) [notice] Search and replacing table: wp_cartflows_ca_email_history: rows: 0
+0008.664 (R) [notice] Processing table (MyISAM):  vgk_cartflows_ca_email_templates - will restore as: tq_cartflows_ca_email_templates
+0008.677 (R) [notice] Atomic restore: dropping original table (wp_cartflows_ca_email_templates)
+0008.677 (R) [notice] Atomic restore: renaming new table (tq_cartflows_ca_email_templates) to final table name (wp_cartflows_ca_email_templates)
+0008.679 (R) [notice] Search and replacing table: wp_cartflows_ca_email_templates: rows: 3
+0008.680 (R) [notice] Processing table (MyISAM):  vgk_cartflows_ca_email_templates_meta - will restore as: tq_cartflows_ca_email_templates_meta
+0008.688 (R) [notice] Atomic restore: dropping original table (wp_cartflows_ca_email_templates_meta)
+0008.688 (R) [notice] Atomic restore: renaming new table (tq_cartflows_ca_email_templates_meta) to final table name (wp_cartflows_ca_email_templates_meta)
+0008.690 (R) [notice] Search and replacing table: wp_cartflows_ca_email_templates_meta: rows: 15
+0008.691 (R) [notice] Processing table (MyISAM):  vgk_cartflows_visits - will restore as: tq_cartflows_visits
+0008.706 (R) [notice] Atomic restore: dropping original table (wp_cartflows_visits)
+0008.706 (R) [notice] Atomic restore: renaming new table (tq_cartflows_visits) to final table name (wp_cartflows_visits)
+0008.708 (R) [notice] Search and replacing table: wp_cartflows_visits: rows: 579
+0008.713 (R) [notice] Processing table (MyISAM):  vgk_cartflows_visits_meta - will restore as: tq_cartflows_visits_meta
+0008.727 (R) [notice] Atomic restore: dropping original table (wp_cartflows_visits_meta)
+0008.728 (R) [notice] Atomic restore: renaming new table (tq_cartflows_visits_meta) to final table name (wp_cartflows_visits_meta)
+0008.730 (R) [notice] Search and replacing table: wp_cartflows_visits_meta: rows: 590
+0008.740 (R) [notice] Processing table (InnoDB):  vgk_e_events - will restore as: tq_e_events
+0008.770 (R) [notice] Atomic restore: dropping original table (wp_e_events)
+0008.770 (R) [notice] Atomic restore: renaming new table (tq_e_events) to final table name (wp_e_events)
+0008.774 (R) [notice] Search and replacing table: wp_e_events: rows: 0
+0008.774 (R) [notice] Processing table (MyISAM):  vgk_e_submissions - will restore as: tq_e_submissions
+0008.803 (R) [notice] Atomic restore: dropping original table (wp_e_submissions)
+0008.803 (R) [notice] Atomic restore: renaming new table (tq_e_submissions) to final table name (wp_e_submissions)
+0008.807 (R) [notice] Search and replacing table: wp_e_submissions: rows: 0
+0008.807 (R) [notice] Processing table (MyISAM):  vgk_e_submissions_actions_log - will restore as: tq_e_submissions_actions_log
+0008.819 (R) [notice] Atomic restore: dropping original table (wp_e_submissions_actions_log)
+0008.819 (R) [notice] Atomic restore: renaming new table (tq_e_submissions_actions_log) to final table name (wp_e_submissions_actions_log)
+0008.822 (R) [notice] Search and replacing table: wp_e_submissions_actions_log: rows: 0
+0008.822 (R) [notice] Processing table (MyISAM):  vgk_e_submissions_values - will restore as: tq_e_submissions_values
+0008.832 (R) [notice] Atomic restore: dropping original table (wp_e_submissions_values)
+0008.832 (R) [notice] Atomic restore: renaming new table (tq_e_submissions_values) to final table name (wp_e_submissions_values)
+0008.835 (R) [notice] Search and replacing table: wp_e_submissions_values: rows: 0
+0008.835 (R) [notice] Processing table (InnoDB):  vgk_eta_affiliate_clicks - will restore as: tq_eta_affiliate_clicks
+0008.848 (R) [notice] Atomic restore: dropping original table (wp_eta_affiliate_clicks)
+0008.848 (R) [notice] Atomic restore: renaming new table (tq_eta_affiliate_clicks) to final table name (wp_eta_affiliate_clicks)
+0008.852 (R) [notice] Search and replacing table: wp_eta_affiliate_clicks: rows: 10
+0008.852 (R) [notice] Processing table (InnoDB):  vgk_eta_affiliate_sales - will restore as: tq_eta_affiliate_sales
+0008.869 (R) [notice] Atomic restore: dropping original table (wp_eta_affiliate_sales)
+0008.869 (R) [notice] Atomic restore: renaming new table (tq_eta_affiliate_sales) to final table name (wp_eta_affiliate_sales)
+0008.873 (R) [notice] Search and replacing table: wp_eta_affiliate_sales: rows: 0
+0008.873 (R) [notice] Processing table (MyISAM):  vgk_fsmpt_email_logs - will restore as: tq_fsmpt_email_logs
+0008.885 (R) [notice] Atomic restore: dropping original table (wp_fsmpt_email_logs)
+0008.885 (R) [notice] Atomic restore: renaming new table (tq_fsmpt_email_logs) to final table name (wp_fsmpt_email_logs)
+0008.888 (R) [notice] Search and replacing table: wp_fsmpt_email_logs: rows: 3
+0008.889 (R) [notice] Processing table (MyISAM):  vgk_mailchimp_carts - will restore as: tq_mailchimp_carts
+0008.898 (R) [notice] Atomic restore: dropping original table (wp_mailchimp_carts)
+0008.899 (R) [notice] Atomic restore: renaming new table (tq_mailchimp_carts) to final table name (wp_mailchimp_carts)
+0008.901 (R) [notice] Search and replacing table: wp_mailchimp_carts: rows: 0
+0008.901 (R) [notice] Processing table (MyISAM):  vgk_mailchimp_jobs - will restore as: tq_mailchimp_jobs
+0008.910 (R) [notice] Atomic restore: dropping original table (wp_mailchimp_jobs)
+0008.910 (R) [notice] Atomic restore: renaming new table (tq_mailchimp_jobs) to final table name (wp_mailchimp_jobs)
+0008.912 (R) [notice] Search and replacing table: wp_mailchimp_jobs: rows: 0
+0008.912 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_custom_fields - will restore as: tq_mailpoet_custom_fields
+0008.921 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_custom_fields)
+0008.921 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_custom_fields) to final table name (wp_mailpoet_custom_fields)
+0008.923 (R) [notice] Search and replacing table: wp_mailpoet_custom_fields: rows: 0
+0008.923 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_dynamic_segment_filters - will restore as: tq_mailpoet_dynamic_segment_filters
+0008.937 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_dynamic_segment_filters)
+0008.937 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_dynamic_segment_filters) to final table name (wp_mailpoet_dynamic_segment_filters)
+0008.940 (R) [notice] Search and replacing table: wp_mailpoet_dynamic_segment_filters: rows: 0
+0008.940 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_feature_flags - will restore as: tq_mailpoet_feature_flags
+0008.951 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_feature_flags)
+0008.952 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_feature_flags) to final table name (wp_mailpoet_feature_flags)
+0008.954 (R) [notice] Search and replacing table: wp_mailpoet_feature_flags: rows: 0
+0008.954 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_forms - will restore as: tq_mailpoet_forms
+0008.966 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_forms)
+0008.966 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_forms) to final table name (wp_mailpoet_forms)
+0008.968 (R) [notice] Search and replacing table: wp_mailpoet_forms: rows: 1
+0008.969 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_log - will restore as: tq_mailpoet_log
+0008.979 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_log)
+0008.979 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_log) to final table name (wp_mailpoet_log)
+0008.982 (R) [notice] Search and replacing table: wp_mailpoet_log: rows: 0
+0008.982 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_mapping_to_external_entities - will restore as: tq_mailpoet_mapping_to_external_entities
+0008.991 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_mapping_to_external_entities)
+0008.992 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_mapping_to_external_entities) to final table name (wp_mailpoet_mapping_to_external_entities)
+0008.994 (R) [notice] Search and replacing table: wp_mailpoet_mapping_to_external_entities: rows: 0
+0008.994 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_newsletter_links - will restore as: tq_mailpoet_newsletter_links
+0009.005 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_newsletter_links)
+0009.006 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_newsletter_links) to final table name (wp_mailpoet_newsletter_links)
+0009.008 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_links: rows: 0
+0009.008 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_newsletter_option - will restore as: tq_mailpoet_newsletter_option
+0009.019 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_newsletter_option)
+0009.019 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_newsletter_option) to final table name (wp_mailpoet_newsletter_option)
+0009.022 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_option: rows: 0
+0009.022 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_newsletter_option_fields - will restore as: tq_mailpoet_newsletter_option_fields
+0009.034 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_newsletter_option_fields)
+0009.034 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_newsletter_option_fields) to final table name (wp_mailpoet_newsletter_option_fields)
+0009.036 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_option_fields: rows: 20
+0009.037 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_newsletter_posts - will restore as: tq_mailpoet_newsletter_posts
+0009.045 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_newsletter_posts)
+0009.045 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_newsletter_posts) to final table name (wp_mailpoet_newsletter_posts)
+0009.048 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_posts: rows: 0
+0009.048 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_newsletter_segment - will restore as: tq_mailpoet_newsletter_segment
+0009.062 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_newsletter_segment)
+0009.062 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_newsletter_segment) to final table name (wp_mailpoet_newsletter_segment)
+0009.065 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_segment: rows: 0
+0009.065 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_newsletter_templates - will restore as: tq_mailpoet_newsletter_templates
+0009.096 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_newsletter_templates)
+0009.097 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_newsletter_templates) to final table name (wp_mailpoet_newsletter_templates)
+0009.100 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_templates: rows: 74
+0009.201 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_newsletters - will restore as: tq_mailpoet_newsletters
+0009.214 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_newsletters)
+0009.214 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_newsletters) to final table name (wp_mailpoet_newsletters)
+0009.218 (R) [notice] Search and replacing table: wp_mailpoet_newsletters: rows: 0
+0009.218 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_scheduled_task_subscribers - will restore as: tq_mailpoet_scheduled_task_subscribers
+0009.229 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_scheduled_task_subscribers)
+0009.230 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_scheduled_task_subscribers) to final table name (wp_mailpoet_scheduled_task_subscribers)
+0009.232 (R) [notice] Search and replacing table: wp_mailpoet_scheduled_task_subscribers: rows: 0
+0009.233 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_scheduled_tasks - will restore as: tq_mailpoet_scheduled_tasks
+0009.244 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_scheduled_tasks)
+0009.244 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_scheduled_tasks) to final table name (wp_mailpoet_scheduled_tasks)
+0009.247 (R) [notice] Search and replacing table: wp_mailpoet_scheduled_tasks: rows: 11
+0009.248 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_segments - will restore as: tq_mailpoet_segments
+0009.260 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_segments)
+0009.261 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_segments) to final table name (wp_mailpoet_segments)
+0009.263 (R) [notice] Search and replacing table: wp_mailpoet_segments: rows: 3
+0009.264 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_sending_queues - will restore as: tq_mailpoet_sending_queues
+0009.272 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_sending_queues)
+0009.273 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_sending_queues) to final table name (wp_mailpoet_sending_queues)
+0009.276 (R) [notice] Search and replacing table: wp_mailpoet_sending_queues: rows: 0
+0009.276 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_settings - will restore as: tq_mailpoet_settings
+0009.286 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_settings)
+0009.287 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_settings) to final table name (wp_mailpoet_settings)
+0009.289 (R) [notice] Search and replacing table: wp_mailpoet_settings: rows: 23
+0009.290 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_statistics_clicks - will restore as: tq_mailpoet_statistics_clicks
+0009.302 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_statistics_clicks)
+0009.303 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_statistics_clicks) to final table name (wp_mailpoet_statistics_clicks)
+0009.305 (R) [notice] Search and replacing table: wp_mailpoet_statistics_clicks: rows: 0
+0009.306 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_statistics_forms - will restore as: tq_mailpoet_statistics_forms
+0009.314 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_statistics_forms)
+0009.314 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_statistics_forms) to final table name (wp_mailpoet_statistics_forms)
+0009.317 (R) [notice] Search and replacing table: wp_mailpoet_statistics_forms: rows: 0
+0009.317 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_statistics_newsletters - will restore as: tq_mailpoet_statistics_newsletters
+0009.326 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_statistics_newsletters)
+0009.326 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_statistics_newsletters) to final table name (wp_mailpoet_statistics_newsletters)
+0009.329 (R) [notice] Search and replacing table: wp_mailpoet_statistics_newsletters: rows: 0
+0009.329 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_statistics_opens - will restore as: tq_mailpoet_statistics_opens
+0009.341 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_statistics_opens)
+0009.341 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_statistics_opens) to final table name (wp_mailpoet_statistics_opens)
+0009.345 (R) [notice] Search and replacing table: wp_mailpoet_statistics_opens: rows: 0
+0009.346 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_statistics_unsubscribes - will restore as: tq_mailpoet_statistics_unsubscribes
+0009.360 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_statistics_unsubscribes)
+0009.360 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_statistics_unsubscribes) to final table name (wp_mailpoet_statistics_unsubscribes)
+0009.363 (R) [notice] Search and replacing table: wp_mailpoet_statistics_unsubscribes: rows: 0
+0009.363 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_statistics_woocommerce_purchases - will restore as: tq_mailpoet_statistics_woocommerce_purchases
+0009.375 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_statistics_woocommerce_purchases)
+0009.375 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_statistics_woocommerce_purchases) to final table name (wp_mailpoet_statistics_woocommerce_purchases)
+0009.378 (R) [notice] Search and replacing table: wp_mailpoet_statistics_woocommerce_purchases: rows: 0
+0009.378 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_stats_notifications - will restore as: tq_mailpoet_stats_notifications
+0009.390 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_stats_notifications)
+0009.390 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_stats_notifications) to final table name (wp_mailpoet_stats_notifications)
+0009.393 (R) [notice] Search and replacing table: wp_mailpoet_stats_notifications: rows: 0
+0009.393 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_subscriber_custom_field - will restore as: tq_mailpoet_subscriber_custom_field
+0009.402 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_subscriber_custom_field)
+0009.402 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_subscriber_custom_field) to final table name (wp_mailpoet_subscriber_custom_field)
+0009.405 (R) [notice] Search and replacing table: wp_mailpoet_subscriber_custom_field: rows: 0
+0009.405 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_subscriber_ips - will restore as: tq_mailpoet_subscriber_ips
+0009.416 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_subscriber_ips)
+0009.416 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_subscriber_ips) to final table name (wp_mailpoet_subscriber_ips)
+0009.419 (R) [notice] Search and replacing table: wp_mailpoet_subscriber_ips: rows: 0
+0009.419 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_subscriber_segment - will restore as: tq_mailpoet_subscriber_segment
+0009.434 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_subscriber_segment)
+0009.434 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_subscriber_segment) to final table name (wp_mailpoet_subscriber_segment)
+0009.437 (R) [notice] Search and replacing table: wp_mailpoet_subscriber_segment: rows: 332
+0009.441 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_subscribers - will restore as: tq_mailpoet_subscribers
+0009.459 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_subscribers)
+0009.459 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_subscribers) to final table name (wp_mailpoet_subscribers)
+0009.462 (R) [notice] Search and replacing table: wp_mailpoet_subscribers: rows: 195
+0009.468 (R) [notice] Processing table (MyISAM):  vgk_mailpoet_user_flags - will restore as: tq_mailpoet_user_flags
+0009.479 (R) [notice] Atomic restore: dropping original table (wp_mailpoet_user_flags)
+0009.480 (R) [notice] Atomic restore: renaming new table (tq_mailpoet_user_flags) to final table name (wp_mailpoet_user_flags)
+0009.482 (R) [notice] Search and replacing table: wp_mailpoet_user_flags: rows: 0
+0009.482 (R) [notice] Processing table (InnoDB):  vgk_nextend2_image_storage - will restore as: tq_nextend2_image_storage
+0009.494 (R) [notice] Atomic restore: dropping original table (wp_nextend2_image_storage)
+0009.494 (R) [notice] Atomic restore: renaming new table (tq_nextend2_image_storage) to final table name (wp_nextend2_image_storage)
+0009.497 (R) [notice] Search and replacing table: wp_nextend2_image_storage: rows: 2
+0009.497 (R) [notice] Processing table (InnoDB):  vgk_nextend2_section_storage - will restore as: tq_nextend2_section_storage
+0009.511 (R) [notice] Atomic restore: dropping original table (wp_nextend2_section_storage)
+0009.512 (R) [notice] Atomic restore: renaming new table (tq_nextend2_section_storage) to final table name (wp_nextend2_section_storage)
+0009.516 (R) [notice] Search and replacing table: wp_nextend2_section_storage: rows: 2
+0009.516 (R) [notice] Processing table (InnoDB):  vgk_nextend2_smartslider3_generators - will restore as: tq_nextend2_smartslider3_generators
+0009.529 (R) [notice] Atomic restore: dropping original table (wp_nextend2_smartslider3_generators)
+0009.529 (R) [notice] Atomic restore: renaming new table (tq_nextend2_smartslider3_generators) to final table name (wp_nextend2_smartslider3_generators)
+0009.533 (R) [notice] Search and replacing table: wp_nextend2_smartslider3_generators: rows: 0
+0009.533 (R) [notice] Processing table (InnoDB):  vgk_nextend2_smartslider3_sliders - will restore as: tq_nextend2_smartslider3_sliders
+0009.549 (R) [notice] Atomic restore: dropping original table (wp_nextend2_smartslider3_sliders)
+0009.550 (R) [notice] Atomic restore: renaming new table (tq_nextend2_smartslider3_sliders) to final table name (wp_nextend2_smartslider3_sliders)
+0009.554 (R) [notice] Search and replacing table: wp_nextend2_smartslider3_sliders: rows: 3
+0009.557 (R) [notice] Processing table (InnoDB):  vgk_nextend2_smartslider3_sliders_xref - will restore as: tq_nextend2_smartslider3_sliders_xref
+0009.570 (R) [notice] Atomic restore: dropping original table (wp_nextend2_smartslider3_sliders_xref)
+0009.571 (R) [notice] Atomic restore: renaming new table (tq_nextend2_smartslider3_sliders_xref) to final table name (wp_nextend2_smartslider3_sliders_xref)
+0009.574 (R) [notice] Search and replacing table: wp_nextend2_smartslider3_sliders_xref: rows: 2
+0009.574 (R) [notice] Processing table (InnoDB):  vgk_nextend2_smartslider3_slides - will restore as: tq_nextend2_smartslider3_slides
+0009.592 (R) [notice] Atomic restore: dropping original table (wp_nextend2_smartslider3_slides)
+0009.593 (R) [notice] Atomic restore: renaming new table (tq_nextend2_smartslider3_slides) to final table name (wp_nextend2_smartslider3_slides)
+0009.597 (R) [notice] Search and replacing table: wp_nextend2_smartslider3_slides: rows: 4
+0009.601 (R) [notice] Processing table (MyISAM):  vgk_payment_discount - will restore as: tq_payment_discount
+0009.613 (R) [notice] Atomic restore: dropping original table (wp_payment_discount)
+0009.613 (R) [notice] Atomic restore: renaming new table (tq_payment_discount) to final table name (wp_payment_discount)
+0009.616 (R) [notice] Search and replacing table: wp_payment_discount: rows: 0
+0009.616 (R) [notice] Processing table (MyISAM):  vgk_payment_transaction - will restore as: tq_payment_transaction
+0009.628 (R) [notice] Atomic restore: dropping original table (wp_payment_transaction)
+0009.629 (R) [notice] Atomic restore: renaming new table (tq_payment_transaction) to final table name (wp_payment_transaction)
+0009.633 (R) [notice] Search and replacing table: wp_payment_transaction: rows: 0
+0009.633 (R) [notice] Processing table (InnoDB):  vgk_redirects - will restore as: tq_redirects
+0009.646 (R) [notice] Atomic restore: dropping original table (wp_redirects)
+0009.647 (R) [notice] Atomic restore: renaming new table (tq_redirects) to final table name (wp_redirects)
+0009.650 (R) [notice] Search and replacing table: wp_redirects: rows: 0
+0009.650 (R) [notice] Processing table (InnoDB):  vgk_revslider_css - will restore as: tq_revslider_css
+0009.650 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0009.667 (R) [notice] Atomic restore: dropping original table (wp_revslider_css)
+0009.667 (R) [notice] Atomic restore: renaming new table (tq_revslider_css) to final table name (wp_revslider_css)
+0009.671 (R) [notice] Search and replacing table: wp_revslider_css: rows: 109
+0009.677 (R) [notice] Processing table (InnoDB):  vgk_revslider_layer_animations - will restore as: tq_revslider_layer_animations
+0009.677 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0009.687 (R) [notice] Atomic restore: dropping original table (wp_revslider_layer_animations)
+0009.688 (R) [notice] Atomic restore: renaming new table (tq_revslider_layer_animations) to final table name (wp_revslider_layer_animations)
+0009.691 (R) [notice] Search and replacing table: wp_revslider_layer_animations: rows: 0
+0009.691 (R) [notice] Processing table (InnoDB):  vgk_revslider_navigations - will restore as: tq_revslider_navigations
+0009.691 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0009.705 (R) [notice] Atomic restore: dropping original table (wp_revslider_navigations)
+0009.705 (R) [notice] Atomic restore: renaming new table (tq_revslider_navigations) to final table name (wp_revslider_navigations)
+0009.709 (R) [notice] Search and replacing table: wp_revslider_navigations: rows: 0
+0009.709 (R) [notice] Processing table (InnoDB):  vgk_revslider_sliders - will restore as: tq_revslider_sliders
+0009.709 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0009.733 (R) [notice] Atomic restore: dropping original table (wp_revslider_sliders)
+0009.733 (R) [notice] Atomic restore: renaming new table (tq_revslider_sliders) to final table name (wp_revslider_sliders)
+0009.736 (R) [notice] Search and replacing table: wp_revslider_sliders: rows: 0
+0009.736 (R) [notice] Processing table (InnoDB):  vgk_revslider_slides - will restore as: tq_revslider_slides
+0009.736 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0009.746 (R) [notice] Atomic restore: dropping original table (wp_revslider_slides)
+0009.746 (R) [notice] Atomic restore: renaming new table (tq_revslider_slides) to final table name (wp_revslider_slides)
+0009.750 (R) [notice] Search and replacing table: wp_revslider_slides: rows: 0
+0009.750 (R) [notice] Processing table (InnoDB):  vgk_revslider_static_slides - will restore as: tq_revslider_static_slides
+0009.750 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0009.763 (R) [notice] Atomic restore: dropping original table (wp_revslider_static_slides)
+0009.763 (R) [notice] Atomic restore: renaming new table (tq_revslider_static_slides) to final table name (wp_revslider_static_slides)
+0009.766 (R) [notice] Search and replacing table: wp_revslider_static_slides: rows: 0
+0009.766 (R) [notice] Processing table (InnoDB):  vgk_sgs_log_events - will restore as: tq_sgs_log_events
+0009.786 (R) [notice] Atomic restore: dropping original table (wp_sgs_log_events)
+0009.786 (R) [notice] Atomic restore: renaming new table (tq_sgs_log_events) to final table name (wp_sgs_log_events)
+0009.790 (R) [notice] Search and replacing table: wp_sgs_log_events: rows: 359
+0009.796 (R) [notice] Processing table (InnoDB):  vgk_sgs_log_visitors - will restore as: tq_sgs_log_visitors
+0009.809 (R) [notice] Atomic restore: dropping original table (wp_sgs_log_visitors)
+0009.809 (R) [notice] Atomic restore: renaming new table (tq_sgs_log_visitors) to final table name (wp_sgs_log_visitors)
+0009.812 (R) [notice] Search and replacing table: wp_sgs_log_visitors: rows: 84
+0009.813 (R) [notice] Processing table (InnoDB):  vgk_shopmagic_log_data - will restore as: tq_shopmagic_log_data
+0009.828 (R) [notice] Atomic restore: dropping original table (wp_shopmagic_log_data)
+0009.828 (R) [notice] Atomic restore: renaming new table (tq_shopmagic_log_data) to final table name (wp_shopmagic_log_data)
+0009.831 (R) [notice] Search and replacing table: wp_shopmagic_log_data: rows: 5
+0009.832 (R) [notice] Processing table (MyISAM):  vgk_short_link_clicks - will restore as: tq_short_link_clicks
+0009.846 (R) [notice] Atomic restore: dropping original table (wp_short_link_clicks)
+0009.847 (R) [notice] Atomic restore: renaming new table (tq_short_link_clicks) to final table name (wp_short_link_clicks)
+0009.849 (R) [notice] Search and replacing table: wp_short_link_clicks: rows: 1
+0009.850 (R) [notice] Processing table (MyISAM):  vgk_short_link_replacements - will restore as: tq_short_link_replacements
+0009.861 (R) [notice] Atomic restore: dropping original table (wp_short_link_replacements)
+0009.861 (R) [notice] Atomic restore: renaming new table (tq_short_link_replacements) to final table name (wp_short_link_replacements)
+0009.863 (R) [notice] Search and replacing table: wp_short_link_replacements: rows: 1
+0009.864 (R) [notice] Processing table (MyISAM):  vgk_short_links - will restore as: tq_short_links
+0009.873 (R) [notice] Atomic restore: dropping original table (wp_short_links)
+0009.874 (R) [notice] Atomic restore: renaming new table (tq_short_links) to final table name (wp_short_links)
+0009.877 (R) [notice] Search and replacing table: wp_short_links: rows: 1
+0009.877 (R) [notice] Processing table (MyISAM):  vgk_shortpixel_folders - will restore as: tq_shortpixel_folders
+0009.887 (R) [notice] Atomic restore: dropping original table (wp_shortpixel_folders)
+0009.887 (R) [notice] Atomic restore: renaming new table (tq_shortpixel_folders) to final table name (wp_shortpixel_folders)
+0009.890 (R) [notice] Search and replacing table: wp_shortpixel_folders: rows: 0
+0009.890 (R) [notice] Processing table (MyISAM):  vgk_shortpixel_meta - will restore as: tq_shortpixel_meta
+0009.900 (R) [notice] Atomic restore: dropping original table (wp_shortpixel_meta)
+0009.901 (R) [notice] Atomic restore: renaming new table (tq_shortpixel_meta) to final table name (wp_shortpixel_meta)
+0009.904 (R) [notice] Search and replacing table: wp_shortpixel_meta: rows: 0
+0009.904 (R) [notice] Processing table (MyISAM):  vgk_smush_dir_images - will restore as: tq_smush_dir_images
+0009.914 (R) [notice] Atomic restore: dropping original table (wp_smush_dir_images)
+0009.914 (R) [notice] Atomic restore: renaming new table (tq_smush_dir_images) to final table name (wp_smush_dir_images)
+0009.917 (R) [notice] Search and replacing table: wp_smush_dir_images: rows: 0
+0009.917 (R) [notice] Processing table (MyISAM):  vgk_social_users - will restore as: tq_social_users
+0009.926 (R) [notice] Atomic restore: dropping original table (wp_social_users)
+0009.926 (R) [notice] Atomic restore: renaming new table (tq_social_users) to final table name (wp_social_users)
+0009.928 (R) [notice] Search and replacing table: wp_social_users: rows: 0
+0009.928 (R) [notice] Processing table (MyISAM):  vgk_sr_events - will restore as: tq_sr_events
+0010.081 (R) [notice] Atomic restore: dropping original table (wp_sr_events)
+0010.082 (R) [notice] Atomic restore: renaming new table (tq_sr_events) to final table name (wp_sr_events)
+0010.085 (R) [notice] Search and replacing table: wp_sr_events: rows: 16280
+0010.152 (R) [notice] Searching and replacing reached row: 5000
+0010.229 (R) [notice] Searching and replacing reached row: 10000
+0010.314 (R) [notice] Searching and replacing reached row: 15000
+0010.359 (R) [notice] Processing table (MyISAM):  vgk_sr_media - will restore as: tq_sr_media
+0010.371 (R) [notice] Atomic restore: dropping original table (wp_sr_media)
+0010.371 (R) [notice] Atomic restore: renaming new table (tq_sr_media) to final table name (wp_sr_media)
+0010.374 (R) [notice] Search and replacing table: wp_sr_media: rows: 0
+0010.374 (R) [notice] Processing table (MyISAM):  vgk_sr_media_albums - will restore as: tq_sr_media_albums
+0010.386 (R) [notice] Atomic restore: dropping original table (wp_sr_media_albums)
+0010.386 (R) [notice] Atomic restore: renaming new table (tq_sr_media_albums) to final table name (wp_sr_media_albums)
+0010.388 (R) [notice] Search and replacing table: wp_sr_media_albums: rows: 1
+0010.389 (R) [notice] Processing table (MyISAM):  vgk_sr_objects - will restore as: tq_sr_objects
+0010.401 (R) [notice] Atomic restore: dropping original table (wp_sr_objects)
+0010.402 (R) [notice] Atomic restore: renaming new table (tq_sr_objects) to final table name (wp_sr_objects)
+0010.404 (R) [notice] Search and replacing table: wp_sr_objects: rows: 33
+0010.405 (R) [notice] Processing table (MyISAM):  vgk_sr_spinners - will restore as: tq_sr_spinners
+0010.414 (R) [notice] Atomic restore: dropping original table (wp_sr_spinners)
+0010.414 (R) [notice] Atomic restore: renaming new table (tq_sr_spinners) to final table name (wp_sr_spinners)
+0010.416 (R) [notice] Search and replacing table: wp_sr_spinners: rows: 90
+0010.417 (R) [notice] Processing table (MyISAM):  vgk_sr_stat_posts - will restore as: tq_sr_stat_posts
+0010.431 (R) [notice] Database queries processed: 500 in 10.39 seconds
+0010.431 (R) [notice] Atomic restore: dropping original table (wp_sr_stat_posts)
+0010.432 (R) [notice] Atomic restore: renaming new table (tq_sr_stat_posts) to final table name (wp_sr_stat_posts)
+0010.434 (R) [notice] Search and replacing table: wp_sr_stat_posts: rows: 356
+0010.440 (R) [notice] Processing table (MyISAM):  vgk_sr_stat_profile - will restore as: tq_sr_stat_profile
+0010.450 (R) [notice] Atomic restore: dropping original table (wp_sr_stat_profile)
+0010.451 (R) [notice] Atomic restore: renaming new table (tq_sr_stat_profile) to final table name (wp_sr_stat_profile)
+0010.453 (R) [notice] Search and replacing table: wp_sr_stat_profile: rows: 109
+0010.455 (R) [notice] Processing table (MyISAM):  vgk_sr_statistics - will restore as: tq_sr_statistics
+0010.463 (R) [notice] Atomic restore: dropping original table (wp_sr_statistics)
+0010.463 (R) [notice] Atomic restore: renaming new table (tq_sr_statistics) to final table name (wp_sr_statistics)
+0010.466 (R) [notice] Search and replacing table: wp_sr_statistics: rows: 0
+0010.466 (R) [notice] Processing table (MyISAM):  vgk_tm_taskmeta - will restore as: tq_tm_taskmeta
+0010.480 (R) [notice] Atomic restore: dropping original table (wp_tm_taskmeta)
+0010.481 (R) [notice] Atomic restore: renaming new table (tq_tm_taskmeta) to final table name (wp_tm_taskmeta)
+0010.483 (R) [notice] Search and replacing table: wp_tm_taskmeta: rows: 41
+0010.487 (R) [notice] Processing table (MyISAM):  vgk_tm_tasks - will restore as: tq_tm_tasks
+0010.501 (R) [notice] Atomic restore: dropping original table (wp_tm_tasks)
+0010.501 (R) [notice] Atomic restore: renaming new table (tq_tm_tasks) to final table name (wp_tm_tasks)
+0010.503 (R) [notice] Search and replacing table: wp_tm_tasks: rows: 41
+0010.508 (R) [notice] Processing table (MyISAM):  vgk_wc_admin_note_actions - will restore as: tq_wc_admin_note_actions
+0010.519 (R) [notice] Atomic restore: dropping original table (wp_wc_admin_note_actions)
+0010.519 (R) [notice] Atomic restore: renaming new table (tq_wc_admin_note_actions) to final table name (wp_wc_admin_note_actions)
+0010.522 (R) [notice] Search and replacing table: wp_wc_admin_note_actions: rows: 31
+0010.523 (R) [notice] Processing table (MyISAM):  vgk_wc_admin_notes - will restore as: tq_wc_admin_notes
+0010.535 (R) [notice] Atomic restore: dropping original table (wp_wc_admin_notes)
+0010.535 (R) [notice] Atomic restore: renaming new table (tq_wc_admin_notes) to final table name (wp_wc_admin_notes)
+0010.538 (R) [notice] Search and replacing table: wp_wc_admin_notes: rows: 23
+0010.539 (R) [notice] Processing table (MyISAM):  vgk_wc_customer_lookup - will restore as: tq_wc_customer_lookup
+0010.621 (R) [notice] Atomic restore: dropping original table (wp_wc_customer_lookup)
+0010.621 (R) [notice] Atomic restore: renaming new table (tq_wc_customer_lookup) to final table name (wp_wc_customer_lookup)
+0010.627 (R) [notice] Search and replacing table: wp_wc_customer_lookup: rows: 3472
+0010.685 (R) [notice] Processing table (InnoDB):  vgk_wc_download_log - will restore as: tq_wc_download_log
+0010.702 (R) [notice] Atomic restore: dropping original table (wp_wc_download_log)
+0010.702 (R) [notice] Atomic restore: renaming new table (tq_wc_download_log) to final table name (wp_wc_download_log)
+0010.707 (R) [notice] Search and replacing table: wp_wc_download_log: rows: 0
+0010.707 (R) [notice] Processing table (InnoDB):  vgk_wc_order_addresses - will restore as: tq_wc_order_addresses
+0010.719 (R) [notice] Atomic restore: dropping original table (wp_wc_order_addresses)
+0010.720 (R) [notice] Atomic restore: renaming new table (tq_wc_order_addresses) to final table name (wp_wc_order_addresses)
+0010.724 (R) [notice] Search and replacing table: wp_wc_order_addresses: rows: 0
+0010.724 (R) [notice] Processing table (MyISAM):  vgk_wc_order_coupon_lookup - will restore as: tq_wc_order_coupon_lookup
+0010.736 (R) [notice] Atomic restore: dropping original table (wp_wc_order_coupon_lookup)
+0010.736 (R) [notice] Atomic restore: renaming new table (tq_wc_order_coupon_lookup) to final table name (wp_wc_order_coupon_lookup)
+0010.740 (R) [notice] Search and replacing table: wp_wc_order_coupon_lookup: rows: 0
+0010.740 (R) [notice] Processing table (InnoDB):  vgk_wc_order_operational_data - will restore as: tq_wc_order_operational_data
+0010.755 (R) [notice] Atomic restore: dropping original table (wp_wc_order_operational_data)
+0010.755 (R) [notice] Atomic restore: renaming new table (tq_wc_order_operational_data) to final table name (wp_wc_order_operational_data)
+0010.760 (R) [notice] Search and replacing table: wp_wc_order_operational_data: rows: 0
+0010.760 (R) [notice] Processing table (MyISAM):  vgk_wc_order_product_lookup - will restore as: tq_wc_order_product_lookup
+0010.774 (R) [notice] Atomic restore: dropping original table (wp_wc_order_product_lookup)
+0010.775 (R) [notice] Atomic restore: renaming new table (tq_wc_order_product_lookup) to final table name (wp_wc_order_product_lookup)
+0010.778 (R) [notice] Search and replacing table: wp_wc_order_product_lookup: rows: 65
+0010.780 (R) [notice] Processing table (MyISAM):  vgk_wc_order_stats - will restore as: tq_wc_order_stats
+0010.793 (R) [notice] Atomic restore: dropping original table (wp_wc_order_stats)
+0010.793 (R) [notice] Atomic restore: renaming new table (tq_wc_order_stats) to final table name (wp_wc_order_stats)
+0010.797 (R) [notice] Search and replacing table: wp_wc_order_stats: rows: 69
+0010.799 (R) [notice] Processing table (MyISAM):  vgk_wc_order_tax_lookup - will restore as: tq_wc_order_tax_lookup
+0010.811 (R) [notice] Atomic restore: dropping original table (wp_wc_order_tax_lookup)
+0010.811 (R) [notice] Atomic restore: renaming new table (tq_wc_order_tax_lookup) to final table name (wp_wc_order_tax_lookup)
+0010.814 (R) [notice] Search and replacing table: wp_wc_order_tax_lookup: rows: 0
+0010.815 (R) [notice] Processing table (InnoDB):  vgk_wc_orders - will restore as: tq_wc_orders
+0010.832 (R) [notice] Atomic restore: dropping original table (wp_wc_orders)
+0010.832 (R) [notice] Atomic restore: renaming new table (tq_wc_orders) to final table name (wp_wc_orders)
+0010.839 (R) [notice] Search and replacing table: wp_wc_orders: rows: 0
+0010.840 (R) [notice] Processing table (InnoDB):  vgk_wc_orders_meta - will restore as: tq_wc_orders_meta
+0010.853 (R) [notice] Atomic restore: dropping original table (wp_wc_orders_meta)
+0010.854 (R) [notice] Atomic restore: renaming new table (tq_wc_orders_meta) to final table name (wp_wc_orders_meta)
+0010.858 (R) [notice] Search and replacing table: wp_wc_orders_meta: rows: 0
+0010.859 (R) [notice] Processing table (InnoDB):  vgk_wc_product_attributes_lookup - will restore as: tq_wc_product_attributes_lookup
+0010.874 (R) [notice] Atomic restore: dropping original table (wp_wc_product_attributes_lookup)
+0010.875 (R) [notice] Atomic restore: renaming new table (tq_wc_product_attributes_lookup) to final table name (wp_wc_product_attributes_lookup)
+0010.879 (R) [notice] Search and replacing table: wp_wc_product_attributes_lookup: rows: 0
+0010.879 (R) [notice] Processing table (InnoDB):  vgk_wc_product_download_directories - will restore as: tq_wc_product_download_directories
+0010.894 (R) [notice] Atomic restore: dropping original table (wp_wc_product_download_directories)
+0010.895 (R) [notice] Atomic restore: renaming new table (tq_wc_product_download_directories) to final table name (wp_wc_product_download_directories)
+0010.899 (R) [notice] Search and replacing table: wp_wc_product_download_directories: rows: 2
+0010.900 (R) [notice] Processing table (MyISAM):  vgk_wc_rate_limits - will restore as: tq_wc_rate_limits
+0010.911 (R) [notice] Atomic restore: dropping original table (wp_wc_rate_limits)
+0010.911 (R) [notice] Atomic restore: renaming new table (tq_wc_rate_limits) to final table name (wp_wc_rate_limits)
+0010.914 (R) [notice] Search and replacing table: wp_wc_rate_limits: rows: 0
+0010.914 (R) [notice] Processing table (InnoDB):  vgk_wc_webhooks - will restore as: tq_wc_webhooks
+0010.928 (R) [notice] Atomic restore: dropping original table (wp_wc_webhooks)
+0010.928 (R) [notice] Atomic restore: renaming new table (tq_wc_webhooks) to final table name (wp_wc_webhooks)
+0010.932 (R) [notice] Search and replacing table: wp_wc_webhooks: rows: 21
+0010.933 (R) [notice] Processing table (MyISAM):  vgk_wcepp_messages - will restore as: tq_wcepp_messages
+0010.944 (R) [notice] Atomic restore: dropping original table (wp_wcepp_messages)
+0010.945 (R) [notice] Atomic restore: renaming new table (tq_wcepp_messages) to final table name (wp_wcepp_messages)
+0010.947 (R) [notice] Search and replacing table: wp_wcepp_messages: rows: 0
+0010.947 (R) [notice] Processing table (MyISAM):  vgk_wcm_sds_brands - will restore as: tq_wcm_sds_brands
+0010.947 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0010.957 (R) [notice] Atomic restore: dropping original table (wp_wcm_sds_brands)
+0010.957 (R) [notice] Atomic restore: renaming new table (tq_wcm_sds_brands) to final table name (wp_wcm_sds_brands)
+0010.959 (R) [notice] Search and replacing table: wp_wcm_sds_brands: rows: 28
+0010.960 (R) [notice] Processing table (InnoDB):  vgk_wcsc_error_logs - will restore as: tq_wcsc_error_logs
+0010.971 (R) [notice] Atomic restore: dropping original table (wp_wcsc_error_logs)
+0010.971 (R) [notice] Atomic restore: renaming new table (tq_wcsc_error_logs) to final table name (wp_wcsc_error_logs)
+0010.974 (R) [notice] Search and replacing table: wp_wcsc_error_logs: rows: 2
+0010.975 (R) [notice] Processing table (InnoDB):  vgk_wcsc_logs - will restore as: tq_wcsc_logs
+0010.990 (R) [notice] Atomic restore: dropping original table (wp_wcsc_logs)
+0010.991 (R) [notice] Atomic restore: renaming new table (tq_wcsc_logs) to final table name (wp_wcsc_logs)
+0010.994 (R) [notice] Search and replacing table: wp_wcsc_logs: rows: 44
+0010.995 (R) [notice] Processing table (MyISAM):  vgk_wfblockediplog - will restore as: tq_wfblockediplog
+0010.995 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0011.006 (R) [notice] Atomic restore: dropping original table (wp_wfblockediplog)
+0011.006 (R) [notice] Atomic restore: renaming new table (tq_wfblockediplog) to final table name (wp_wfblockediplog)
+0011.007 (R) [notice] Skipping this table: data in this table (wp_wfblockediplog) should not be search/replaced
+0011.007 (R) [notice] Processing table (MyISAM):  vgk_wfblocks7 - will restore as: tq_wfblocks7
+0011.007 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0011.019 (R) [notice] Atomic restore: dropping original table (wp_wfblocks7)
+0011.019 (R) [notice] Atomic restore: renaming new table (tq_wfblocks7) to final table name (wp_wfblocks7)
+0011.022 (R) [notice] Search and replacing table: wp_wfblocks7: rows: 0
+0011.022 (R) [notice] Processing table (MyISAM):  vgk_wfconfig - will restore as: tq_wfconfig
+0011.022 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0011.045 (R) [notice] Atomic restore: dropping original table (wp_wfconfig)
+0011.045 (R) [notice] Atomic restore: renaming new table (tq_wfconfig) to final table name (wp_wfconfig)
+0011.047 (R) [notice] Search and replacing table: wp_wfconfig: rows: 262
+0011.052 (R) [notice] Processing table (MyISAM):  vgk_wfcrawlers - will restore as: tq_wfcrawlers
+0011.052 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0011.063 (R) [notice] Atomic restore: dropping original table (wp_wfcrawlers)
+0011.063 (R) [notice] Atomic restore: renaming new table (tq_wfcrawlers) to final table name (wp_wfcrawlers)
+0011.065 (R) [notice] Search and replacing table: wp_wfcrawlers: rows: 4
+0011.067 (R) [notice] Processing table (MyISAM):  vgk_wffilechanges - will restore as: tq_wffilechanges
+0011.067 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0011.096 (R) [notice] Atomic restore: dropping original table (wp_wffilechanges)
+0011.097 (R) [notice] Atomic restore: renaming new table (tq_wffilechanges) to final table name (wp_wffilechanges)
+0011.099 (R) [notice] Search and replacing table: wp_wffilechanges: rows: 0
+0011.099 (R) [notice] Processing table (MyISAM):  vgk_wffilemods - will restore as: tq_wffilemods
+0011.099 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0011.303 (R) [notice] Atomic restore: dropping original table (wp_wffilemods)
+0011.303 (R) [notice] Atomic restore: renaming new table (tq_wffilemods) to final table name (wp_wffilemods)
+0011.305 (R) [notice] Skipping this table: data in this table (wp_wffilemods) should not be search/replaced
+0011.305 (R) [notice] Processing table (MyISAM):  vgk_wfhits - will restore as: tq_wfhits
+0011.305 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0011.328 (R) [notice] Atomic restore: dropping original table (wp_wfhits)
+0011.328 (R) [notice] Atomic restore: renaming new table (tq_wfhits) to final table name (wp_wfhits)
+0011.330 (R) [notice] Skipping this table: data in this table (wp_wfhits) should not be search/replaced
+0011.330 (R) [notice] Processing table (MyISAM):  vgk_wfhoover - will restore as: tq_wfhoover
+0011.330 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0011.341 (R) [notice] Atomic restore: dropping original table (wp_wfhoover)
+0011.341 (R) [notice] Atomic restore: renaming new table (tq_wfhoover) to final table name (wp_wfhoover)
+0011.343 (R) [notice] Search and replacing table: wp_wfhoover: rows: 0
+0011.343 (R) [notice] Processing table (MyISAM):  vgk_wfissues - will restore as: tq_wfissues
+0011.343 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0011.355 (R) [notice] Atomic restore: dropping original table (wp_wfissues)
+0011.355 (R) [notice] Atomic restore: renaming new table (tq_wfissues) to final table name (wp_wfissues)
+0011.359 (R) [notice] Search and replacing table: wp_wfissues: rows: 3
+0011.359 (R) [notice] Processing table (MyISAM):  vgk_wfknownfilelist - will restore as: tq_wfknownfilelist
+0011.359 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0011.641 (R) [notice] Atomic restore: dropping original table (wp_wfknownfilelist)
+0011.642 (R) [notice] Atomic restore: renaming new table (tq_wfknownfilelist) to final table name (wp_wfknownfilelist)
+0011.644 (R) [notice] Search and replacing table: wp_wfknownfilelist: rows: 46939
+0011.675 (R) [notice] Searching and replacing reached row: 5000
+0011.714 (R) [notice] Searching and replacing reached row: 10000
+0011.763 (R) [notice] Searching and replacing reached row: 15000
+0011.820 (R) [notice] Searching and replacing reached row: 20000
+0011.885 (R) [notice] Searching and replacing reached row: 25000
+0011.959 (R) [notice] Searching and replacing reached row: 30000
+0012.043 (R) [notice] Searching and replacing reached row: 35000
+0012.134 (R) [notice] Searching and replacing reached row: 40000
+0012.234 (R) [notice] Searching and replacing reached row: 45000
+0012.325 (R) [notice] Processing table (MyISAM):  vgk_wflivetraffichuman - will restore as: tq_wflivetraffichuman
+0012.325 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.337 (R) [notice] Atomic restore: dropping original table (wp_wflivetraffichuman)
+0012.337 (R) [notice] Atomic restore: renaming new table (tq_wflivetraffichuman) to final table name (wp_wflivetraffichuman)
+0012.339 (R) [notice] Search and replacing table: wp_wflivetraffichuman: rows: 0
+0012.339 (R) [notice] Processing table (MyISAM):  vgk_wflocs - will restore as: tq_wflocs
+0012.340 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.351 (R) [notice] Atomic restore: dropping original table (wp_wflocs)
+0012.351 (R) [notice] Atomic restore: renaming new table (tq_wflocs) to final table name (wp_wflocs)
+0012.354 (R) [notice] Search and replacing table: wp_wflocs: rows: 0
+0012.354 (R) [notice] Processing table (MyISAM):  vgk_wflogins - will restore as: tq_wflogins
+0012.354 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.375 (R) [notice] Atomic restore: dropping original table (wp_wflogins)
+0012.376 (R) [notice] Atomic restore: renaming new table (tq_wflogins) to final table name (wp_wflogins)
+0012.378 (R) [notice] Search and replacing table: wp_wflogins: rows: 567
+0012.387 (R) [notice] Processing table (InnoDB):  vgk_wfls_2fa_secrets - will restore as: tq_wfls_2fa_secrets
+0012.387 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.399 (R) [notice] Atomic restore: dropping original table (wp_wfls_2fa_secrets)
+0012.399 (R) [notice] Atomic restore: renaming new table (tq_wfls_2fa_secrets) to final table name (wp_wfls_2fa_secrets)
+0012.403 (R) [notice] Search and replacing table: wp_wfls_2fa_secrets: rows: 1
+0012.403 (R) [notice] Processing table (InnoDB):  vgk_wfls_settings - will restore as: tq_wfls_settings
+0012.403 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.414 (R) [notice] Atomic restore: dropping original table (wp_wfls_settings)
+0012.414 (R) [notice] Atomic restore: renaming new table (tq_wfls_settings) to final table name (wp_wfls_settings)
+0012.417 (R) [notice] Search and replacing table: wp_wfls_settings: rows: 19
+0012.418 (R) [notice] Processing table (MyISAM):  vgk_wfnotifications - will restore as: tq_wfnotifications
+0012.418 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.427 (R) [notice] Atomic restore: dropping original table (wp_wfnotifications)
+0012.427 (R) [notice] Atomic restore: renaming new table (tq_wfnotifications) to final table name (wp_wfnotifications)
+0012.429 (R) [notice] Search and replacing table: wp_wfnotifications: rows: 20
+0012.432 (R) [notice] Processing table (MyISAM):  vgk_wfpendingissues - will restore as: tq_wfpendingissues
+0012.432 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.444 (R) [notice] Atomic restore: dropping original table (wp_wfpendingissues)
+0012.444 (R) [notice] Atomic restore: renaming new table (tq_wfpendingissues) to final table name (wp_wfpendingissues)
+0012.447 (R) [notice] Search and replacing table: wp_wfpendingissues: rows: 2
+0012.447 (R) [notice] Processing table (MyISAM):  vgk_wfreversecache - will restore as: tq_wfreversecache
+0012.447 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.456 (R) [notice] Atomic restore: dropping original table (wp_wfreversecache)
+0012.456 (R) [notice] Atomic restore: renaming new table (tq_wfreversecache) to final table name (wp_wfreversecache)
+0012.458 (R) [notice] Search and replacing table: wp_wfreversecache: rows: 4
+0012.458 (R) [notice] Processing table (MyISAM):  vgk_wfsnipcache - will restore as: tq_wfsnipcache
+0012.458 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.471 (R) [notice] Atomic restore: dropping original table (wp_wfsnipcache)
+0012.472 (R) [notice] Atomic restore: renaming new table (tq_wfsnipcache) to final table name (wp_wfsnipcache)
+0012.474 (R) [notice] Search and replacing table: wp_wfsnipcache: rows: 0
+0012.474 (R) [notice] Processing table (MyISAM):  vgk_wfstatus - will restore as: tq_wfstatus
+0012.474 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.494 (R) [notice] Atomic restore: dropping original table (wp_wfstatus)
+0012.495 (R) [notice] Atomic restore: renaming new table (tq_wfstatus) to final table name (wp_wfstatus)
+0012.497 (R) [notice] Search and replacing table: wp_wfstatus: rows: 977
+0012.507 (R) [notice] Processing table (MyISAM):  vgk_wftrafficrates - will restore as: tq_wftrafficrates
+0012.507 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.516 (R) [notice] Atomic restore: dropping original table (wp_wftrafficrates)
+0012.516 (R) [notice] Atomic restore: renaming new table (tq_wftrafficrates) to final table name (wp_wftrafficrates)
+0012.518 (R) [notice] Search and replacing table: wp_wftrafficrates: rows: 0
+0012.518 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_api_keys - will restore as: tq_woocommerce_api_keys
+0012.536 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_api_keys)
+0012.536 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_api_keys) to final table name (wp_woocommerce_api_keys)
+0012.540 (R) [notice] Search and replacing table: wp_woocommerce_api_keys: rows: 7
+0012.541 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_attribute_taxonomies - will restore as: tq_woocommerce_attribute_taxonomies
+0012.556 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_attribute_taxonomies)
+0012.556 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_attribute_taxonomies) to final table name (wp_woocommerce_attribute_taxonomies)
+0012.559 (R) [notice] Search and replacing table: wp_woocommerce_attribute_taxonomies: rows: 5
+0012.559 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_downloadable_product_permissions - will restore as: tq_woocommerce_downloadable_product_permissions
+0012.574 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_downloadable_product_permissions)
+0012.574 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_downloadable_product_permissions) to final table name (wp_woocommerce_downloadable_product_permissions)
+0012.579 (R) [notice] Search and replacing table: wp_woocommerce_downloadable_product_permissions: rows: 0
+0012.579 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_log - will restore as: tq_woocommerce_log
+0012.590 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_log)
+0012.590 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_log) to final table name (wp_woocommerce_log)
+0012.593 (R) [notice] Search and replacing table: wp_woocommerce_log: rows: 0
+0012.593 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_order_items - will restore as: tq_woocommerce_order_items
+0012.607 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_order_items)
+0012.608 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_order_items) to final table name (wp_woocommerce_order_items)
+0012.610 (R) [notice] Skipping this table: data in this table (wp_woocommerce_order_items) should not be search/replaced
+0012.610 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_payment_tokens - will restore as: tq_woocommerce_payment_tokens
+0012.622 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_payment_tokens)
+0012.622 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_payment_tokens) to final table name (wp_woocommerce_payment_tokens)
+0012.626 (R) [notice] Search and replacing table: wp_woocommerce_payment_tokens: rows: 0
+0012.626 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_sessions - will restore as: tq_woocommerce_sessions
+0012.639 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_sessions)
+0012.640 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_sessions) to final table name (wp_woocommerce_sessions)
+0012.641 (R) [notice] Skipping this table: data in this table (wp_woocommerce_sessions) should not be search/replaced
+0012.642 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_shipping_zone_locations - will restore as: tq_woocommerce_shipping_zone_locations
+0012.656 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_shipping_zone_locations)
+0012.656 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_shipping_zone_locations) to final table name (wp_woocommerce_shipping_zone_locations)
+0012.660 (R) [notice] Search and replacing table: wp_woocommerce_shipping_zone_locations: rows: 8
+0012.660 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_shipping_zone_methods - will restore as: tq_woocommerce_shipping_zone_methods
+0012.672 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_shipping_zone_methods)
+0012.672 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_shipping_zone_methods) to final table name (wp_woocommerce_shipping_zone_methods)
+0012.675 (R) [notice] Search and replacing table: wp_woocommerce_shipping_zone_methods: rows: 10
+0012.675 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_shipping_zones - will restore as: tq_woocommerce_shipping_zones
+0012.689 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_shipping_zones)
+0012.690 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_shipping_zones) to final table name (wp_woocommerce_shipping_zones)
+0012.693 (R) [notice] Search and replacing table: wp_woocommerce_shipping_zones: rows: 8
+0012.693 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_tax_rate_locations - will restore as: tq_woocommerce_tax_rate_locations
+0012.706 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_tax_rate_locations)
+0012.706 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_tax_rate_locations) to final table name (wp_woocommerce_tax_rate_locations)
+0012.710 (R) [notice] Search and replacing table: wp_woocommerce_tax_rate_locations: rows: 0
+0012.710 (R) [notice] Processing table (InnoDB):  vgk_woocommerce_tax_rates - will restore as: tq_woocommerce_tax_rates
+0012.725 (R) [notice] Atomic restore: dropping original table (wp_woocommerce_tax_rates)
+0012.725 (R) [notice] Atomic restore: renaming new table (tq_woocommerce_tax_rates) to final table name (wp_woocommerce_tax_rates)
+0012.729 (R) [notice] Search and replacing table: wp_woocommerce_tax_rates: rows: 0
+0012.729 (R) [notice] Processing table (InnoDB):  vgk_wpmailsmtp_debug_events - will restore as: tq_wpmailsmtp_debug_events
+0012.741 (R) [notice] Atomic restore: dropping original table (wp_wpmailsmtp_debug_events)
+0012.741 (R) [notice] Atomic restore: renaming new table (tq_wpmailsmtp_debug_events) to final table name (wp_wpmailsmtp_debug_events)
+0012.744 (R) [notice] Search and replacing table: wp_wpmailsmtp_debug_events: rows: 11
+0012.747 (R) [notice] Processing table (MyISAM):  vgk_wpmailsmtp_tasks_meta - will restore as: tq_wpmailsmtp_tasks_meta
+0012.757 (R) [notice] Atomic restore: dropping original table (wp_wpmailsmtp_tasks_meta)
+0012.757 (R) [notice] Atomic restore: renaming new table (tq_wpmailsmtp_tasks_meta) to final table name (wp_wpmailsmtp_tasks_meta)
+0012.759 (R) [notice] Search and replacing table: wp_wpmailsmtp_tasks_meta: rows: 16
+0012.760 (R) [notice] Processing table (InnoDB):  vgk_wpo_404_detector - will restore as: tq_wpo_404_detector
+0012.772 (R) [notice] Atomic restore: dropping original table (wp_wpo_404_detector)
+0012.772 (R) [notice] Atomic restore: renaming new table (tq_wpo_404_detector) to final table name (wp_wpo_404_detector)
+0012.776 (R) [notice] Search and replacing table: wp_wpo_404_detector: rows: 0
+0012.776 (R) [notice] Processing table (InnoDB):  vgk_yith_wapo_addons - will restore as: tq_yith_wapo_addons
+0012.788 (R) [notice] Atomic restore: dropping original table (wp_yith_wapo_addons)
+0012.788 (R) [notice] Atomic restore: renaming new table (tq_yith_wapo_addons) to final table name (wp_yith_wapo_addons)
+0012.792 (R) [notice] Search and replacing table: wp_yith_wapo_addons: rows: 0
+0012.792 (R) [notice] Processing table (InnoDB):  vgk_yith_wapo_blocks - will restore as: tq_yith_wapo_blocks
+0012.804 (R) [notice] Atomic restore: dropping original table (wp_yith_wapo_blocks)
+0012.804 (R) [notice] Atomic restore: renaming new table (tq_yith_wapo_blocks) to final table name (wp_yith_wapo_blocks)
+0012.808 (R) [notice] Search and replacing table: wp_yith_wapo_blocks: rows: 0
+0012.808 (R) [notice] Processing table (InnoDB):  vgk_yith_wapo_blocks_assoc - will restore as: tq_yith_wapo_blocks_assoc
+0012.821 (R) [notice] Atomic restore: dropping original table (wp_yith_wapo_blocks_assoc)
+0012.821 (R) [notice] Atomic restore: renaming new table (tq_yith_wapo_blocks_assoc) to final table name (wp_yith_wapo_blocks_assoc)
+0012.824 (R) [notice] Search and replacing table: wp_yith_wapo_blocks_assoc: rows: 0
+0012.824 (R) [notice] Processing table (InnoDB):  vgk_yith_wcwl - will restore as: tq_yith_wcwl
+0012.825 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.841 (R) [notice] Atomic restore: dropping original table (wp_yith_wcwl)
+0012.842 (R) [notice] Atomic restore: renaming new table (tq_yith_wcwl) to final table name (wp_yith_wcwl)
+0012.845 (R) [notice] Search and replacing table: wp_yith_wcwl: rows: 34
+0012.846 (R) [notice] Processing table (InnoDB):  vgk_yith_wcwl_lists - will restore as: tq_yith_wcwl_lists
+0012.846 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.859 (R) [notice] Atomic restore: dropping original table (wp_yith_wcwl_lists)
+0012.859 (R) [notice] Atomic restore: renaming new table (tq_yith_wcwl_lists) to final table name (wp_yith_wcwl_lists)
+0012.862 (R) [notice] Search and replacing table: wp_yith_wcwl_lists: rows: 12
+0012.863 (R) [notice] Processing table (MyISAM):  vgk_yoast_indexable - will restore as: tq_yoast_indexable
+0012.885 (R) [notice] Atomic restore: dropping original table (wp_yoast_indexable)
+0012.885 (R) [notice] Atomic restore: renaming new table (tq_yoast_indexable) to final table name (wp_yoast_indexable)
+0012.890 (R) [notice] Search and replacing table: wp_yoast_indexable: rows: 194
+0012.922 (R) [notice] Processing table (MyISAM):  vgk_yoast_indexable_hierarchy - will restore as: tq_yoast_indexable_hierarchy
+0012.933 (R) [notice] Atomic restore: dropping original table (wp_yoast_indexable_hierarchy)
+0012.933 (R) [notice] Atomic restore: renaming new table (tq_yoast_indexable_hierarchy) to final table name (wp_yoast_indexable_hierarchy)
+0012.935 (R) [notice] Search and replacing table: wp_yoast_indexable_hierarchy: rows: 192
+0012.937 (R) [notice] Processing table (MyISAM):  vgk_yoast_migrations - will restore as: tq_yoast_migrations
+0012.947 (R) [notice] Atomic restore: dropping original table (wp_yoast_migrations)
+0012.948 (R) [notice] Atomic restore: renaming new table (tq_yoast_migrations) to final table name (wp_yoast_migrations)
+0012.950 (R) [notice] Search and replacing table: wp_yoast_migrations: rows: 26
+0012.950 (R) [notice] Processing table (MyISAM):  vgk_yoast_primary_term - will restore as: tq_yoast_primary_term
+0012.962 (R) [notice] Atomic restore: dropping original table (wp_yoast_primary_term)
+0012.962 (R) [notice] Atomic restore: renaming new table (tq_yoast_primary_term) to final table name (wp_yoast_primary_term)
+0012.964 (R) [notice] Search and replacing table: wp_yoast_primary_term: rows: 5
+0012.965 (R) [notice] Processing table (MyISAM):  vgk_yoast_prominent_words - will restore as: tq_yoast_prominent_words
+0012.965 (R) [notice] Requested character set (utf8mb3) is not present - changing to utf8.
+0012.974 (R) [notice] Atomic restore: dropping original table (wp_yoast_prominent_words)
+0012.975 (R) [notice] Atomic restore: renaming new table (tq_yoast_prominent_words) to final table name (wp_yoast_prominent_words)
+0012.977 (R) [notice] Search and replacing table: wp_yoast_prominent_words: rows: 0
+0012.977 (R) [notice] Processing table (InnoDB):  vgk_yoast_seo_links - will restore as: tq_yoast_seo_links
+0013.003 (R) [notice] Atomic restore: dropping original table (wp_yoast_seo_links)
+0013.003 (R) [notice] Atomic restore: renaming new table (tq_yoast_seo_links) to final table name (wp_yoast_seo_links)
+0013.007 (R) [notice] Search and replacing table: wp_yoast_seo_links: rows: 490
+0013.051 (R) [notice] Processing table (InnoDB):  vgk_yoast_seo_meta - will restore as: tq_yoast_seo_meta
+0013.085 (R) [notice] Disabling Maintenance mode&#8230;
+0013.086 (R) [notice] Atomic restore: dropping original table (wp_yoast_seo_meta)
+0013.086 (R) [notice] Atomic restore: renaming new table (tq_yoast_seo_meta) to final table name (wp_yoast_seo_meta)
+0013.089 (R) [notice] Search and replacing table: wp_yoast_seo_meta: rows: 4839
+0013.114 (R) [notice] Finished: lines processed: 741 in 13.07 seconds
+0013.114 (R) [notice] Cleaning up rubbish...
+0013.115 (R) [notice] Database search and replace: replace https://www.asigame.net in backup dump with http://asigamenet.net
+0013.115 (R) [notice] Database search and replace: replace http://www.asigame.net in backup dump with http://asigamenet.net
+0013.115 (R) [notice] Database search and replace: replace http://asigame.net in backup dump with http://asigamenet.net
+0013.115 (R) [notice] Database search and replace: replace https://asigame.net in backup dump with http://asigamenet.net
+0013.115 (R) [notice] Database search and replace: replace /home/customer/www/asigame.net/public_html in backup dump with /Users/ronymaree/workspace/asigame-wordpress/app/public
+0013.116 (R) [notice] Search and replacing table: wp_abandoned_cart_aelia_currency: already done
+0013.116 (R) [notice] Search and replacing table: wp_ac_abandoned_cart_history: already done
+0013.116 (R) [notice] Search and replacing table: wp_ac_email_templates: already done
+0013.116 (R) [notice] Search and replacing table: wp_ac_guest_abandoned_cart_history: already done
+0013.116 (R) [notice] Search and replacing table: wp_ac_link_clicked_email: already done
+0013.116 (R) [notice] Search and replacing table: wp_ac_notifications: already done
+0013.117 (R) [notice] Search and replacing table: wp_ac_notifications_meta: already done
+0013.117 (R) [notice] Search and replacing table: wp_ac_opened_emails: already done
+0013.117 (R) [notice] Search and replacing table: wp_ac_sent_history: already done
+0013.117 (R) [notice] Search and replacing table: wp_ac_tiny_urls: already done
+0013.117 (R) [notice] Search and replacing table: wp_actionscheduler_actions: already done
+0013.117 (R) [notice] Search and replacing table: wp_actionscheduler_claims: already done
+0013.117 (R) [notice] Search and replacing table: wp_actionscheduler_groups: already done
+0013.117 (R) [notice] Search and replacing table: wp_actionscheduler_logs: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_abandoned_emails: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_abandoned_flow: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_abandoned_statistic: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_activities: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_ali_meta: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_attributes: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_categories: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_email_templates: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_facebook_attributes: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_facebook_processes: already done
+0013.117 (R) [notice] Search and replacing table: wp_ads_google_attributes: already done
+0013.118 (R) [notice] Search and replacing table: wp_ads_google_processes: already done
+0013.118 (R) [notice] Search and replacing table: wp_ads_googlemerchant_category: already done
+0013.118 (R) [notice] Search and replacing table: wp_ads_googlemerchant_category_relation: already done
+0013.118 (R) [notice] Search and replacing table: wp_ads_orders_item: already done
+0013.118 (R) [notice] Search and replacing table: wp_ads_products: already done
+0013.118 (R) [notice] Search and replacing table: wp_ads_products_meta: already done
+0013.118 (R) [notice] Search and replacing table: wp_adscountdown_products: already done
+0013.118 (R) [notice] Search and replacing table: wp_adspop_products: already done
+0013.118 (R) [notice] Search and replacing table: wp_adspop_recentsales: already done
+0013.118 (R) [notice] Search and replacing table: wp_adsupsell: already done
+0013.118 (R) [notice] Search and replacing table: wp_adsupsell_products: already done
+0013.118 (R) [notice] Search and replacing table: wp_adsurgency_social_proof: already done
+0013.118 (R) [notice] Search and replacing table: wp_adsw_activities: already done
+0013.118 (R) [notice] Search and replacing table: wp_adsw_ali_meta: already done
+0013.118 (R) [notice] Search and replacing table: wp_adsw_comments_hash: already done
+0013.118 (R) [notice] Search and replacing table: wp_adsw_search_analytics: already done
+0013.118 (R) [notice] Search and replacing table: wp_adsw_task_upload_images: already done
+0013.118 (R) [notice] Search and replacing table: wp_adsw_variations: already done
+0013.118 (R) [notice] Search and replacing table: wp_aioseo_notifications: already done
+0013.118 (R) [notice] Search and replacing table: wp_aioseo_posts: already done
+0013.118 (R) [notice] Search and replacing table: wp_bbs_audits: already done
+0013.119 (R) [notice] Search and replacing table: wp_bbs_events: already done
+0013.119 (R) [notice] Search and replacing table: wp_bbs_labels: already done
+0013.119 (R) [notice] Search and replacing table: wp_bbs_orders: already done
+0013.119 (R) [notice] Search and replacing table: wp_bbs_rules: already done
+0013.119 (R) [notice] Search and replacing table: wp_bio_dead_letter: already done
+0013.119 (R) [notice] Search and replacing table: wp_cartflows_ca_cart_abandonment: already done
+0013.119 (R) [notice] Search and replacing table: wp_cartflows_ca_email_history: already done
+0013.119 (R) [notice] Search and replacing table: wp_cartflows_ca_email_templates: already done
+0013.119 (R) [notice] Search and replacing table: wp_cartflows_ca_email_templates_meta: already done
+0013.119 (R) [notice] Search and replacing table: wp_cartflows_visits: already done
+0013.119 (R) [notice] Search and replacing table: wp_cartflows_visits_meta: already done
+0013.119 (R) [notice] Search and replacing table: wp_commentmeta: already done
+0013.119 (R) [notice] Search and replacing table: wp_comments: already done
+0013.119 (R) [notice] Search and replacing table: wp_e_events: already done
+0013.119 (R) [notice] Search and replacing table: wp_e_submissions: already done
+0013.119 (R) [notice] Search and replacing table: wp_e_submissions_actions_log: already done
+0013.119 (R) [notice] Search and replacing table: wp_e_submissions_values: already done
+0013.119 (R) [notice] Search and replacing table: wp_eta_affiliate_clicks: already done
+0013.119 (R) [notice] Search and replacing table: wp_eta_affiliate_sales: already done
+0013.119 (R) [notice] Search and replacing table: wp_fsmpt_email_logs: already done
+0013.120 (R) [notice] Search and replacing table: wp_links: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailchimp_carts: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailchimp_jobs: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_custom_fields: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_dynamic_segment_filters: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_feature_flags: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_forms: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_log: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_mapping_to_external_entities: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_links: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_option: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_option_fields: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_posts: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_segment: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_newsletter_templates: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_newsletters: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_scheduled_task_subscribers: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_scheduled_tasks: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_segments: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_sending_queues: already done
+0013.120 (R) [notice] Search and replacing table: wp_mailpoet_settings: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_statistics_clicks: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_statistics_forms: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_statistics_newsletters: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_statistics_opens: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_statistics_unsubscribes: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_statistics_woocommerce_purchases: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_stats_notifications: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_subscriber_custom_field: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_subscriber_ips: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_subscriber_segment: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_subscribers: already done
+0013.121 (R) [notice] Search and replacing table: wp_mailpoet_user_flags: already done
+0013.121 (R) [notice] Search and replacing table: wp_nextend2_image_storage: already done
+0013.121 (R) [notice] Search and replacing table: wp_nextend2_section_storage: already done
+0013.121 (R) [notice] Search and replacing table: wp_nextend2_smartslider3_generators: already done
+0013.121 (R) [notice] Search and replacing table: wp_nextend2_smartslider3_sliders: already done
+0013.121 (R) [notice] Search and replacing table: wp_nextend2_smartslider3_sliders_xref: already done
+0013.121 (R) [notice] Search and replacing table: wp_nextend2_smartslider3_slides: already done
+0013.121 (R) [notice] Search and replacing table: wp_options: already done
+0013.121 (R) [notice] Search and replacing table: wp_payment_discount: already done
+0013.121 (R) [notice] Search and replacing table: wp_payment_transaction: already done
+0013.122 (R) [notice] Search and replacing table: wp_postmeta: already done
+0013.122 (R) [notice] Search and replacing table: wp_posts: already done
+0013.122 (R) [notice] Search and replacing table: wp_redirects: already done
+0013.122 (R) [notice] Search and replacing table: wp_revslider_css: already done
+0013.122 (R) [notice] Search and replacing table: wp_revslider_layer_animations: already done
+0013.122 (R) [notice] Search and replacing table: wp_revslider_navigations: already done
+0013.122 (R) [notice] Search and replacing table: wp_revslider_sliders: already done
+0013.122 (R) [notice] Search and replacing table: wp_revslider_slides: already done
+0013.122 (R) [notice] Search and replacing table: wp_revslider_static_slides: already done
+0013.122 (R) [notice] Search and replacing table: wp_sgs_log_events: already done
+0013.122 (R) [notice] Search and replacing table: wp_sgs_log_visitors: already done
+0013.122 (R) [notice] Search and replacing table: wp_shopmagic_log_data: already done
+0013.122 (R) [notice] Search and replacing table: wp_short_link_clicks: already done
+0013.122 (R) [notice] Search and replacing table: wp_short_link_replacements: already done
+0013.122 (R) [notice] Search and replacing table: wp_short_links: already done
+0013.122 (R) [notice] Search and replacing table: wp_shortpixel_folders: already done
+0013.122 (R) [notice] Search and replacing table: wp_shortpixel_meta: already done
+0013.122 (R) [notice] Search and replacing table: wp_smush_dir_images: already done
+0013.122 (R) [notice] Search and replacing table: wp_social_users: already done
+0013.122 (R) [notice] Search and replacing table: wp_sr_events: already done
+0013.123 (R) [notice] Search and replacing table: wp_sr_media: already done
+0013.123 (R) [notice] Search and replacing table: wp_sr_media_albums: already done
+0013.123 (R) [notice] Search and replacing table: wp_sr_objects: already done
+0013.123 (R) [notice] Search and replacing table: wp_sr_spinners: already done
+0013.123 (R) [notice] Search and replacing table: wp_sr_stat_posts: already done
+0013.123 (R) [notice] Search and replacing table: wp_sr_stat_profile: already done
+0013.123 (R) [notice] Search and replacing table: wp_sr_statistics: already done
+0013.123 (R) [notice] Search and replacing table: wp_term_relationships: already done
+0013.123 (R) [notice] Search and replacing table: wp_term_taxonomy: already done
+0013.123 (R) [notice] Search and replacing table: wp_termmeta: already done
+0013.123 (R) [notice] Search and replacing table: wp_terms: already done
+0013.123 (R) [notice] Search and replacing table: wp_tm_taskmeta: already done
+0013.123 (R) [notice] Search and replacing table: wp_tm_tasks: already done
+0013.123 (R) [notice] Search and replacing table: wp_usermeta: already done
+0013.123 (R) [notice] Search and replacing table: wp_users: already done
+0013.123 (R) [notice] Search and replacing table: wp_wc_admin_note_actions: already done
+0013.123 (R) [notice] Search and replacing table: wp_wc_admin_notes: already done
+0013.123 (R) [notice] Search and replacing table: wp_wc_category_lookup: already done
+0013.123 (R) [notice] Search and replacing table: wp_wc_customer_lookup: already done
+0013.123 (R) [notice] Search and replacing table: wp_wc_download_log: already done
+0013.123 (R) [notice] Search and replacing table: wp_wc_order_addresses: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_order_coupon_lookup: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_order_operational_data: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_order_product_lookup: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_order_stats: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_order_tax_lookup: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_orders: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_orders_meta: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_product_attributes_lookup: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_product_download_directories: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_product_meta_lookup: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_rate_limits: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_reserved_stock: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_tax_rate_classes: already done
+0013.124 (R) [notice] Search and replacing table: wp_wc_webhooks: already done
+0013.124 (R) [notice] Search and replacing table: wp_wcepp_messages: already done
+0013.124 (R) [notice] Search and replacing table: wp_wcm_sds_brands: already done
+0013.124 (R) [notice] Search and replacing table: wp_wcsc_error_logs: already done
+0013.124 (R) [notice] Search and replacing table: wp_wcsc_logs: already done
+0013.124 (R) [notice] Search and replacing table: wp_wfblockediplog: already done
+0013.124 (R) [notice] Search and replacing table: wp_wfblocks7: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfconfig: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfcrawlers: already done
+0013.125 (R) [notice] Search and replacing table: wp_wffilechanges: already done
+0013.125 (R) [notice] Search and replacing table: wp_wffilemods: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfhits: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfhoover: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfissues: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfknownfilelist: already done
+0013.125 (R) [notice] Search and replacing table: wp_wflivetraffichuman: already done
+0013.125 (R) [notice] Search and replacing table: wp_wflocs: already done
+0013.125 (R) [notice] Search and replacing table: wp_wflogins: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfls_2fa_secrets: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfls_settings: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfnotifications: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfpendingissues: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfreversecache: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfsnipcache: already done
+0013.125 (R) [notice] Search and replacing table: wp_wfstatus: already done
+0013.125 (R) [notice] Search and replacing table: wp_wftrafficrates: already done
+0013.125 (R) [notice] Search and replacing table: wp_woocommerce_api_keys: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_attribute_taxonomies: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_downloadable_product_permissions: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_log: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_order_itemmeta: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_order_items: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_payment_tokenmeta: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_payment_tokens: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_sessions: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_shipping_zone_locations: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_shipping_zone_methods: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_shipping_zones: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_tax_rate_locations: already done
+0013.126 (R) [notice] Search and replacing table: wp_woocommerce_tax_rates: already done
+0013.126 (R) [notice] Search and replacing table: wp_wpmailsmtp_debug_events: already done
+0013.126 (R) [notice] Search and replacing table: wp_wpmailsmtp_tasks_meta: already done
+0013.126 (R) [notice] Search and replacing table: wp_wpo_404_detector: already done
+0013.126 (R) [notice] Search and replacing table: wp_yith_wapo_addons: already done
+0013.126 (R) [notice] Search and replacing table: wp_yith_wapo_blocks: already done
+0013.126 (R) [notice] Search and replacing table: wp_yith_wapo_blocks_assoc: already done
+0013.126 (R) [notice] Search and replacing table: wp_yith_wcwl: already done
+0013.126 (R) [notice] Search and replacing table: wp_yith_wcwl_lists: already done
+0013.127 (R) [notice] Search and replacing table: wp_yoast_indexable: already done
+0013.127 (R) [notice] Search and replacing table: wp_yoast_indexable_hierarchy: already done
+0013.127 (R) [notice] Search and replacing table: wp_yoast_migrations: already done
+0013.127 (R) [notice] Search and replacing table: wp_yoast_primary_term: already done
+0013.127 (R) [notice] Search and replacing table: wp_yoast_prominent_words: already done
+0013.127 (R) [notice] Search and replacing table: wp_yoast_seo_links: already done
+0013.127 (R) [notice] Search and replacing table: wp_yoast_seo_meta: already done
+0013.127 (R) [notice] Tables examined: 211
+0013.127 (R) [notice] Rows examined: 146777
+0013.127 (R) [notice] Changes made: 2646
+0013.127 (R) [notice] SQL update commands run: 2351
+0013.127 (R) [notice] Errors: 0
+0013.127 (R) [notice] Time taken (seconds): 4.231
+0013.146 (R) [notice] Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins.zip, 23.8 MB)
+0015.748 (R) [notice] Unzip progress: 3714 out of 10302 files (2.3 KB, plugins/wordpress-seo/src/services/health-check/default-tagline-reports.php)
+0015.888 (R) [notice] Unzip progress: 4715 out of 10302 files (3.6 MB, plugins/buyback-toolkit1/buyback-toolkit-reel.php)
+0016.065 (R) [notice] Unzip progress: 5716 out of 10302 files (17.3 MB, plugins/woocommerce/assets/client/blocks/accordion-panel-style.asset.php)
+0016.211 (R) [notice] Unzip progress: 6717 out of 10302 files (22.4 MB, plugins/woocommerce/assets/client/admin/73ae3f4886531d9c3fee.svg)
+0016.392 (R) [notice] Unzip progress: 7718 out of 10302 files (34.6 MB, plugins/woocommerce/src/Internal/ProductFilters/Interfaces/QueryClausesGenerator.php)
+0016.580 (R) [notice] Unzip progress: 8719 out of 10302 files (49.6 MB, plugins/woocommerce/src/Blocks/Shipping/ShippingController.php)
+0016.748 (R) [notice] Unzip progress: 9720 out of 10302 files (56 MB, plugins/woocommerce/includes/class-wc-deprecated-filter-hooks.php)
+0016.865 (R) [notice] Unzip progress: 10302 out of 10302 files (64.5 MB, plugins/woocommerce/src/Blocks/Assets/Api.php)
+0016.874 (R) [notice] Moving old data out of the way...
+0017.135 (R) [notice] Moving unpacked backup into place...
+0018.833 (R) [notice] Cleaning up rubbish...
+0018.842 (R) [notice] Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins2.zip, 23.2 MB)
+0020.144 (R) [notice] Unzip progress: 1002 out of 4737 files (7.4 MB, plugins/yith-woocommerce-product-add-ons/plugin-fw/assets/js/yith-system-info.min.js)
+0020.302 (R) [notice] Unzip progress: 2003 out of 4737 files (19.4 MB, plugins/yith-woocommerce-request-a-quote/plugin-fw/assets/js/yith-ui.min.js)
+0020.470 (R) [notice] Unzip progress: 3004 out of 4737 files (31.7 MB, plugins/updraftplus/vendor/rackspace/php-opencloud/lib/OpenCloud/Common/Exceptions/IOError.php)
+0020.657 (R) [notice] Unzip progress: 4005 out of 4737 files (45.6 MB, plugins/updraftplus/languages/updraftplus-tl.po)
+0020.825 (R) [notice] Unzip progress: 4737 out of 4737 files (63.3 MB, plugins/updraftplus/vendor/rackspace/php-opencloud/lib/OpenCloud/Common/Exceptions/AsyncHttpError.php)
+0020.829 (R) [notice] Moving unpacked backup into place...
+0022.179 (R) [notice] Cleaning up rubbish...
+0022.187 (R) [notice] Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins3.zip, 24.7 MB)
+0023.495 (R) [notice] Unzip progress: 1002 out of 4749 files (9.2 MB, plugins/elementor/assets/js/app.js)
+0023.723 (R) [notice] Unzip progress: 2003 out of 4749 files (36 MB, plugins/elementor/assets/js/editor-environment-v2.js)
+0023.924 (R) [notice] Unzip progress: 3004 out of 4749 files (61.4 MB, plugins/elementor/vendor_prefixed/twig/symfony/polyfill-mbstring/bootstrap.php)
+0024.121 (R) [notice] Unzip progress: 4005 out of 4749 files (80.4 MB, plugins/elementor/includes/controls/font.php)
+0024.236 (R) [notice] Unzip progress: 4749 out of 4749 files (85.8 MB, plugins/smart-slider-3/Nextend/Framework/Font/ControllerAjaxFont.php)
+0024.240 (R) [notice] Moving unpacked backup into place...
+0025.639 (R) [notice] Cleaning up rubbish...
+0025.647 (R) [notice] Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-plugins4.zip, 8.6 MB)
+0026.306 (R) [notice] Unzip progress: 1002 out of 1860 files (17.6 MB, plugins/health-check/health-check.php)
+0026.453 (R) [notice] Unzip progress: 1860 out of 1860 files (24.8 MB, plugins/wp-optimize/includes/blockui/jquery.blockUI.min-4-4-0.min.js)
+0026.458 (R) [notice] Moving unpacked backup into place...
+0027.048 (R) [notice] Cleaning up rubbish...
+0027.063 (R) [notice] Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-themes.zip, 9.9 MB)
+0027.562 (R) [notice] Unzip progress: 1002 out of 1219 files (22 MB, themes/twentytwentyfour/styles/rust.json)
+0027.606 (R) [notice] Unzip progress: 1219 out of 1219 files (26.1 MB, themes/astra/inc/customizer/configurations/builder/header/configs/header-builder.php)
+0027.609 (R) [notice] Moving old data out of the way...
+0027.694 (R) [notice] Moving unpacked backup into place...
+0027.901 (R) [notice] Cleaning up rubbish...
+0027.918 (R) [notice] Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-uploads.zip, 29.4 MB)
+0028.200 (R) [notice] Unzip progress: 516 out of 516 files (52 MB, uploads/2025/09/backgroundssearchbuyback-scaled-bio-1280.avif)
+0028.202 (R) [notice] Moving old data out of the way...
+0028.203 (R) [notice] Moving unpacked backup into place...
+0028.307 (R) [notice] Cleaning up rubbish...
+0028.327 (R) [notice] Unpacking backup... (backup_2026-01-13-0747_wwwasigamenet_83c3ac9b8c56-others.zip, 17.3 MB)
+0029.051 (R) [notice] Unzip progress: 1002 out of 1964 files (81.5 MB, better-wp-security/core/modules/strong-passwords/labels.php)
+0029.222 (R) [notice] Unzip progress: 1964 out of 1964 files (100.9 MB, better-wp-security/core/img/mail/index.php)
+0029.235 (R) [notice] Cleaning up rubbish...
+0029.235 (R) [notice] Error: Failed to delete working directory after restoring. (/Users/ronymaree/workspace/asigame-wordpress/app/public/wp-content/upgrade/2c44c287)
+0029.236 (R) [notice] Files found:
+0029.236 (R) [notice] * upgrade
+0029.314 (R) [notice] Restore successful!

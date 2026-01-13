@@ -1,0 +1,13 @@
+# Ignore media uploads
+uploads/
+blogs.dir/
+upgrade/
+
+# Ignore cache
+cache/
+et-cache/
+
+# Ignore logs and system files
+*.log
+.DS_Store
+Thumbs.db
